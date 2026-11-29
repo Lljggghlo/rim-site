@@ -25,3 +25,15 @@ Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger :
 | /blog/loi-le-meur-ce-qui-change | 98 | 100 | 2.35 | 0 | 0 | 243 |
 
 Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page hors seuil.
+
+## Vitesse du site sur téléphone (Lighthouse, 2026-11-29)
+
+| Page | Performance | SEO | LCP (s) | CLS | Blocage (ms) | Poids (ko) |
+|---|---|---|---|---|---|---|
+| / | 88 | 100 | 2.04 | 0 | 437 | 317 |
+| /gestion-airbnb-booking | 100 | 100 | 1.58 | 0 | 0 | 153 |
+| /conciergerie-airbnb-versailles | 99 | 100 | 2.18 | 0 | 0 | 252 |
+| /estimation | 100 | 100 | 1.54 | 0 | 0 | 151 |
+| /blog/reglementation-airbnb-paris | 96 | 100 | 2.66 | 0 | 0 | 311 |
+
+Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger : /blog/reglementation-airbnb-paris : LCP 2.66 s, CLS 0, SEO 100.

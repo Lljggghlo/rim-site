@@ -1,5 +1,5 @@
 {
- "date": "2026-11-22T09:59:08.025Z",
+ "date": "2026-11-29T10:44:55.920Z",
  "profil": "téléphone (Lighthouse, mesure de laboratoire)",
  "seuils": {
   "lcp_s": 2.5,
@@ -8,14 +8,14 @@
  "pages": [
   {
    "page": "/",
-   "performance": 90,
+   "performance": 88,
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 1.83,
+   "lcp_s": 2.04,
    "cls": 0,
-   "tbt_ms": 386,
-   "fcp_s": 1.23,
+   "tbt_ms": 437,
+   "fcp_s": 1.51,
    "poids_ko": 317,
    "a_corriger": [
     "Eliminate render-blocking resources",
@@ -29,31 +29,29 @@
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 1.37,
+   "lcp_s": 1.58,
    "cls": 0,
    "tbt_ms": 0,
-   "fcp_s": 1.07,
+   "fcp_s": 1.21,
    "poids_ko": 153,
    "a_corriger": [
     "Eliminate render-blocking resources",
-    "Minify CSS",
     "Reduce unused CSS"
    ]
   },
   {
    "page": "/conciergerie-airbnb-versailles",
-   "performance": 98,
+   "performance": 99,
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 2.24,
+   "lcp_s": 2.18,
    "cls": 0,
    "tbt_ms": 0,
-   "fcp_s": 1.08,
+   "fcp_s": 1.21,
    "poids_ko": 252,
    "a_corriger": [
     "Eliminate render-blocking resources",
-    "Minify CSS",
     "Reduce unused CSS",
     "Properly size images"
    ]
@@ -64,35 +62,35 @@
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 1.22,
+   "lcp_s": 1.54,
    "cls": 0,
    "tbt_ms": 0,
-   "fcp_s": 1.07,
+   "fcp_s": 1.21,
    "poids_ko": 151,
    "a_corriger": [
     "Eliminate render-blocking resources",
-    "Minify CSS",
     "Reduce unused CSS"
    ]
   },
   {
-   "page": "/blog/loi-le-meur-ce-qui-change",
-   "performance": 98,
+   "page": "/blog/reglementation-airbnb-paris",
+   "performance": 96,
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 2.35,
+   "lcp_s": 2.66,
    "cls": 0,
    "tbt_ms": 0,
-   "fcp_s": 1.23,
-   "poids_ko": 243,
+   "fcp_s": 1.51,
+   "poids_ko": 311,
    "a_corriger": [
     "Eliminate render-blocking resources",
-    "Minify CSS",
     "Reduce unused CSS",
     "Properly size images"
    ]
   }
  ],
- "alertes": []
+ "alertes": [
+  "/blog/reglementation-airbnb-paris : LCP 2.66 s, CLS 0, SEO 100"
+ ]
 }
