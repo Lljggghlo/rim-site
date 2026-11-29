@@ -973,6 +973,24 @@
    "volume": 0
   },
   {
+   "id": 56,
+   "titre": "Louer au mois sur Airbnb : séjours longs, règles et différence avec un bail",
+   "requete": "location au mois Airbnb",
+   "secondaires": [
+    "Airbnb longue durée",
+    "peut-on louer un Airbnb à l'année",
+    "séjour de plus de 28 nuits Airbnb"
+   ],
+   "categorie": "Rentabilité",
+   "intention": "informationnelle",
+   "priorite": 3,
+   "volume": 0,
+   "angle": "Idée Search Console (29/11/2026) : requêtes « airbnb longue durée », « location au mois airbnb », « peut on louer un airbnb a l'année » en position 37 à 47 sur /blog/airbnb-ou-location-longue-duree. Ce que permettent les séjours longs sur Airbnb (règles de la plateforme, à vérifier sur airbnb.fr), où s'arrête le meublé de tourisme et où commence le bail meublé ou mobilité (sources officielles). Ne pas reprendre l'angle de l'article Airbnb ou location longue durée.",
+   "statut": "a_faire",
+   "slug": null,
+   "publie_le": null
+  },
+  {
    "id": 5,
    "titre": "Combien coûte une conciergerie Airbnb ? Commission, assiette et frais à comparer",
    "requete": "tarif conciergerie Airbnb",

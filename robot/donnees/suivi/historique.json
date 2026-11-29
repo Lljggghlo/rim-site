@@ -19,5 +19,17 @@
   "visiteurs_7j": 3,
   "demandes_estimation_7j": 0,
   "source": "Search Console via Windsor.ai (fenêtre identique au 21/11) ; visites Vercel Web Analytics (mesure depuis le 21/11 au soir)"
+ },
+ {
+  "date": "2026-11-29",
+  "periode": "28 jours",
+  "clics": 96,
+  "impressions": 4389,
+  "position_moyenne": 11.9,
+  "pages_avec_impressions": 51,
+  "visites_7j": 198,
+  "visiteurs_7j_google": 32,
+  "demandes_estimation_7j": 1,
+  "source": "Search Console via Windsor.ai ; visites Vercel Web Analytics du 22/11 au 28/11"
  }
 ]

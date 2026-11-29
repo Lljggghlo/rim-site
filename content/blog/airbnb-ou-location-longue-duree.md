@@ -12,7 +12,7 @@ image_alt: >-
   Toits en zinc d'immeubles parisiens, avec leurs lucarnes et leurs fenêtres de
   toit
 verifie: 2026-11-16T00:00:00.000Z
-modif: 2026-11-23
+modif: 2026-11-29
 essentiel:
   - >-
     Dans les communes à numéro d'enregistrement, une résidence principale ne se
@@ -82,6 +82,11 @@ sources:
       l'équilibre dans les rapports locatifs » (adoption du 19 novembre 2026)
     url: >-
       https://www.assemblee-nationale.fr/dyn/17/dossiers/retrouver_confiance_equilibre_rapports_locatifs_17e
+  - nom: >-
+      Légifrance — Loi n° 2026-1072 du 21 novembre 2026 pour retrouver la
+      confiance et l'équilibre dans les rapports locatifs (JO du 22 novembre
+      2026)
+    url: 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055119241'
   - nom: Service-Public.fr — Règles d'un bail mobilité
     url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F34759'
   - nom: Service-Public.fr — Trêve hivernale 2026-2027
@@ -215,11 +220,11 @@ Autre seuil à connaître : au-delà de 23 000 € de recettes annuelles en loca
 
 > [!CONSEIL] Le seuil de nuits se calcule avant impôt. Pour le refaire après impôt et choisir entre micro et réel, voyez votre service des impôts ou un expert-comptable : nous ne donnons pas de conseil fiscal.
 
-## Loyers encadrés à Paris, Plaine Commune et Est Ensemble : la prolongation est votée
+## Loyers encadrés à Paris, Plaine Commune et Est Ensemble : la prolongation est publiée
 
 En longue durée, vous ne fixez pas toujours le loyer librement. À Paris, à Plaine Commune et à Est Ensemble, le niveau du loyer est plafonné. Ce plafond devait disparaître fin novembre 2026 ; le Parlement a voté, le 19 novembre 2026, sa prolongation pour deux ans sur les mêmes territoires.
 
-*Mis à jour le 21/11/2026 : adoption définitive de la prolongation par le Parlement. Vérifiez toujours la règle en vigueur le jour où vous signez le bail.*
+*Mis à jour le 29/11/2026 : loi publiée au Journal officiel du 22 novembre 2026. Vérifiez la règle en vigueur le jour où vous signez le bail.*
 
 Ce que dit [la fiche de Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F1314), vérifiée le 1er novembre 2026 :
 
@@ -236,7 +241,7 @@ L'encadrement concerne le logement qui sert de résidence principale au locatair
 - un locataire dispose d'**un an** à compter de la signature du bail pour contester un complément de loyer, au lieu de trois mois ;
 - l'action en diminution de loyer se prescrit par **un an**, au lieu de trois.
 
-Au 21 novembre 2026, la loi n'est pas encore promulguée ni publiée au Journal officiel : nous compléterons cette partie avec sa référence dès sa publication.
+La [loi n° 2026-1072 du 21 novembre 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000055119241) est parue au Journal officiel du 22 novembre : elle porte l'expérimentation de huit à dix ans.
 
 ## Le bail mobilité, un cadre intermédiaire
 
