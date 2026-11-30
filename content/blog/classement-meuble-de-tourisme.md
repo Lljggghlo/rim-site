@@ -210,8 +210,6 @@ La FAQ d'Atout France, mise à jour le 14 août 2026, précise plusieurs critèr
 - une douche à l'italienne qui garde l'eau dans son espace peut valider le critère de la salle d'eau ;
 - un affichage complet dans le logement vaut livret d'accueil.
 
-![Chambre aux murs gris, grand lit aux draps blancs, lampe de chevet et rideaux beiges](/images/blog/classement-meuble-de-tourisme-1-1200.webp "Literie propre et en bon état : un critère non compensable — Photo : PattayaPatrol, CC BY-SA 4.0, via Wikimedia Commons")
-
 ## Ce que le classement change à l'impôt sur vos recettes
 
 Au micro-BIC, un meublé classé bénéficie d'un abattement de 50 % jusqu'à 83 600 € de recettes en 2026, contre 30 % et 15 000 € pour un meublé non classé. L'écart d'abattement joue quel que soit le montant. Au-delà de 15 000 €, l'enjeu grandit : sans classement, le régime réel s'applique, après une éventuelle année de tolérance.
