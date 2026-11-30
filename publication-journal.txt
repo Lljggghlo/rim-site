@@ -1,5 +1,4 @@
-✔ Photo 1 de classement-meuble-de-tourisme : File:DSC 8588 Cozy elegant bedroom with plush bedding soft ambient lighting and sliding glass doors opening to a private outdoor space.jpg (CC BY-SA 4.0)
-1 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -8,7 +7,7 @@
   Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/classement-meuble-de-tourisme
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/classement-meuble-de-tourisme
 ✔ classement-meuble-de-tourisme — 2640 mots, 7 parties, 6 liens internes, 12 sources (12 officielles)
 
 > strict
@@ -18,7 +17,7 @@
   Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-11-30T05:53:41.684Z",
+ "date": "2026-11-30T05:58:38.729Z",
  "ok": true,
  "pages_controlees": 56,
  "articles_en_ligne": 12,
