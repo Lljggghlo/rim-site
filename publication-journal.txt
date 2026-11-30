@@ -1,33 +1,34 @@
-0 image(s) préparée(s).
+✔ Couverture classement-meuble-de-tourisme : File:Modern kitchen and dining area in a bright apartment on a sunny day with simple decor and furniture.jpg (CC BY 2.0, 33 ko)
+1 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 59 pages HTML, 55 dans le sitemap (2026-11-29).
-  Articles publiés : 11 · programmés : 0
+✔ Site généré dans dist/ : 60 pages HTML, 56 dans le sitemap (2026-11-30).
+  Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 3 page(s) modifiée(s), dont /blog/airbnb-ou-location-longue-duree, /blog/degats-voyageur-aircover-booking, /blog/conciergerie-airbnb-ou-gerer-seul
-✔ airbnb-ou-location-longue-duree — 2783 mots, 8 parties, 9 liens internes, 17 sources (16 officielles)
-✔ conciergerie-airbnb-ou-gerer-seul — 1282 mots, 7 parties, 9 liens internes, 3 sources (0 officielles)
-✔ degats-voyageur-aircover-booking — 1303 mots, 7 parties, 4 liens internes, 4 sources (1 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 5 page(s) modifiée(s), dont /, /blog, /blog/classement-meuble-de-tourisme
+✔ classement-meuble-de-tourisme — 2640 mots, 7 parties, 6 liens internes, 12 sources (12 officielles)
+✔ fiscalite-airbnb-micro-bic-reel — 2410 mots, 8 parties, 7 liens internes, 10 sources (10 officielles)
+✔ loi-le-meur-ce-qui-change — 2600 mots, 8 parties, 10 liens internes, 11 sources (11 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 59 pages HTML, 55 dans le sitemap (2026-11-29).
-  Articles publiés : 11 · programmés : 0
+✔ Site généré dans dist/ : 60 pages HTML, 56 dans le sitemap (2026-11-30).
+  Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-11-29T07:56:28.435Z",
+ "date": "2026-11-30T05:48:16.730Z",
  "ok": true,
- "pages_controlees": 55,
- "articles_en_ligne": 11,
- "jours_depuis_dernier_article": 2,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 56,
+ "articles_en_ligne": 12,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/classement-meuble-de-tourisme",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 10,
+  "envoyees": 8,
   "reponse": 200
  },
  "erreurs": [],
