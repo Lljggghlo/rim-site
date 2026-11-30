@@ -151,8 +151,7 @@ collections:
           - { label: "Note Google", name: avis_google_note, widget: string }
           - { label: "Nombre d'avis Google (à mettre à jour à chaque nouvel avis)", name: avis_google_nombre, widget: number, value_type: int }
           - { label: "Date de vérification des avis Google", name: avis_google_verifie_le, widget: datetime, time_format: false, format: "YYYY-MM-DD" }
-          - { label: "Lien vers les avis Google", name: avis_google_lien, widget: string }
-          - { label: "Lien vers la fiche Google", name: fiche_google_lien, widget: string }
+          - { label: "Lien Google unique (fiche et avis, utilisé partout sur le site)", name: fiche_google_lien, widget: string }
           - { label: "Note Airbnb", name: airbnb_note, widget: string }
           - { label: "Nombre d'évaluations Airbnb", name: airbnb_evaluations, widget: number, value_type: int }
           - { label: "Superhôte", name: airbnb_superhote, widget: boolean }
@@ -173,8 +172,6 @@ collections:
           - { label: "Rue", name: adresse_rue, widget: string }
           - { label: "Code postal", name: adresse_cp, widget: string }
           - { label: "Ville", name: adresse_ville, widget: string }
-          - { label: "Latitude", name: latitude, widget: number, value_type: float }
-          - { label: "Longitude", name: longitude, widget: number, value_type: float }
           - { label: "Instagram", name: instagram, widget: string }
           - { label: "TikTok", name: tiktok, widget: string }
           - { label: "YouTube", name: youtube, widget: string }
@@ -183,7 +180,7 @@ collections:
           - { label: "Vidéo de présentation : fichier MP4 (1080p, moins de 40 Mo)", name: video_presentation_mp4, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
           - { label: "Vidéo de présentation : version téléphone (720p, facultatif)", name: video_presentation_mp4_mobile, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
           - { label: "Vidéo de présentation : durée (format PT1M20S)", name: video_presentation_duree, widget: string, required: false }
-          - { label: "Vidéo de présentation : date de mise en ligne", name: video_presentation_date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, required: false }
+          - { label: "Vidéo de présentation : date de mise en ligne", name: video_presentation_date, widget: datetime, format: "YYYY-MM-DDTHH:mm:ssZ", date_format: "DD/MM/YYYY", time_format: "HH:mm", required: false }
           - { label: "Protocole ménage : vidéo verticale (MP4)", name: protocole_video, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
           - { label: "Protocole ménage : capture WhatsApp (image verticale)", name: protocole_image, widget: image, required: false }
           - { label: "SIRET", name: siret, widget: string }

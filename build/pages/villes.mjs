@@ -54,7 +54,7 @@ export function villePage(v, data) {
 <tr><td><b>Résidence principale</b></td><td>${esc(v.regle_rp || regleRpDefaut(v))}</td></tr>
 <tr><td><b>Taxe de séjour</b></td><td>Collectée par Airbnb et Booking sur les réservations qu'elles encaissent.</td></tr>
 </tbody></table></div>
-<p class="verif">Vérifié le ${VERIF}${v.regle_source ? `, d'après ${esc(v.regle_source)}` : ''}. À reconfirmer auprès de la mairie de ${esc(v.ville)}.</p>`;
+<p class="verif">Vérifié le ${v.verifie_le || VERIF}${v.regle_source ? `, d'après ${esc(v.regle_source)}` : ''}. À reconfirmer auprès de la mairie de ${esc(v.ville)}.</p>`;
 
   const body = `${bc.html}
 <section class="hero${v.photo ? ' hero-photo hero-ville' : ''}">${v.photo ? `<img class="hero-bg" src="${esc(v.photo)}"${/-1920\.webp$/.test(v.photo) ? ` srcset="${esc(v.photo.replace(/-1920\.webp$/, '-960.webp'))} 960w, ${esc(v.photo)} 1920w" sizes="100vw"` : ''} width="1920" height="1280" alt="${esc(v.photo_alt || v.ville)}" fetchpriority="high">${v.photo_credit ? `<p class="hero-credit">Photo : ${esc(v.photo_credit)}</p>` : ''}` : ''}<div class="wrap hero-g">
@@ -165,9 +165,43 @@ const DEPT_TXT = {
   },
   '77': {
     h1: ['Conciergerie Airbnb', "au Val d'Europe"],
-    lead: "Autour de Disneyland Paris, nous gérons des logements à Chessy, Serris et dans les communes voisines. C'est notre zone la plus éloignée : environ 55 minutes de Guyancourt hors heures de pointe.",
-    regles: "En Seine-et-Marne, le changement d'usage n'est pas automatique : il ne s'applique que dans les communes qui l'ont instauré. Le numéro d'enregistrement est obligatoire partout depuis mai 2026. Autour des parcs, vérifiez aussi le règlement de copropriété des résidences récentes.",
-    voyageurs: "Les familles qui viennent à Disneyland Paris forment l'essentiel de la demande, toute l'année, avec des pics pendant les vacances scolaires. La gare Marne-la-Vallée–Chessy (TGV et RER A) amène aussi des voyageurs d'autres régions et de l'étranger.",
+    lead: "Autour de Disneyland Paris, nous gérons des logements à Chessy, Serris et dans les communes voisines. C'est notre zone la plus éloignée : environ 55 minutes de Guyancourt hors heures de pointe. Elle a aussi son propre règlement, voté par Val d'Europe Agglomération, que nous lisons avec vous avant toute mise en ligne.",
+    regles: "Au Val d'Europe, le changement d'usage est soumis à autorisation préalable dans les dix communes de Val d'Europe Agglomération, d'après un règlement voté le 14 décembre 2023 et en partie en vigueur depuis le 1er juin 2024. Le numéro d'enregistrement est obligatoire sur chaque annonce. Autour des parcs, vérifiez aussi le règlement de copropriété des résidences récentes.",
+    // TODO (à confirmer) : les pages de l'agglomération datent de 2024 et 2025 (dernière mise à jour affichée : 28/03/2025). Vérifier auprès de Val d'Europe Agglomération qu'aucune règle n'a changé depuis, notamment après la loi du 19/11/2024 et la loi du 19/02/2026.
+    // TODO : nombre de logements gérés à Chessy, Serris et alentour, et avis de propriétaires de la zone (rien n'est publié ici tant que ce n'est pas confirmé).
+    verifie_le: '30/11/2026',
+    regles_source: "les pages « Règlementation des meublés de tourisme » et « Foire aux questions » de Val d'Europe Agglomération (dernière mise à jour affichée : 28 mars 2025)",
+    regles_rows: [
+      ["Numéro d'enregistrement", "Obligatoire sur toutes les annonces, en ligne comme sur papier, depuis le 1er juin 2024. Il est délivré automatiquement à chaque déclaration sur la plateforme Declaloc de l'agglomération."],
+      ["Changement d'usage", "Autorisation préalable instaurée pour les dix communes de l'agglomération, chacune ayant son propre règlement. Pour un particulier : un meublé par personne et par commune. La demande se fait en ligne sur Declaloc, pas sur papier."],
+      ["Résidence principale", "En dessous de 120 jours de location par an, pas d'autorisation préalable de changement d'usage. Au-delà de 120 jours, l'agglomération demande une autorisation temporaire, d'un an renouvelable."],
+      ["Sociétés à Chessy et Serris", "Deux zones. En zone 1 (centre urbain et studios et congrès à Chessy ; centre urbain et Pré de Claye à Serris), la compensation est obligatoire depuis le 1er décembre 2024 et l'autorisation est attachée au bien. En zone 2, un meublé par personne morale."],
+      ["Taxe de séjour", "Perçue par Val d'Europe Agglomération, avec des taxes additionnelles ; déclarée sur la plateforme de l'agglomération quand la plateforme de réservation ne la collecte pas."],
+    ],
+    acces_intro: "Le Val d'Europe se lit par ses deux gares du RER A : Marne-la-Vallée–Chessy, terminus, pour les parcs, et Val d'Europe pour le centre commercial et le centre urbain.",
+    acces: [
+      "RER A, gare Marne-la-Vallée–Chessy : terminus de la branche, à environ deux minutes à pied du Disneyland Park, de Disney Adventure World et du Disney Village ; Disneyland Paris indique 35 minutes depuis la station Nation.",
+      "TGV, Ouigo et Eurostar : la gare Marne-la-Vallée–Chessy est aussi desservie par des TGV province-province, des Ouigo et des Eurostar, ce qui amène des voyageurs d'autres régions et d'autres pays.",
+      "RER A, gare du Val d'Europe (nom complet : Serris–Montévrain–Val d'Europe) : la station du centre commercial Val d'Europe et de La Vallée Village, juste avant le terminus.",
+    ],
+    secteurs_intro: "Les communes du Val d'Europe n'attirent pas les mêmes voyageurs. Voici les secteurs que nous connaissons, avec ce que chacun apporte à une annonce.",
+    secteurs: [
+      { nom: "Chessy : les parcs", note: "Le Disneyland Park, Disney Adventure World et le Disney Village sont autour de la gare Marne-la-Vallée–Chessy : les familles veulent y aller à pied." },
+      { nom: "Serris : le centre urbain", note: "Le centre commercial Val d'Europe, avec l'aquarium Sea Life, et La Vallée Village dans sa continuité : un secteur pratique pour les séjours de plusieurs nuits." },
+      { nom: "Magny-le-Hongre et Bailly-Romainvilliers", note: "Plus résidentiels. Magny-le-Hongre compte des hôtels Disney sur son territoire, et Bailly-Romainvilliers est proche de Villages Nature Paris." },
+      { nom: "Montévrain", note: "Son quartier Val d'Europe est desservi par la même gare RER, mais Montévrain ne fait pas partie des dix communes de l'agglomération : sa règle se vérifie séparément auprès de la mairie." },
+    ],
+    voyageurs: "Les familles qui viennent à Disneyland Paris forment l'essentiel de la demande, toute l'année, avec des pics pendant les vacances scolaires. La gare Marne-la-Vallée–Chessy (TGV, Ouigo, Eurostar et RER A) amène aussi des voyageurs d'autres régions et de l'étranger.",
+    saisons: [
+      "Vacances scolaires françaises et européennes : les familles remplissent le calendrier, et nous ajustons les prix et la durée minimale de séjour pour suivre ces périodes.",
+      "Le reste de l'année : la demande ne dépend pas des entreprises mais du calendrier des parcs, ce qui change la façon de fixer les prix par rapport à une ville d'affaires.",
+    ],
+    faq: [
+      { q: "Faut-il une autorisation de changement d'usage au Val d'Europe ?", a: "Oui, dans les dix communes de Val d'Europe Agglomération, pour un logement qui n'est pas une résidence principale louée moins de 120 jours par an. L'agglomération a voté son règlement le 14 décembre 2023, en partie en vigueur depuis le 1er juin 2024 ; chaque commune a le sien. La demande se dépose en ligne sur Declaloc. Nous vérifions avec vous la règle de votre commune avant de signer. Notre guide détaille [le changement d'usage](/blog/changement-usage-yvelines-hauts-de-seine)." },
+      { q: "Peut-on posséder plusieurs meublés de tourisme au Val d'Europe ?", a: "Pour un particulier, l'agglomération limite l'autorisation à un meublé par personne et par commune. Pour une société à Chessy ou à Serris, la règle dépend de la zone : en zone 1, une compensation est exigée depuis le 1er décembre 2024 ; en zone 2, un meublé par personne morale." },
+      { q: "Quelle gare choisir pour un logement au Val d'Europe ?", a: "Cela dépend du voyageur. Marne-la-Vallée–Chessy, terminus du RER A, est à environ deux minutes à pied des parcs Disney et reçoit aussi les TGV, les Ouigo et les Eurostar. La gare du Val d'Europe, juste avant, dessert le centre commercial et La Vallée Village. L'annonce indique la gare la plus proche et le temps de marche réel." },
+      { q: "Comment la taxe de séjour est-elle perçue au Val d'Europe ?", a: "Par Val d'Europe Agglomération, qui tient une plateforme de déclaration et de paiement ; des taxes additionnelles s'y ajoutent, au bénéfice de la Société du Grand Paris et d'Île-de-France Mobilité. Quand Airbnb ou Booking encaisse la réservation, la plateforme collecte la taxe ; sinon, le loueur la déclare lui-même." },
+    ],
     title: "Conciergerie Airbnb Val d'Europe | Rim Conciergerie",
     description: "Conciergerie Airbnb au Val d'Europe : Chessy, Serris, Magny-le-Hongre, Bailly-Romainvilliers, près de Disneyland Paris. Règles et demande expliquées.",
   },
@@ -189,7 +223,8 @@ export function deptPage(dep) {
   const faq = faqBlock(
     [
       { q: `Dans quelles communes ${D.de} intervenez-vous ?`, a: `<p>Dans toutes les communes ${D.de}. Les ${list.length} communes listées sur cette page sont celles où nous sommes le plus présents ; si la vôtre n'y figure pas, écrivez-nous, nous intervenons dans toute l'Île-de-France.</p>` },
-      { q: `Faut-il une autorisation pour louer en courte durée ${D.dans} ?`, a: `<p>${T.regles}</p><p class="verif">Vérifié le ${VERIF}. À reconfirmer auprès de la mairie de votre commune.</p>` },
+      { q: `Faut-il une autorisation pour louer en courte durée ${D.dans} ?`, a: `<p>${T.regles}</p><p class="verif">Vérifié le ${T.verifie_le || VERIF}. À reconfirmer auprès de la mairie de votre commune.</p>` },
+      ...(T.faq || []).map((f) => ({ q: f.q, a: marked.parse(f.a) })),
     ],
     { titre: 'Questions fréquentes', script: D.dans }
   );
@@ -208,9 +243,13 @@ ${pages.length ? sec('villes', 'Nos pages', `<ul class="chips">${dep === '78' ? 
 
 ${sec('communes', 'Nos principales communes', `<div class="tbl-wrap"><table class="tbl"><caption>${list.length} communes ${esc(D.de)}, trajet estimé depuis Guyancourt hors heures de pointe</caption><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Ce qui attire les voyageurs</th></tr></thead><tbody>${rows}</tbody></table></div>`, { gray: true, script: D.de, intro: `Nous intervenons dans tout le département ; voici les ${list.length} communes ${D.de} où nous sommes le plus présents. Le tableau donne le temps de trajet depuis notre base de Guyancourt, hors heures de pointe, et ce qui fait venir les voyageurs dans chacune.` })}
 
-${sec('demande', 'Qui loue', `<p class="answer" style="margin-top:0">${esc(T.voyageurs)}</p>`, { script: D.dans + ' ?' })}
+${T.acces ? sec('acces', 'Gares et accès', `<ul class="checks">${T.acces.map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>`, { script: D.de, intro: esc(T.acces_intro || '') }) : ''}
 
-${sec('regles', 'Les règles', `<p class="answer" style="margin-top:0">${esc(T.regles)}</p><p class="verif">Vérifié le ${VERIF}. À reconfirmer auprès de la mairie de votre commune. <a class="lnk" href="/blog/changement-usage-yvelines-hauts-de-seine">Notre guide du changement d'usage</a></p>`, { gray: true, script: D.dans })}
+${T.secteurs ? sec('secteurs', 'Les secteurs', `<div class="g2">${T.secteurs.map((q) => `<div class="card feat"><h3>${esc(q.nom)}</h3><p>${esc(q.note)}</p></div>`).join('')}</div>`, { gray: true, script: 'que nous connaissons', intro: esc(T.secteurs_intro || '') }) : ''}
+
+${sec('demande', 'Qui loue', `<p class="answer" style="margin-top:0">${esc(T.voyageurs)}</p>${T.saisons ? `<h3 class="zone-h">Selon la saison</h3><ul class="checks">${T.saisons.map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>` : ''}`, { script: D.dans + ' ?' })}
+
+${sec('regles', 'Les règles', `<p class="answer" style="margin-top:0">${esc(T.regles)}</p>${T.regles_rows ? `<div class="tbl-wrap"><table class="tbl"><caption>Règles applicables ${esc(D.dans)}</caption><thead><tr><th scope="col">Règle</th><th scope="col">${esc(D.nom)}</th></tr></thead><tbody>${T.regles_rows.map(([k, t]) => `<tr><td><b>${esc(k)}</b></td><td>${esc(t)}</td></tr>`).join('')}</tbody></table></div>` : ''}<p class="verif">Vérifié le ${T.verifie_le || VERIF}${T.regles_source ? `, d'après ${esc(T.regles_source)}` : ''}. À reconfirmer auprès de la mairie de votre commune. <a class="lnk" href="/blog/changement-usage-yvelines-hauts-de-seine">Notre guide du changement d'usage</a></p>`, { gray: true, script: D.dans })}
 
 ${sec('tarif', 'Le même tarif', pricesHtml(), { script: 'partout', intro: "Notre commission ne dépend pas de la commune : de 20 à 25 % des recettes locatives nettes, selon le logement et le nombre de biens, avec un tarif dégressif. Sans abonnement." })}
 

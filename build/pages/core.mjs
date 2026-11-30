@@ -222,7 +222,7 @@ export function accueil(data) {
   const biensIdf = data.biens.filter((b) => b.region === 'idf');
   const body = `
 <section class="hero hero-photo hero-home" id="accueil">
-  <img class="hero-bg" src="/images/hero-villa-1920.webp" srcset="/images/hero-villa-960.webp 960w, /images/hero-villa-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="" fetchpriority="high">
+  <img class="hero-bg" src="/images/hero-villa-1920.webp" srcset="/images/hero-villa-960.webp 960w, /images/hero-villa-1920.webp 1920w" sizes="100vw" width="1920" height="1280" alt="Salon lumineux d'un appartement meublé en location courte durée : canapés bleus, télévision murale et grandes baies vitrées ouvrant sur un balcon" fetchpriority="high">
   <div class="wrap hero-g">
   <div class="hero-head">
     <p class="eyebrow eyebrow-face"><img src="/images/equipe/nassim-avatar.webp" width="28" height="28" alt=""><span><b>${esc(s.slogan)}</b></span></p>
@@ -242,9 +242,9 @@ export function accueil(data) {
   <div class="ap-media">${presentationVideo({ sizes: '(min-width:980px) 520px, 92vw', alt: 'Nassim, fondateur de Rim Conciergerie, présente la conciergerie en vidéo' })}</div>
   <div class="ap-more">
     <ul class="stats" aria-label="En chiffres">
-      <li><b>50+</b><span>logements gérés</span></li>
+      <li><b>50+</b><span>logements gérés depuis 2024</span></li>
       <li><b>${esc(s.avis_google_note)}</b><span>sur Google · ${s.avis_google_nombre} avis</span></li>
-      <li><b>${esc(s.airbnb_note)}</b><span>sur Airbnb · ${s.airbnb_evaluations} évaluations</span></li>
+      <li><b>${esc(s.airbnb_note)}</b><span>sur Airbnb · ${s.airbnb_evaluations} évaluations (profil hôte)</span></li>
     </ul>
     ${socialPills()}
     <p><a class="lnk" href="/qui-sommes-nous">Qui sommes-nous ${icon('arrow')}</a></p>
@@ -270,7 +270,7 @@ ${sec('services', 'Ce que nous faisons', `<div class="g4">
     ${answer("À chaque ménage, l'intervenante filme tout le logement en arrivant, puis en partant. Les vidéos sont horodatées et géolocalisées, envoyées sur WhatsApp avec le nom du logement et la date. Si un voyageur abîme quelque chose, nous avons la preuve pour la plateforme.")}
     <ul class="checks">
       <li>${icon('check')}<span><b>Avant et après</b> chaque séjour</span></li>
-      <li>${icon('check')}<span><b>Horodaté et géolocalisé</b>, impossible à antidater</span></li>
+      <li>${icon('check')}<span><b>Vidéo</b> horodatée et géolocalisée</span></li>
       <li>${icon('check')}<span><b>Disponible</b> pour vous sur simple demande</span></li>
     </ul>
   </div>
@@ -294,7 +294,9 @@ ${sec('avis', 'Ce qu’en disent', `${videoTestimonials(data.temoignages)}
 ${googleBand()}
 <p class="more center"><a class="lnk" href="/avis">Tous nos avis, Google et Airbnb ${icon('arrow')}</a></p>`, {
     script: 'les propriétaires',
-    intro: `Des propriétaires qui nous confient leur logement racontent leur expérience en vidéo, publiée avec leur accord. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`,
+    intro: data.temoignages.length
+      ? `Des propriétaires qui nous confient leur logement racontent leur expérience en vidéo, publiée avec leur accord. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`
+      : `Nos avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`,
   })}
 
 ${sec('logements', 'Des logements que', `<div class="bstrip">${biensIdf.map(bienMini).join('')}</div>`, {
@@ -317,7 +319,7 @@ ${sec('etapes', 'Confier votre logement,', STEPS, {
 
 ${sec('zones', 'Où nous', ZONES_CHIPS(), {
     script: 'intervenons',
-    intro: "Depuis notre base de Guyancourt, dans les Yvelines, nous intervenons dans toute l'Île-de-France : Paris, la petite couronne (Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne) et la grande couronne (Yvelines, Essonne, Val-d'Oise, Seine-et-Marne). Chaque département renvoie vers nos pages locales.",
+    intro: "Depuis notre base de Guyancourt, dans les Yvelines, nous intervenons dans toute l'Île-de-France : Paris, la petite couronne (Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne) et la grande couronne (Yvelines, Essonne, Val-d'Oise, Seine-et-Marne). Retrouvez nos pages locales pour les principales villes de chaque département.",
   })}
 
 ${data.posts && data.posts.length ? `<section class="sec sec-gray" id="guides" aria-labelledby="guides-t"><div class="wrap">

@@ -14,15 +14,15 @@ export function avis(data) {
 <section class="hero"><div class="wrap">
   <p class="kicker">Avis et témoignages</p>
   <h1 class="h1">Avis sur <span class="script">Rim Conciergerie</span></h1>
-  <p class="lead">Nos avis sont publiés là où nous ne pouvons pas les modifier : sur Google et sur Airbnb. Les témoignages vidéo sont publiés avec l'accord écrit de chaque propriétaire.</p>
+  <p class="lead">Nos avis sont publiés là où nous ne pouvons pas les modifier : sur Google et sur Airbnb.${vids.length ? " Les témoignages vidéo sont publiés avec l'accord écrit de chaque propriétaire." : ''}</p>
   ${scoreCards()}
 </div></section>
 
-${sec('videos', 'Nos propriétaires', videoTestimonials(vids), {
+${vids.length ? sec('videos', 'Nos propriétaires', videoTestimonials(vids), {
     gray: true,
     script: 'en vidéo',
     intro: "Des propriétaires qui nous confient leur logement racontent, en moins d'une minute, pourquoi ils ont choisi de déléguer et ce que cela a changé pour eux. Chaque vidéo est publiée avec leur accord écrit.",
-  })}
+  }) : ''}
 
 <section class="sec" id="google" aria-labelledby="google-t"><div class="wrap">
   <h2 class="h2 sr-only" id="google-t">Avis Google</h2>
