@@ -10,7 +10,7 @@ requete: loi Le Meur
 image_source: 'File:Palacio_Borbón,_París,_Francia,_2026-04-04,_DD_82-84_HDR.jpg'
 image_alt: 'Façade nord du Palais Bourbon, siège de l''Assemblée nationale, à Paris'
 verifie: 2026-11-21T00:00:00.000Z
-modif: 2026-11-27
+modif: 2026-11-30
 essentiel:
   - >-
     La loi Le Meur du 19 novembre 2024 encadre les meublés de tourisme. Ses
@@ -206,7 +206,7 @@ Depuis les revenus perçus en 2025, un meublé de tourisme non classé ne béné
 
 Sources : [impots.gouv.fr](https://www.impots.gouv.fr/particulier/questions/je-suis-proprietaire-dune-location-meublee-de-tourisme-quel-est-le-nouveau) pour les revenus de 2025 et les plafonds antérieurs ; [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A18880) pour les revenus de 2026.
 
-Au-delà du plafond, vos recettes relèvent du régime réel, où vous déduisez vos charges réelles ; impots.gouv.fr précise que ce passage s'apprécie sur deux années. Le classement en meublé de tourisme, accordé pour cinq ans par un organisme accrédité ou agréé, garde donc un intérêt fiscal. Le bon choix dépend de vos charges et de vos autres revenus : pour votre cas, voyez le service des impôts ou un expert-comptable.
+Au-delà du plafond, vos recettes relèvent du régime réel, où vous déduisez vos charges réelles ; impots.gouv.fr précise que ce passage s'apprécie sur deux années. Le [classement en meublé de tourisme](/blog/classement-meuble-de-tourisme), accordé pour cinq ans par un organisme accrédité ou agréé, garde donc un intérêt fiscal. Le bon choix dépend de vos charges et de vos autres revenus : pour votre cas, voyez le service des impôts ou un expert-comptable.
 
 Ce changement a aussi rapproché la courte durée et la location classique. Nous comparons les deux, impôts compris, dans notre méthode pour choisir entre [Airbnb et location longue durée](/blog/airbnb-ou-location-longue-duree).
 

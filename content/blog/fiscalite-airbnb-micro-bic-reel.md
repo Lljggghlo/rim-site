@@ -12,6 +12,7 @@ image_alt: >-
   Façade sud du palais du Luxembourg, siège du Sénat, vue depuis le jardin, à
   Paris
 verifie: 2026-11-25T00:00:00.000Z
+modif: 2026-11-30
 essentiel:
   - >-
     Les loyers d'un meublé de tourisme sont des bénéfices industriels et
@@ -145,7 +146,7 @@ Trois précisions que les simulateurs oublient souvent :
 - **L'année de tolérance** : si vous dépassez le plafond pour la première ou la deuxième année, Service-Public.fr indique que le micro-BIC s'applique encore une année. Impots.gouv.fr précise que le passage au réel s'apprécie sur deux ans.
 - **Aucune charge déductible** : au micro-BIC, l'abattement remplace toutes les charges, quelle que soit leur réalité (commission de la plateforme, ménage, crédit, copropriété).
 
-> [!RETENIR] Le classement en meublé de tourisme se demande par le loueur auprès des organismes compétents ; Service-Public.fr renvoie vers entreprises.gouv.fr pour les trouver. Sur le plan fiscal, il fait passer l'abattement de 30 % à 50 % et le plafond de 15 000 € à 77 700 € (revenus de 2025) ou 83 600 € (revenus de 2026).
+> [!RETENIR] Le classement en meublé de tourisme se demande par le loueur auprès des organismes compétents ; Service-Public.fr renvoie vers entreprises.gouv.fr pour les trouver. Sur le plan fiscal, il fait passer l'abattement de 30 % à 50 % et le plafond de 15 000 € à 77 700 € (revenus de 2025) ou 83 600 € (revenus de 2026). La démarche, les délais et les critères de la grille sont détaillés dans notre guide du [classement en meublé de tourisme](/blog/classement-meuble-de-tourisme).
 
 ## Exemple chiffré : le même logement, classé ou non
 
