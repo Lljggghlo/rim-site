@@ -11,8 +11,8 @@ image_source: >-
   File:Modern kitchen and dining area in a bright apartment on a sunny day with
   simple decor and furniture.jpg
 image_alt: >-
-  Cuisine et coin repas lumineux d'un appartement, table en bois, chaises et
-  plantes sur les étagères
+  Cuisine blanche et coin repas lumineux d'un appartement, table claire,
+  chaises grises et bouquet de fleurs
 verifie: 2026-11-30T00:00:00.000Z
 essentiel:
   - >-
@@ -210,7 +210,7 @@ La FAQ d'Atout France, mise à jour le 14 août 2026, précise plusieurs critèr
 - une douche à l'italienne qui garde l'eau dans son espace peut valider le critère de la salle d'eau ;
 - un affichage complet dans le logement vaut livret d'accueil.
 
-![Chambre aux murs gris, grand lit aux draps blancs, lampe de chevet et rideaux beiges](commons:File:DSC 8588 Cozy elegant bedroom with plush bedding soft ambient lighting and sliding glass doors opening to a private outdoor space.jpg "Literie propre et en bon état : un critère non compensable")
+![Chambre aux murs gris, grand lit aux draps blancs, lampe de chevet et rideaux beiges](commons:File:DSC_8588_Cozy_elegant_bedroom_with_plush_bedding_soft_ambient_lighting_and_sliding_glass_doors_opening_to_a_private_outdoor_space.jpg "Literie propre et en bon état : un critère non compensable")
 
 ## Ce que le classement change à l'impôt sur vos recettes
 
