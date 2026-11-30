@@ -1,53 +1,123 @@
 ---
-title: "Classement meublé de tourisme : démarche, critères et intérêt fiscal en 2026"
-seo_title: "Classement meublé de tourisme 2026 | Rim Conciergerie"
-description: "Classement meublé de tourisme : étapes, délais, calcul des points, critères qui bloquent un appartement, effet sur le micro-BIC et la taxe de séjour."
-date: 2026-11-30
-categorie: "Fiscalité"
-requete: "classement meublé de tourisme"
-image_source: "File:Modern kitchen and dining area in a bright apartment on a sunny day with simple decor and furniture.jpg"
-image_alt: "Cuisine et coin repas lumineux d'un appartement, table en bois, chaises et plantes sur les étagères"
-verifie: 2026-11-30
+title: 'Classement meublé de tourisme : démarche, critères et intérêt fiscal en 2026'
+seo_title: Classement meublé de tourisme 2026 | Rim Conciergerie
+description: >-
+  Classement meublé de tourisme : étapes, délais, calcul des points, critères
+  qui bloquent un appartement, effet sur le micro-BIC et la taxe de séjour.
+date: 2026-11-30T00:00:00.000Z
+categorie: Fiscalité
+requete: classement meublé de tourisme
+image_source: >-
+  File:Modern kitchen and dining area in a bright apartment on a sunny day with
+  simple decor and furniture.jpg
+image_alt: >-
+  Cuisine et coin repas lumineux d'un appartement, table en bois, chaises et
+  plantes sur les étagères
+verifie: 2026-11-30T00:00:00.000Z
 essentiel:
-  - "Le classement en meublé de tourisme est volontaire : un organisme accrédité ou agréé visite le logement, vérifie une grille de 133 critères et propose une catégorie de 1 à 5 étoiles, valable cinq ans."
-  - "L'organisme a un mois après la visite pour remettre le certificat ; vous avez ensuite quinze jours pour refuser la proposition, sinon le classement est acquis."
-  - "Au micro-BIC, un meublé classé bénéficie de 50 % d'abattement jusqu'à 83 600 € de recettes en 2026, contre 30 % et 15 000 € pour un meublé non classé."
-  - "Le classement change aussi la taxe de séjour : un tarif fixe par étoile au lieu d'un pourcentage du prix de la nuitée. En Île-de-France, une taxe additionnelle de 200 % s'y ajoute."
-  - "Avant de demander la visite, vérifiez les critères obligatoires qui posent souvent problème en appartement : surface, accueil sur place, ascenseur, équipements. Pour votre situation fiscale, voyez votre service des impôts ou un expert-comptable."
+  - >-
+    Le classement en meublé de tourisme est volontaire : un organisme accrédité
+    ou agréé visite le logement, vérifie une grille de 133 critères et propose
+    une catégorie de 1 à 5 étoiles, valable cinq ans.
+  - >-
+    L'organisme a un mois après la visite pour remettre le certificat ; vous
+    avez ensuite quinze jours pour refuser la proposition, sinon le classement
+    est acquis.
+  - >-
+    Au micro-BIC, un meublé classé bénéficie de 50 % d'abattement jusqu'à 83 600
+    € de recettes en 2026, contre 30 % et 15 000 € pour un meublé non classé.
+  - >-
+    Le classement change aussi la taxe de séjour : un tarif fixe par étoile au
+    lieu d'un pourcentage du prix de la nuitée. En Île-de-France, une taxe
+    additionnelle de 200 % s'y ajoute.
+  - >-
+    Avant de demander la visite, vérifiez les critères obligatoires qui posent
+    souvent problème en appartement : surface, accueil sur place, ascenseur,
+    équipements. Pour votre situation fiscale, voyez votre service des impôts ou
+    un expert-comptable.
 sources:
-  - nom: "Légifrance — Code du tourisme, articles D324-2 à D324-6-1 (classement des meublés de tourisme)"
-    url: "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006175549"
-  - nom: "Atout France — Tableau de classement des meublés de tourisme (référentiel 2022 V2)"
-    url: "https://www.atout-france.fr/sites/default/files/2025-12/R%C3%A9f%C3%A9rentiel%20de%20classement%20des%20meubl%C3%A9s%20de%20tourisme%202022%20V2.pdf"
-  - nom: "Atout France — Guide de contrôle du classement des meublés de tourisme"
-    url: "https://www.atout-france.fr/sites/default/files/2026-01/Guide%20de%20contr%C3%B4le%20-%20Meubl%C3%A9%20de%20tourisme.pdf"
-  - nom: "Atout France — FAQ Meublé de tourisme (mise à jour le 14 août 2026)"
-    url: "https://www.atout-france.fr/fr/classement/faq-meuble-de-tourisme"
-  - nom: "Direction générale des Entreprises — Les meublés de tourisme"
-    url: "https://www.entreprises.gouv.fr/fr/tourisme/conseils-strategie/meubles-de-tourisme"
-  - nom: "Service-Public.fr — Demande de classement d'un meublé de tourisme (Cerfa 11819*03)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R32445"
-  - nom: "Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée (vérifié le 15 avril 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744"
-  - nom: "impots.gouv.fr — Location meublée de tourisme : quel est le nouveau régime fiscal ? (modifié le 6 juillet 2026)"
-    url: "https://www.impots.gouv.fr/particulier/questions/je-suis-proprietaire-dune-location-meublee-de-tourisme-quel-est-le-nouveau"
-  - nom: "Service-Public.fr — Faire de sa résidence secondaire une location de vacances (vérifié le 21 mai 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2043"
-  - nom: "Service Public Entreprendre — Taxe de séjour touristique : quels sont les tarifs ? (vérifié le 1er janvier 2026)"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F31635"
-  - nom: "Légifrance — Code général des collectivités territoriales, article L2333-30"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042913417"
-  - nom: "Ville de Paris — Tarifs de la taxe de séjour en vigueur à partir du 1er janvier 2026"
-    url: "https://taxedesejour.paris.fr/includes/download/rv3R1V-Les-tarifs-en-vigueur-a-partir-du-1er-janvier-2026.pdf"
+  - nom: >-
+      Légifrance — Code du tourisme, articles D324-2 à D324-6-1 (classement des
+      meublés de tourisme)
+    url: 'https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006175549'
+  - nom: >-
+      Atout France — Tableau de classement des meublés de tourisme (référentiel
+      2022 V2)
+    url: >-
+      https://www.atout-france.fr/sites/default/files/2025-12/R%C3%A9f%C3%A9rentiel%20de%20classement%20des%20meubl%C3%A9s%20de%20tourisme%202022%20V2.pdf
+  - nom: Atout France — Guide de contrôle du classement des meublés de tourisme
+    url: >-
+      https://www.atout-france.fr/sites/default/files/2026-01/Guide%20de%20contr%C3%B4le%20-%20Meubl%C3%A9%20de%20tourisme.pdf
+  - nom: Atout France — FAQ Meublé de tourisme (mise à jour le 14 août 2026)
+    url: 'https://www.atout-france.fr/fr/classement/faq-meuble-de-tourisme'
+  - nom: Direction générale des Entreprises — Les meublés de tourisme
+    url: >-
+      https://www.entreprises.gouv.fr/fr/tourisme/conseils-strategie/meubles-de-tourisme
+  - nom: >-
+      Service-Public.fr — Demande de classement d'un meublé de tourisme (Cerfa
+      11819*03)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/R32445'
+  - nom: >-
+      Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée
+      (vérifié le 15 avril 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F32744'
+  - nom: >-
+      impots.gouv.fr — Location meublée de tourisme : quel est le nouveau régime
+      fiscal ? (modifié le 6 juillet 2026)
+    url: >-
+      https://www.impots.gouv.fr/particulier/questions/je-suis-proprietaire-dune-location-meublee-de-tourisme-quel-est-le-nouveau
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence secondaire une location de
+      vacances (vérifié le 21 mai 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2043'
+  - nom: >-
+      Service Public Entreprendre — Taxe de séjour touristique : quels sont les
+      tarifs ? (vérifié le 1er janvier 2026)
+    url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F31635'
+  - nom: >-
+      Légifrance — Code général des collectivités territoriales, article
+      L2333-30
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042913417'
+  - nom: >-
+      Ville de Paris — Tarifs de la taxe de séjour en vigueur à partir du 1er
+      janvier 2026
+    url: >-
+      https://taxedesejour.paris.fr/includes/download/rv3R1V-Les-tarifs-en-vigueur-a-partir-du-1er-janvier-2026.pdf
 faq:
-  - q: "Le classement est-il obligatoire pour louer sur Airbnb ou Booking ?"
-    a: "Non. La Direction générale des Entreprises le décrit comme une démarche facultative. Un logement non classé peut être loué en meublé de tourisme, à condition de respecter les règles de la commune (déclaration, numéro d'enregistrement, changement d'usage le cas échéant). Le classement n'en dispense pas : il s'ajoute à ces démarches et ouvre surtout un régime fiscal et une taxe de séjour différents."
-  - q: "Combien coûte la visite de classement ?"
-    a: "Aucun texte officiel consulté ne fixe de prix : chaque organisme accrédité ou agréé fixe ses tarifs et ses conditions générales de vente. Demandez deux ou trois devis à des organismes de la liste publiée par Atout France, en précisant la surface, le nombre de pièces, la capacité du logement et la catégorie visée."
-  - q: "Que se passe-t-il au bout de cinq ans ?"
-    a: "L'article D324-4 du Code du tourisme prononce le classement pour une durée de cinq ans ; les textes consultés ne prévoient pas de prolongation automatique. Pour rester classé, prévoyez une nouvelle demande et une nouvelle visite avant l'échéance. En cas d'expiration en cours d'année, demandez à votre service des impôts et à votre mairie comment traiter les recettes et la taxe de séjour."
-  - q: "Faut-il refaire le classement si la capacité d'accueil ou le propriétaire change ?"
-    a: "Oui, selon Atout France. Un changement de propriétaire, succession comprise, impose une nouvelle demande, car la décision porte le nom du loueur. Retirer un couchage ou modifier la capacité d'accueil aussi, car la décision indique le nombre de personnes accueillies. Pensez alors à mettre à jour vos annonces et votre déclaration en mairie."
+  - q: Le classement est-il obligatoire pour louer sur Airbnb ou Booking ?
+    a: >-
+      Non. La Direction générale des Entreprises le décrit comme une démarche
+      facultative. Un logement non classé peut être loué en meublé de tourisme,
+      à condition de respecter les règles de la commune (déclaration, numéro
+      d'enregistrement, changement d'usage le cas échéant). Le classement n'en
+      dispense pas : il s'ajoute à ces démarches et ouvre surtout un régime
+      fiscal et une taxe de séjour différents.
+  - q: Combien coûte la visite de classement ?
+    a: >-
+      Aucun texte officiel consulté ne fixe de prix : chaque organisme accrédité
+      ou agréé fixe ses tarifs et ses conditions générales de vente. Demandez
+      deux ou trois devis à des organismes de la liste publiée par Atout France,
+      en précisant la surface, le nombre de pièces, la capacité du logement et
+      la catégorie visée.
+  - q: Que se passe-t-il au bout de cinq ans ?
+    a: >-
+      L'article D324-4 du Code du tourisme prononce le classement pour une durée
+      de cinq ans ; les textes consultés ne prévoient pas de prolongation
+      automatique. Pour rester classé, prévoyez une nouvelle demande et une
+      nouvelle visite avant l'échéance. En cas d'expiration en cours d'année,
+      demandez à votre service des impôts et à votre mairie comment traiter les
+      recettes et la taxe de séjour.
+  - q: >-
+      Faut-il refaire le classement si la capacité d'accueil ou le propriétaire
+      change ?
+    a: >-
+      Oui, selon Atout France. Un changement de propriétaire, succession
+      comprise, impose une nouvelle demande, car la décision porte le nom du
+      loueur. Retirer un couchage ou modifier la capacité d'accueil aussi, car
+      la décision indique le nombre de personnes accueillies. Pensez alors à
+      mettre à jour vos annonces et votre déclaration en mairie.
+image: /images/blog/classement-meuble-de-tourisme-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Le classement en meublé de tourisme est une note officielle, de 1 à 5 étoiles, attribuée après la visite d'un organisme indépendant. Il est facultatif, mais il change deux choses qui comptent pour un propriétaire en Île-de-France : l'impôt sur vos recettes au micro-BIC et la taxe de séjour payée par vos voyageurs. Voici la démarche, les délais, la façon dont la note se calcule et les critères qui bloquent souvent un appartement, lus aujourd'hui dans les textes.
 
