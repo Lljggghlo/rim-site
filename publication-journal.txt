@@ -1,4 +1,4 @@
-✔ Couverture classement-meuble-de-tourisme : File:Modern kitchen and dining area in a bright apartment on a sunny day with simple decor and furniture.jpg (CC BY 2.0, 33 ko)
+✔ Photo 1 de classement-meuble-de-tourisme : File:DSC 8588 Cozy elegant bedroom with plush bedding soft ambient lighting and sliding glass doors opening to a private outdoor space.jpg (CC BY-SA 4.0)
 1 image(s) préparée(s).
 
 > build
@@ -8,10 +8,8 @@
   Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 5 page(s) modifiée(s), dont /, /blog, /blog/classement-meuble-de-tourisme
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/classement-meuble-de-tourisme
 ✔ classement-meuble-de-tourisme — 2640 mots, 7 parties, 6 liens internes, 12 sources (12 officielles)
-✔ fiscalite-airbnb-micro-bic-reel — 2410 mots, 8 parties, 7 liens internes, 10 sources (10 officielles)
-✔ loi-le-meur-ce-qui-change — 2600 mots, 8 parties, 10 liens internes, 11 sources (11 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -20,13 +18,13 @@
   Articles publiés : 12 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-11-30T05:48:16.730Z",
+ "date": "2026-11-30T05:53:41.684Z",
  "ok": true,
  "pages_controlees": 56,
  "articles_en_ligne": 12,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/classement-meuble-de-tourisme",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 8,
   "reponse": 200
