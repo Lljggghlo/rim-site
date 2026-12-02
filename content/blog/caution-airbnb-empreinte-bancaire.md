@@ -12,9 +12,7 @@ requete: caution Airbnb
 image_source: >-
   File:Modern living room with stylish furniture and a view of the outdoors in a
   cozy apartment setting.jpg
-image_alt: >-
-  Salon d'appartement avec canapé en suédine marron, table basse en bois et
-  grandes fenêtres lumineuses
+image_alt: "Salon d'appartement avec canapé camel, table basse sombre, tasses de café et porte-fenêtre ouverte sur un balcon"
 verifie: 2026-12-02T00:00:00.000Z
 essentiel:
   - >-
