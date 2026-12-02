@@ -1,39 +1,94 @@
 ---
-title: "Caution Airbnb et empreinte bancaire : ce que permettent Airbnb, Booking.com et le direct"
-seo_title: "Caution Airbnb et empreinte bancaire | Rim Conciergerie"
-description: "Caution Airbnb : qui peut en demander, ce que permet Booking.com, comment fonctionne une empreinte bancaire et quoi écrire dans le contrat en direct."
-date: 2026-12-02
-categorie: "Dégâts et litiges"
-requete: "caution Airbnb"
-image_source: "File:Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting.jpg"
-image_alt: "Salon d'appartement avec canapé en suédine marron, table basse en bois et grandes fenêtres lumineuses"
-verifie: 2026-12-02
+title: >-
+  Caution Airbnb et empreinte bancaire : ce que permettent Airbnb, Booking.com
+  et le direct
+seo_title: Caution Airbnb et empreinte bancaire | Rim Conciergerie
+description: >-
+  Caution Airbnb : qui peut en demander, ce que permet Booking.com, comment
+  fonctionne une empreinte bancaire et quoi écrire dans le contrat en direct.
+date: 2026-12-02T00:00:00.000Z
+categorie: Dégâts et litiges
+requete: caution Airbnb
+image_source: >-
+  File:Modern living room with stylish furniture and a view of the outdoors in a
+  cozy apartment setting.jpg
+image_alt: >-
+  Salon d'appartement avec canapé en suédine marron, table basse en bois et
+  grandes fenêtres lumineuses
+verifie: 2026-12-02T00:00:00.000Z
 essentiel:
-  - "Sur Airbnb, la plupart des hôtes n'ont pas le droit de demander une caution ni une empreinte bancaire. Les dégâts se réclament par le Centre de résolution, dans les 14 jours qui suivent le départ."
-  - "Sur Booking.com, vous choisissez entre un dépôt de garantie que vous gérez vous-même, versé avant l'arrivée, et un programme de protection contre les dommages, sans somme bloquée à l'avance."
-  - "En réservation directe, le contrat de location écrit doit indiquer le montant du dépôt de garantie, son mode et son délai de restitution."
-  - "Une empreinte bancaire n'est pas un débit, mais elle expire : en principe 30 jours au plus selon le gouvernement, souvent 7 jours pour un paiement en ligne. Elle se pose près de l'arrivée, pas à la réservation."
-  - "Quelle que soit la formule, ce qui permet de retenir une somme, c'est la preuve : état du logement daté avant et après le séjour, photos, factures."
+  - >-
+    Sur Airbnb, la plupart des hôtes n'ont pas le droit de demander une caution
+    ni une empreinte bancaire. Les dégâts se réclament par le Centre de
+    résolution, dans les 14 jours qui suivent le départ.
+  - >-
+    Sur Booking.com, vous choisissez entre un dépôt de garantie que vous gérez
+    vous-même, versé avant l'arrivée, et un programme de protection contre les
+    dommages, sans somme bloquée à l'avance.
+  - >-
+    En réservation directe, le contrat de location écrit doit indiquer le
+    montant du dépôt de garantie, son mode et son délai de restitution.
+  - >-
+    Une empreinte bancaire n'est pas un débit, mais elle expire : en principe 30
+    jours au plus selon le gouvernement, souvent 7 jours pour un paiement en
+    ligne. Elle se pose près de l'arrivée, pas à la réservation.
+  - >-
+    Quelle que soit la formule, ce qui permet de retenir une somme, c'est la
+    preuve : état du logement daté avant et après le séjour, photos, factures.
 sources:
-  - nom: "Airbnb, centre d'aide — Tarification et transparence des paiements (dépôts de garantie)"
-    url: "https://www.airbnb.fr/help/article/2799"
-  - nom: "Airbnb — Conditions de service pour les utilisateurs européens (mise à jour du 5 février 2026)"
-    url: "https://assets.airbnb.com/help/2026_Terms_of_Service_for_European_Users_-_French.pdf"
-  - nom: "Booking.com pour les partenaires — Ce qu'il faut savoir sur les conditions relatives aux dommages"
-    url: "https://partner.booking.com/fr/aide/conditions-paiements/paiements-clients/tout-ce-que-vous-devez-savoir-sur-les-conditions"
-  - nom: "Service-Public.fr — Règles d'une location de vacances entre particuliers (meublé de tourisme), vérifié le 20/08/2026"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2045"
-  - nom: "Assemblée nationale — Question écrite n° 10043, encadrement des cautions et empreintes bancaires, réponse publiée au JO le 31/03/2026"
-    url: "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10043"
-  - nom: "Stripe, documentation — Bloquer un montant sur un moyen de paiement (durées de validité des autorisations)"
-    url: "https://docs.stripe.com/payments/place-a-hold-on-a-payment-method"
+  - nom: >-
+      Airbnb, centre d'aide — Tarification et transparence des paiements (dépôts
+      de garantie)
+    url: 'https://www.airbnb.fr/help/article/2799'
+  - nom: >-
+      Airbnb — Conditions de service pour les utilisateurs européens (mise à
+      jour du 5 février 2026)
+    url: >-
+      https://assets.airbnb.com/help/2026_Terms_of_Service_for_European_Users_-_French.pdf
+  - nom: >-
+      Booking.com pour les partenaires — Ce qu'il faut savoir sur les conditions
+      relatives aux dommages
+    url: >-
+      https://partner.booking.com/fr/aide/conditions-paiements/paiements-clients/tout-ce-que-vous-devez-savoir-sur-les-conditions
+  - nom: >-
+      Service-Public.fr — Règles d'une location de vacances entre particuliers
+      (meublé de tourisme), vérifié le 20/08/2026
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2045'
+  - nom: >-
+      Assemblée nationale — Question écrite n° 10043, encadrement des cautions
+      et empreintes bancaires, réponse publiée au JO le 31/03/2026
+    url: 'https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE10043'
+  - nom: >-
+      Stripe, documentation — Bloquer un montant sur un moyen de paiement
+      (durées de validité des autorisations)
+    url: 'https://docs.stripe.com/payments/place-a-hold-on-a-payment-method'
 faq:
-  - q: "Peut-on demander une caution par chèque ou en espèces à un voyageur Airbnb ?"
-    a: "En règle générale, non. Les conditions de service d'Airbnb interdisent de demander ou d'accepter un paiement en dehors de la plateforme, et son centre d'aide indique que la plupart des hôtes ne peuvent pas facturer de dépôt de garantie. Seuls certains hôtes, dont des hôtes connectés par un logiciel, et les hôtels y sont autorisés, à condition de l'afficher avant la réservation."
-  - q: "Dans quel délai faut-il rendre une caution de location saisonnière ?"
-    a: "Cela dépend du canal. Sur Airbnb, quand un hôte autorisé a pris un dépôt, il doit le rendre ou lever l'autorisation dans les 7 jours qui suivent le départ s'il n'y a pas de dégât. Sur Booking.com, ce sont les conditions affichées à la réservation qui s'appliquent. En direct, c'est le contrat écrit qui fixe le délai."
-  - q: "Une empreinte bancaire débite-t-elle le compte du voyageur ?"
-    a: "Non, tant qu'elle n'est pas encaissée. La somme est bloquée sur le compte du voyageur, puis libérée, ou débitée en partie si des dégâts sont justifiés. Si le blocage n'est pas levé, le voyageur peut interroger sa banque sur l'état de la pré-autorisation, puis demander la levée au loueur."
+  - q: >-
+      Peut-on demander une caution par chèque ou en espèces à un voyageur Airbnb
+      ?
+    a: >-
+      En règle générale, non. Les conditions de service d'Airbnb interdisent de
+      demander ou d'accepter un paiement en dehors de la plateforme, et son
+      centre d'aide indique que la plupart des hôtes ne peuvent pas facturer de
+      dépôt de garantie. Seuls certains hôtes, dont des hôtes connectés par un
+      logiciel, et les hôtels y sont autorisés, à condition de l'afficher avant
+      la réservation.
+  - q: Dans quel délai faut-il rendre une caution de location saisonnière ?
+    a: >-
+      Cela dépend du canal. Sur Airbnb, quand un hôte autorisé a pris un dépôt,
+      il doit le rendre ou lever l'autorisation dans les 7 jours qui suivent le
+      départ s'il n'y a pas de dégât. Sur Booking.com, ce sont les conditions
+      affichées à la réservation qui s'appliquent. En direct, c'est le contrat
+      écrit qui fixe le délai.
+  - q: Une empreinte bancaire débite-t-elle le compte du voyageur ?
+    a: >-
+      Non, tant qu'elle n'est pas encaissée. La somme est bloquée sur le compte
+      du voyageur, puis libérée, ou débitée en partie si des dégâts sont
+      justifiés. Si le blocage n'est pas levé, le voyageur peut interroger sa
+      banque sur l'état de la pré-autorisation, puis demander la levée au
+      loueur.
+image: /images/blog/caution-airbnb-empreinte-bancaire-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 « Faut-il demander une caution sur Airbnb ? » C'est l'une des premières questions des propriétaires qui se lancent. La réponse courte : sur Airbnb, la plupart des hôtes n'en ont pas le droit ; sur Booking.com, c'est une option ; en direct, c'est votre contrat qui décide. Voici ce que permet chaque canal, comment fonctionne une empreinte bancaire, et ce qui protège vraiment votre logement.
 
