@@ -1,11 +1,11 @@
 {
- "date": "2026-12-02T05:46:18.072Z",
+ "date": "2026-12-02T05:51:38.561Z",
  "ok": true,
  "pages_controlees": 57,
  "articles_en_ligne": 13,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/caution-airbnb-empreinte-bancaire",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 46,
   "reponse": 200

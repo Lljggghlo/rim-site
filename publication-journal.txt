@@ -1,5 +1,4 @@
-✔ Couverture caution-airbnb-empreinte-bancaire : File:Modern living room with stylish furniture and a view of the outdoors in a cozy apartment setting.jpg (CC BY 2.0, 76 ko)
-1 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -8,10 +7,8 @@
   Articles publiés : 13 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 5 page(s) modifiée(s), dont /, /blog, /blog/caution-airbnb-empreinte-bancaire
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/caution-airbnb-empreinte-bancaire
 ✔ caution-airbnb-empreinte-bancaire — 1953 mots, 7 parties, 6 liens internes, 6 sources (2 officielles)
-✔ degats-voyageur-aircover-booking — 1332 mots, 7 parties, 5 liens internes, 4 sources (1 officielles)
-✔ demarches-mettre-logement-airbnb — 1965 mots, 8 parties, 14 liens internes, 9 sources (9 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -20,13 +17,13 @@
   Articles publiés : 13 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-02T05:46:18.072Z",
+ "date": "2026-12-02T05:51:38.561Z",
  "ok": true,
  "pages_controlees": 57,
  "articles_en_ligne": 13,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/caution-airbnb-empreinte-bancaire",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 46,
   "reponse": 200
