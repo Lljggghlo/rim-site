@@ -3,7 +3,7 @@ title: "Dégâts d'un voyageur : ce que prévoient Airbnb et Booking.com"
 seo_title: "Dégâts voyageur Airbnb et Booking | Rim Conciergerie"
 description: "Un voyageur a abîmé votre logement ? AirCover d'Airbnb, protection contre les dommages de Booking.com, délais et preuves : la marche à suivre."
 date: 2026-11-12
-modif: 2026-11-29
+modif: 2026-12-02
 categorie: "Dégâts et litiges"
 requete: "dégâts voyageur Airbnb"
 image: "/images/blog/degats-voyageur-aircover-booking-1200.webp"
@@ -67,7 +67,7 @@ D'après [la page d'aide de Booking.com pour les partenaires](https://partner.bo
 3. Booking.com contacte le voyageur et lui demande de couvrir les frais.
 4. Si la demande est acceptée, Booking.com vous verse le montant par virement bancaire.
 
-Le montant demandé ne peut dépasser ni la valeur des dommages, ni le maximum que vous avez fixé. Booking.com note aussi que les dépôts de garantie entraînent généralement moins de réservations et plus d'annulations.
+Le montant demandé ne peut dépasser ni la valeur des dommages, ni le maximum que vous avez fixé. Pour comparer ce programme au dépôt de garantie, et à ce qui est possible sur Airbnb ou en direct, voyez notre guide sur [la caution Airbnb et l'empreinte bancaire](/blog/caution-airbnb-empreinte-bancaire). Booking.com note aussi que les dépôts de garantie entraînent généralement moins de réservations et plus d'annulations.
 
 Booking.com accepte les dommages au mobilier et aux équipements, les dégâts des eaux, les trous dans les murs, un nettoyage par un tiers en cas de désordre important (facture exigée), les clés perdues. Il refuse le nettoyage courant, le fait de fumer ou de laisser les pièces en désordre, les animaux non autorisés ou les personnes en trop.
 
