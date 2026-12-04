@@ -11,7 +11,7 @@ date: 2026-12-04T00:00:00.000Z
 categorie: Fiscalité
 requete: taxe de séjour Airbnb
 image_source: 'File:Inside-apartment-design-home (24244145021).jpg'
-image_alt: 'Intérieur d''appartement contemporain meublé, vu depuis la pièce de vie'
+image_alt: 'Pièce de vie d''un loft aux murs blancs et en briques, vases noirs sur une console, canapé gris et tabourets en bois'
 verifie: 2026-12-04T00:00:00.000Z
 essentiel:
   - >-
