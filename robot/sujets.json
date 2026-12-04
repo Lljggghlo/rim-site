@@ -157,9 +157,9 @@
    "intention": "information",
    "priorite": 1,
    "angle": "Collecte par les plateformes, cas de la réservation en direct, taxe additionnelle régionale, meublé classé ou non. Exemple de Saint-Quentin-en-Yvelines (guide de l'agglomération).",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "taxe-de-sejour-airbnb",
+   "publie_le": "2026-12-04",
    "volume": 720
   },
   {

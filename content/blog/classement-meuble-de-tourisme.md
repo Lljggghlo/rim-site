@@ -5,6 +5,7 @@ description: >-
   Classement meublé de tourisme : étapes, délais, calcul des points, critères
   qui bloquent un appartement, effet sur le micro-BIC et la taxe de séjour.
 date: 2026-11-30T00:00:00.000Z
+modif: 2026-12-04
 categorie: Fiscalité
 requete: classement meublé de tourisme
 image_source: >-
@@ -252,7 +253,7 @@ La règle du pourcentage figure à l'[article L2333-30 du Code général des col
 
 À Paris, les [tarifs de la taxe de séjour en vigueur depuis le 1er janvier 2026](https://taxedesejour.paris.fr/includes/download/rv3R1V-Les-tarifs-en-vigueur-a-partir-du-1er-janvier-2026.pdf) donnent la mesure de l'écart. Un meublé 3 étoiles coûte 5,53 € par adulte et par nuit, parts départementale et régionales comprises. Un meublé non classé paie 5 % du coût de la nuitée par personne hors taxes, plus les parts additionnelles, dans la limite de 15,93 €.
 
-> [!EXEMPLE] Une nuit à 200 € hors taxes pour quatre voyageurs à Paris, soit 50 € par personne (mineurs compris dans la division) : non classé, 5 % donnent 2,50 €, et les parts additionnelles portent la taxe à environ 8,13 € par adulte. Classé 3 étoiles, elle serait de 5,53 €. Calcul indicatif : le simulateur de la Ville de Paris fait foi.
+> [!EXEMPLE] Une nuit à 200 € hors taxes pour quatre voyageurs à Paris, soit 50 € par personne (mineurs compris dans la division) : non classé, 5 % donnent 2,50 €, et les parts additionnelles portent la taxe à environ 8,13 € par adulte. Classé 3 étoiles, elle serait de 5,53 €. Calcul indicatif : le simulateur de la Ville de Paris fait foi. Le calcul complet, commune par commune, figure dans notre guide de la [taxe de séjour Airbnb](/blog/taxe-de-sejour-airbnb).
 
 Cet écart ne touche pas directement vos recettes, puisque le voyageur paie la taxe. Mais il pèse sur le prix total affiché, surtout pour les logements chers et les séjours en groupe, où le pourcentage grimpe avec le prix de la nuitée. Si votre logement est dans la capitale, notre page [conciergerie Airbnb à Paris](/conciergerie-airbnb-paris) décrit ce que nous prenons en charge sur place.
 

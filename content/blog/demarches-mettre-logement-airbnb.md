@@ -10,7 +10,7 @@ requete: démarches avant de mettre son logement sur Airbnb
 image_source: 'File:Immeuble_haussmannien_à_Paris_(52169315349).jpg'
 image_alt: 'Façade en pierre d''un immeuble haussmannien à Paris, avec ses balcons'
 verifie: 2026-11-15T00:00:00.000Z
-modif: 2026-12-02
+modif: 2026-12-04
 essentiel:
   - >-
     Tout part d'une question : le logement est-il votre résidence principale
@@ -182,7 +182,7 @@ Deux points se règlent avant le premier voyageur : prévenir votre assureur que
 
 **L'assurance.** Les protections des plateformes ne remplacent pas un contrat : Airbnb précise elle-même que sa garantie dommages n'est pas une assurance. Prévenez votre assureur et demandez par écrit ce que couvre votre contrat quand le logement est loué à des voyageurs. En copropriété, l'assurance propriétaire non occupant est obligatoire. Nous détaillons ce que prévoient les plateformes dans notre article sur les [dégâts causés par un voyageur](/blog/degats-voyageur-aircover-booking), et ce qui est permis en matière de [caution Airbnb et d'empreinte bancaire](/blog/caution-airbnb-empreinte-bancaire).
 
-**La taxe de séjour.** Elle est fixée par la commune ou l'intercommunalité et payée par le voyageur. Prenons l'exemple de [Saint-Quentin-en-Yvelines](/conciergerie-airbnb-saint-quentin-en-yvelines), où elle est intercommunale : d'après le [guide de l'agglomération](https://www.saint-quentin-en-yvelines.fr/wp-content/uploads/2024/02/Guide-pratique-taxe-de-sejour-2024.pdf), quand la plateforme est intermédiaire de paiement, c'est elle qui collecte la taxe et la déclare. Pour une réservation prise en direct, c'est à vous de la collecter et de la déclarer, chaque trimestre.
+**La taxe de séjour.** Elle est fixée par la commune ou l'intercommunalité et payée par le voyageur. Prenons l'exemple de [Saint-Quentin-en-Yvelines](/conciergerie-airbnb-saint-quentin-en-yvelines), où elle est intercommunale : d'après le [guide de l'agglomération](https://www.saint-quentin-en-yvelines.fr/wp-content/uploads/2024/02/Guide-pratique-taxe-de-sejour-2024.pdf), quand la plateforme est intermédiaire de paiement, c'est elle qui collecte la taxe et la déclare. Pour une réservation prise en direct, c'est à vous de la collecter et de la déclarer, chaque trimestre. Le calcul, les taxes additionnelles franciliennes et le rôle de chaque plateforme sont détaillés dans notre guide de la [taxe de séjour Airbnb en Île-de-France](/blog/taxe-de-sejour-airbnb).
 
 ## Étape 6 : publier l'annonce dans les règles
 
