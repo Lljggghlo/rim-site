@@ -4,24 +4,26 @@ title: >-
   déclarer
 seo_title: Taxe de séjour Airbnb en Île-de-France | Rim Conciergerie
 description: >-
-  Taxe de séjour Airbnb en Île-de-France : calcul pas à pas, taxes additionnelles, rôle d'Airbnb et de Booking, obligations en direct. Vérifié en 2026.
-date: 2026-12-04
+  Taxe de séjour Airbnb en Île-de-France : calcul pas à pas, taxes
+  additionnelles, rôle d'Airbnb et de Booking, obligations en direct. Vérifié en
+  2026.
+date: 2026-12-04T00:00:00.000Z
 categorie: Fiscalité
 requete: taxe de séjour Airbnb
-image_source: "File:Inside-apartment-design-home (24244145021).jpg"
-image_alt: "Intérieur d'appartement contemporain meublé, vu depuis la pièce de vie"
-verifie: 2026-12-04
+image_source: 'File:Inside-apartment-design-home (24244145021).jpg'
+image_alt: 'Intérieur d''appartement contemporain meublé, vu depuis la pièce de vie'
+verifie: 2026-12-04T00:00:00.000Z
 essentiel:
   - >-
-    Pour un meublé non classé, la taxe de séjour est payée par le voyageur,
-    pas par le propriétaire. Sur
-    Airbnb, c'est la plateforme qui la collecte et la reverse : elle y est
-    obligée quand elle encaisse le paiement pour un loueur non professionnel.
+    Pour un meublé non classé, la taxe de séjour est payée par le voyageur, pas
+    par le propriétaire. Sur Airbnb, c'est la plateforme qui la collecte et la
+    reverse : elle y est obligée quand elle encaisse le paiement pour un loueur
+    non professionnel.
   - >-
     En Île-de-France, trois taxes additionnelles s'ajoutent au tarif voté par la
     commune : 15 % pour la Société des grands projets, 200 % pour Île-de-France
-    Mobilités et, là où le département l'a votée, 10 % pour le département.
-    Le tarif de base est multiplié par 3,15, ou par 3,25 avec la part
+    Mobilités et, là où le département l'a votée, 10 % pour le département. Le
+    tarif de base est multiplié par 3,15, ou par 3,25 avec la part
     départementale, comme à Paris et à Versailles.
   - >-
     Pour un meublé non classé, la commune applique 1 % à 5 % du prix de la nuit
@@ -46,25 +48,25 @@ sources:
       tarifs ?, vérifié le 01/01/2026
     url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F31635'
   - nom: >-
-      Légifrance — Code général des collectivités territoriales, article L2333-30
-      (tarifs et taux)
+      Légifrance — Code général des collectivités territoriales, article
+      L2333-30 (tarifs et taux)
     url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051200799'
   - nom: >-
-      Légifrance — Code général des collectivités territoriales, article L2333-34
-      (collecte et reversement par les plateformes), en vigueur depuis le
-      21/02/2026
+      Légifrance — Code général des collectivités territoriales, article
+      L2333-34 (collecte et reversement par les plateformes), en vigueur depuis
+      le 21/02/2026
     url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053544103'
   - nom: >-
       Légifrance — Code général des collectivités territoriales, article
       L2333-34-1 (amendes)
     url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000039278765'
   - nom: >-
-      Légifrance — Code général des collectivités territoriales, article L2531-17
-      (taxe additionnelle régionale de 15 %)
+      Légifrance — Code général des collectivités territoriales, article
+      L2531-17 (taxe additionnelle régionale de 15 %)
     url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048704475'
   - nom: >-
-      Légifrance — Code général des collectivités territoriales, article L2531-18
-      (taxe additionnelle de 200 % au profit d'Île-de-France Mobilités)
+      Légifrance — Code général des collectivités territoriales, article
+      L2531-18 (taxe additionnelle de 200 % au profit d'Île-de-France Mobilités)
     url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000048799449'
   - nom: >-
       Collectivites-locales.gouv.fr (DGCL) — Guide pratique des taxes de séjour,
@@ -91,7 +93,7 @@ sources:
       https://saint-quentin-en-yvelines.fr/vivre-ici/logement-et-urbanisme/trouver-un-logement/taxe-de-sejour/
   - nom: DGFiP — Tarifs de la taxe de séjour par commune
     url: 'https://taxesejour.impots.gouv.fr/FR/'
-  - nom: Airbnb, centre d'aide — Taxe de séjour en France
+  - nom: 'Airbnb, centre d''aide — Taxe de séjour en France'
     url: 'https://www.airbnb.com/help/article/2284'
 faq:
   - q: Les enfants paient-ils la taxe de séjour ?
@@ -122,6 +124,8 @@ faq:
       propres tarifs par une délibération prise avant le 1er juillet, pour le
       1er janvier suivant. Vérifiez le tarif 2027 de votre commune en janvier,
       sur son site ou sur celui de la DGFiP.
+image: /images/blog/taxe-de-sejour-airbnb-1200.webp
+image_credit: 'www.Pixel.la Free Stock Photos, CC0, via Wikimedia Commons'
 ---
 La taxe de séjour Airbnb inquiète souvent les propriétaires qui se lancent : faut-il la payer, la déclarer, la reverser ? La réponse courte : elle est payée par le voyageur, et Airbnb la collecte à votre place. Mais en Île-de-France, son montant dépend de trois taxes additionnelles, du classement du logement et de votre commune. Voici comment elle se calcule, qui fait quoi selon le canal de réservation, et ce que votre collectivité peut encore vous demander.
 
