@@ -1,13 +1,13 @@
 {
- "date": "2026-12-03T08:16:07.009Z",
+ "date": "2026-12-04T05:51:21.770Z",
  "ok": true,
- "pages_controlees": 57,
- "articles_en_ligne": 13,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 59,
+ "articles_en_ligne": 14,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/taxe-de-sejour-airbnb",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 5,
+  "envoyees": 8,
   "reponse": 200
  },
  "erreurs": [],
