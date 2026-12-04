@@ -6,7 +6,9 @@
 ✔ Site généré dans dist/ : 63 pages HTML, 59 dans le sitemap (2026-12-04).
   Articles publiés : 14 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
-Aucun article à contrôler.
+⚠ 1 point(s) à vérifier :
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 5 page(s) modifiée(s), dont /, /blog, /blog/theme/fiscalite
+✔ taxe-de-sejour-airbnb — 2461 mots, 8 parties, 8 liens internes, 14 sources (13 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -15,7 +17,7 @@ Aucun article à contrôler.
   Articles publiés : 14 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-04T05:56:17.295Z",
+ "date": "2026-12-04T06:00:38.158Z",
  "ok": true,
  "pages_controlees": 59,
  "articles_en_ligne": 14,
