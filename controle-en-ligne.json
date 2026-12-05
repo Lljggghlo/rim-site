@@ -1,13 +1,13 @@
 {
- "date": "2026-12-04T15:21:41.699Z",
+ "date": "2026-12-05T15:56:05.641Z",
  "ok": true,
  "pages_controlees": 59,
  "articles_en_ligne": 14,
- "jours_depuis_dernier_article": 0,
+ "jours_depuis_dernier_article": 1,
  "article_attendu": null,
  "article_en_ligne": null,
  "indexnow": {
-  "envoyees": 8,
+  "envoyees": 6,
   "reponse": 200
  },
  "erreurs": [],
