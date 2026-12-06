@@ -3,7 +3,7 @@ title: "Conciergerie Airbnb ou gestion seul : comment choisir ?"
 seo_title: "Conciergerie Airbnb ou gérer seul ? | Rim Conciergerie"
 description: "Gérer seul sa location Airbnb, prendre un co-hôte ou passer par une conciergerie : temps, coût, risques, et les questions à poser avant de signer."
 date: 2026-10-31
-modif: 2026-11-29
+modif: 2026-12-06
 categorie: "Gestion"
 requete: "conciergerie Airbnb ou gérer seul"
 image: "/images/blog/conciergerie-airbnb-ou-gerer-seul-1200.webp"
@@ -118,7 +118,7 @@ Si vous choisissez une conciergerie, cinq questions suffisent à écarter la plu
 1. **Sur quel compte arrivent les loyers ?** Le plus simple pour vous : les plateformes vous les versent directement.
 2. **Sur quel compte sont publiées les annonces ?** Sur le vôtre, vous gardez l'historique et les commentaires si vous changez de prestataire.
 3. **Comment le ménage est-il contrôlé ?** Demandez une preuve concrète à chaque passage, pas une promesse.
-4. **Quelle est la durée du contrat, et comment en sortir ?** Durée, reconduction, préavis : tout doit être écrit.
+4. **Quelle est la durée du contrat, et comment en sortir ?** Durée, reconduction, préavis : tout doit être écrit. Les règles de la loi sur la reconduction et la rétractation sont détaillées dans notre article sur la [fin d'un contrat de conciergerie](/blog/fin-contrat-conciergerie).
 5. **Sur quoi porte la commission ?** Sur les recettes brutes ou nettes, avant ou après le ménage.
 
 > [!TERRAIN] Chez Rim Conciergerie, basée à [Guyancourt](/conciergerie-airbnb-guyancourt), vos annonces sont publiées sur vos comptes Airbnb et Booking, et les plateformes vous versent les loyers directement. Chaque ménage est filmé avant et après, en vidéo horodatée et géolocalisée. La commission porte sur les recettes locatives nettes, et le contrat dure 12 mois avec un préavis d'un mois avant l'échéance.

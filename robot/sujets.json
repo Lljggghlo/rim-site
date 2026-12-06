@@ -707,6 +707,24 @@
    "volume": 30
   },
   {
+   "id": 57,
+   "titre": "Gestion du linge Airbnb : fourni, loué ou blanchisserie, comment s'organiser",
+   "requete": "linge Airbnb",
+   "secondaires": [
+    "gestion du linge Airbnb",
+    "gestion du linge Airbnb Île-de-France",
+    "blanchisserie location courte durée"
+   ],
+   "categorie": "Gestion",
+   "intention": "informationnelle",
+   "priorite": 3,
+   "volume": 30,
+   "angle": "Idée Search Console (06/12/2026) : requêtes « gestion linge airbnb » (position 31) et « gestion du linge airbnb île-de-france » (position 10) servies par /blog/menage-airbnb-organisation-frais, qui ne traite le linge qu'en passant. Quantités de parures par logement, propriétaire ou prestataire, location de linge et blanchisserie, règles Airbnb sur les draps (à vérifier sur airbnb.fr). Comparer avec l'article ménage avant d'écrire : écarter si l'angle se recoupe.",
+   "statut": "a_faire",
+   "slug": null,
+   "publie_le": null
+  },
+  {
    "id": 13,
    "titre": "Optimiser son annonce Airbnb : ce qui fait réserver, dans l'ordre",
    "requete": "optimiser annonce Airbnb",
