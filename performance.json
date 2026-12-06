@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29T10:44:55.920Z",
+ "date": "2026-12-06T10:39:26.204Z",
  "profil": "téléphone (Lighthouse, mesure de laboratoire)",
  "seuils": {
   "lcp_s": 2.5,
@@ -8,13 +8,13 @@
  "pages": [
   {
    "page": "/",
-   "performance": 88,
+   "performance": 85,
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 2.04,
+   "lcp_s": 2.11,
    "cls": 0,
-   "tbt_ms": 437,
+   "tbt_ms": 539,
    "fcp_s": 1.51,
    "poids_ko": 317,
    "a_corriger": [
@@ -45,14 +45,13 @@
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 2.18,
+   "lcp_s": 2.09,
    "cls": 0,
-   "tbt_ms": 0,
-   "fcp_s": 1.21,
+   "tbt_ms": 2,
+   "fcp_s": 1.26,
    "poids_ko": 252,
    "a_corriger": [
     "Eliminate render-blocking resources",
-    "Reduce unused CSS",
     "Properly size images"
    ]
   },
@@ -62,8 +61,8 @@
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 1.54,
-   "cls": 0,
+   "lcp_s": 1.51,
+   "cls": 0.002,
    "tbt_ms": 0,
    "fcp_s": 1.21,
    "poids_ko": 151,
@@ -73,24 +72,23 @@
    ]
   },
   {
-   "page": "/blog/reglementation-airbnb-paris",
-   "performance": 96,
+   "page": "/blog/taxe-de-sejour-airbnb",
+   "performance": 98,
    "seo": 100,
    "accessibilite": 100,
    "bonnes_pratiques": 100,
-   "lcp_s": 2.66,
+   "lcp_s": 2.18,
    "cls": 0,
    "tbt_ms": 0,
    "fcp_s": 1.51,
-   "poids_ko": 311,
+   "poids_ko": 212,
    "a_corriger": [
     "Eliminate render-blocking resources",
+    "Minify CSS",
     "Reduce unused CSS",
     "Properly size images"
    ]
   }
  ],
- "alertes": [
-  "/blog/reglementation-airbnb-paris : LCP 2.66 s, CLS 0, SEO 100"
- ]
+ "alertes": []
 }

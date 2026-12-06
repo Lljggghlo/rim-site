@@ -37,3 +37,15 @@ Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page h
 | /blog/reglementation-airbnb-paris | 96 | 100 | 2.66 | 0 | 0 | 311 |
 
 Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger : /blog/reglementation-airbnb-paris : LCP 2.66 s, CLS 0, SEO 100.
+
+## Vitesse du site sur téléphone (Lighthouse, 2026-12-06)
+
+| Page | Performance | SEO | LCP (s) | CLS | Blocage (ms) | Poids (ko) |
+|---|---|---|---|---|---|---|
+| / | 85 | 100 | 2.11 | 0 | 539 | 317 |
+| /gestion-airbnb-booking | 100 | 100 | 1.58 | 0 | 0 | 153 |
+| /conciergerie-airbnb-versailles | 99 | 100 | 2.09 | 0 | 2 | 252 |
+| /estimation | 100 | 100 | 1.51 | 0.002 | 0 | 151 |
+| /blog/taxe-de-sejour-airbnb | 98 | 100 | 2.18 | 0 | 0 | 212 |
+
+Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page hors seuil.
