@@ -3,25 +3,26 @@
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 63 pages HTML, 59 dans le sitemap (2026-12-04).
+✔ Site généré dans dist/ : 63 pages HTML, 59 dans le sitemap (2026-12-06).
   Articles publiés : 14 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 5 page(s) modifiée(s), dont /, /blog, /blog/theme/fiscalite
-✔ taxe-de-sejour-airbnb — 2461 mots, 8 parties, 8 liens internes, 14 sources (13 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 2 page(s) modifiée(s), dont /blog/fin-contrat-conciergerie, /blog/conciergerie-airbnb-ou-gerer-seul
+✔ conciergerie-airbnb-ou-gerer-seul — 1305 mots, 7 parties, 10 liens internes, 3 sources (0 officielles)
+✔ fin-contrat-conciergerie — 1263 mots, 7 parties, 5 liens internes, 4 sources (4 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 63 pages HTML, 59 dans le sitemap (2026-12-04).
+✔ Site généré dans dist/ : 63 pages HTML, 59 dans le sitemap (2026-12-06).
   Articles publiés : 14 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-04T06:00:38.158Z",
+ "date": "2026-12-06T07:52:27.105Z",
  "ok": true,
  "pages_controlees": 59,
  "articles_en_ligne": 14,
- "jours_depuis_dernier_article": -1,
+ "jours_depuis_dernier_article": 2,
  "article_attendu": null,
  "article_en_ligne": null,
  "indexnow": {
