@@ -1,45 +1,98 @@
 ---
-title: "Serrure connectée Airbnb ou boîte à clés : réussir les arrivées autonomes"
-seo_title: "Serrure connectée Airbnb ou boîte à clés | Rim Conciergerie"
-description: "Serrure connectée Airbnb ou boîte à clés : ce que fait la plateforme en France, les règles de Paris et de la copropriété, le plan B en cas de panne."
-date: 2026-12-07
-categorie: "Gestion"
-requete: "serrure connectée Airbnb"
-image_source: "File:Close-up of the key with house keychain.jpg"
-image_alt: "Clé de porte avec un porte-clés en forme de maison, engagée dans une serrure, dans une entrée lumineuse"
-verifie: 2026-12-07
+title: 'Serrure connectée Airbnb ou boîte à clés : réussir les arrivées autonomes'
+seo_title: Serrure connectée Airbnb ou boîte à clés | Rim Conciergerie
+description: >-
+  Serrure connectée Airbnb ou boîte à clés : ce que fait la plateforme en
+  France, les règles de Paris et de la copropriété, le plan B en cas de panne.
+date: 2026-12-07T00:00:00.000Z
+categorie: Gestion
+requete: serrure connectée Airbnb
+image_source: 'File:Close-up of the key with house keychain.jpg'
+image_alt: >-
+  Clé de porte avec un porte-clés en forme de maison, engagée dans une serrure,
+  dans une entrée lumineuse
+verifie: 2026-12-07T00:00:00.000Z
 essentiel:
-  - "En France, Airbnb n'envoie pas lui-même les codes d'une serrure connectée : son intégration directe est réservée aux États-Unis et au Canada. Les codes passent par l'application de la serrure ou par un logiciel de gestion relié à Airbnb."
-  - "À Paris, un arrêté du 24 janvier 2025 interdit de fixer une boîte à clés sur le mobilier urbain. Une boîte signalée doit être retirée sous 15 jours, sinon la Ville l'enlève et la détruit."
-  - "En copropriété, une boîte fixée sur une partie commune ou qui touche l'aspect extérieur de l'immeuble demande l'accord de l'assemblée générale, à la majorité de l'article 25, avant la pose."
-  - "La porte de l'immeuble compte autant que celle du logement : son mode d'ouverture se décide en assemblée générale. Testez tout le trajet du voyageur, de la rue au salon."
-  - "Prévoyez un plan B écrit (deuxième code, clé de secours, contact joignable) et demandez à votre assureur comment il traite un vol commis avec une clé ou un code remis à un voyageur."
+  - >-
+    En France, Airbnb n'envoie pas lui-même les codes d'une serrure connectée :
+    son intégration directe est réservée aux États-Unis et au Canada. Les codes
+    passent par l'application de la serrure ou par un logiciel de gestion relié
+    à Airbnb.
+  - >-
+    À Paris, un arrêté du 24 janvier 2025 interdit de fixer une boîte à clés sur
+    le mobilier urbain. Une boîte signalée doit être retirée sous 15 jours,
+    sinon la Ville l'enlève et la détruit.
+  - >-
+    En copropriété, une boîte fixée sur une partie commune ou qui touche
+    l'aspect extérieur de l'immeuble demande l'accord de l'assemblée générale, à
+    la majorité de l'article 25, avant la pose.
+  - >-
+    La porte de l'immeuble compte autant que celle du logement : son mode
+    d'ouverture se décide en assemblée générale. Testez tout le trajet du
+    voyageur, de la rue au salon.
+  - >-
+    Prévoyez un plan B écrit (deuxième code, clé de secours, contact joignable)
+    et demandez à votre assureur comment il traite un vol commis avec une clé ou
+    un code remis à un voyageur.
 sources:
-  - nom: "Airbnb, centre d'aide — Association d'une serrure connectée à Airbnb"
-    url: "https://www.airbnb.fr/help/article/3478"
-  - nom: "Airbnb, centre d'aide — Ajouter ou modifier le mode d'accès alternatif de votre logement"
-    url: "https://www.airbnb.fr/help/article/3525"
-  - nom: "Airbnb, centre d'aide — Règlement sur les caméras de sécurité et les appareils d'enregistrement"
-    url: "https://www.airbnb.fr/help/article/3061"
-  - nom: "Ville de Paris — Boîtes à clés interdites sur l'espace public : ce qu'il faut savoir (et faire), mise à jour du 22/04/2026"
-    url: "https://www.paris.fr/pages/boites-a-cles-interdites-sur-l-espace-public-ce-qu-il-faut-savoir-et-faire-29992"
-  - nom: "Service-Public.fr — Copropriété : travaux et aménagements dans l'appartement du propriétaire occupant, vérifié le 18/02/2026"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1107"
-  - nom: "Service-Public.fr — Règles de vote en assemblée générale de copropriété, vérifié le 06/05/2026"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2137"
-  - nom: "Légifrance — Loi n° 65-557 du 10 juillet 1965, article 9 (version en vigueur depuis le 18/06/2025)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051749498"
-  - nom: "Service-Public.fr — Assurance habitation et vol : conditions de prise en charge, vérifié le 10/09/2025"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F769"
-  - nom: "Atout France — FAQ Meublé de tourisme, mise à jour du 14/08/2026"
-    url: "https://www.atout-france.fr/fr/classement/faq-meuble-de-tourisme"
+  - nom: 'Airbnb, centre d''aide — Association d''une serrure connectée à Airbnb'
+    url: 'https://www.airbnb.fr/help/article/3478'
+  - nom: >-
+      Airbnb, centre d'aide — Ajouter ou modifier le mode d'accès alternatif de
+      votre logement
+    url: 'https://www.airbnb.fr/help/article/3525'
+  - nom: >-
+      Airbnb, centre d'aide — Règlement sur les caméras de sécurité et les
+      appareils d'enregistrement
+    url: 'https://www.airbnb.fr/help/article/3061'
+  - nom: >-
+      Ville de Paris — Boîtes à clés interdites sur l'espace public : ce qu'il
+      faut savoir (et faire), mise à jour du 22/04/2026
+    url: >-
+      https://www.paris.fr/pages/boites-a-cles-interdites-sur-l-espace-public-ce-qu-il-faut-savoir-et-faire-29992
+  - nom: >-
+      Service-Public.fr — Copropriété : travaux et aménagements dans
+      l'appartement du propriétaire occupant, vérifié le 18/02/2026
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1107'
+  - nom: >-
+      Service-Public.fr — Règles de vote en assemblée générale de copropriété,
+      vérifié le 06/05/2026
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2137'
+  - nom: >-
+      Légifrance — Loi n° 65-557 du 10 juillet 1965, article 9 (version en
+      vigueur depuis le 18/06/2025)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051749498'
+  - nom: >-
+      Service-Public.fr — Assurance habitation et vol : conditions de prise en
+      charge, vérifié le 10/09/2025
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F769'
+  - nom: 'Atout France — FAQ Meublé de tourisme, mise à jour du 14/08/2026'
+    url: 'https://www.atout-france.fr/fr/classement/faq-meuble-de-tourisme'
 faq:
-  - q: "Faut-il signaler une sonnette vidéo aux voyageurs Airbnb ?"
-    a: "Oui. Le règlement d'Airbnb, en vigueur depuis le 30 avril 2024, range les sonnettes vidéo parmi les appareils d'enregistrement. Elles sont permises à l'extérieur si elles sont mentionnées dans la description de l'annonce. Aucune caméra ne doit filmer l'intérieur du logement, même éteinte ou débranchée, couloirs compris."
-  - q: "Une serrure connectée fonctionne-t-elle sans Wi-Fi ?"
-    a: "Cela dépend du modèle. Pour l'intégration directe d'Airbnb, proposée aux États-Unis et au Canada, la serrure doit être connectée au Wi-Fi, et Airbnb prévoit des codes de secours quand elle est hors ligne. En France, la gestion des codes à distance passe par l'application de la serrure, qui a besoin d'une connexion. Vérifiez dans la notice ce qui marche encore sur place, au clavier, quand la connexion tombe."
-  - q: "Que faire si un voyageur repart avec la clé ?"
-    a: "Signalez-le tout de suite par la messagerie de la plateforme, pour garder une trace écrite. Si la clé ne revient pas, faites changer le cylindre avant le séjour suivant : une clé en circulation est une porte ouverte. Gardez la facture du serrurier pour la réclamation auprès de la plateforme."
+  - q: Faut-il signaler une sonnette vidéo aux voyageurs Airbnb ?
+    a: >-
+      Oui. Le règlement d'Airbnb, en vigueur depuis le 30 avril 2024, range les
+      sonnettes vidéo parmi les appareils d'enregistrement. Elles sont permises
+      à l'extérieur si elles sont mentionnées dans la description de l'annonce.
+      Aucune caméra ne doit filmer l'intérieur du logement, même éteinte ou
+      débranchée, couloirs compris.
+  - q: Une serrure connectée fonctionne-t-elle sans Wi-Fi ?
+    a: >-
+      Cela dépend du modèle. Pour l'intégration directe d'Airbnb, proposée aux
+      États-Unis et au Canada, la serrure doit être connectée au Wi-Fi, et
+      Airbnb prévoit des codes de secours quand elle est hors ligne. En France,
+      la gestion des codes à distance passe par l'application de la serrure, qui
+      a besoin d'une connexion. Vérifiez dans la notice ce qui marche encore sur
+      place, au clavier, quand la connexion tombe.
+  - q: Que faire si un voyageur repart avec la clé ?
+    a: >-
+      Signalez-le tout de suite par la messagerie de la plateforme, pour garder
+      une trace écrite. Si la clé ne revient pas, faites changer le cylindre
+      avant le séjour suivant : une clé en circulation est une porte ouverte.
+      Gardez la facture du serrurier pour la réclamation auprès de la
+      plateforme.
+image: /images/blog/serrure-connectee-airbnb-boite-a-cles-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Vous voulez que vos voyageurs entrent seuls, à 23 heures comme à 9 heures, sans que personne ne se déplace. Serrure connectée Airbnb, boîte à clés ou remise en main propre : le choix se fait entre ces trois solutions. Chacune a ses limites, et deux règles d'Île-de-France pèsent sur ce choix : l'interdiction parisienne des boîtes sur la voie publique et le règlement de copropriété. Voici comment décider, et quoi prévoir quand la technique lâche.
 
@@ -77,7 +130,7 @@ En pratique, pour un logement d'Île-de-France, il reste deux façons de faire :
 
 Airbnb propose aussi un **mode d'accès alternatif**, décrit sur [la page qui lui est consacrée](https://www.airbnb.fr/help/article/3525) : vous écrivez à l'avance une autre façon d'entrer (par exemple une boîte à clés avec une clé physique). La plateforme ne le transmet qu'au voyageur qui signale ne pas pouvoir entrer avec la serrure, et seulement à partir de l'heure d'arrivée ; vous en êtes prévenu. Il se configure pendant l'association de la serrure à Airbnb, réservée aux États-Unis et au Canada : en France, votre plan B est à organiser vous-même.
 
-![Poignée de porte argentée et serrure sur une porte blanche](commons:File:Close-up_of_a_door_knob_and_keyhole.jpg "Avant de changer une serrure, relisez le règlement de copropriété")
+![Poignée de porte argentée et serrure sur une porte blanche](/images/blog/serrure-connectee-airbnb-boite-a-cles-1-1200.webp "Avant de changer une serrure, relisez le règlement de copropriété — Photo : Shixart1985, CC BY 2.0, via Wikimedia Commons")
 
 ## Boîte à clés : les règles à Paris et en copropriété
 
