@@ -1,11 +1,11 @@
 {
- "date": "2026-12-07T05:45:50.106Z",
+ "date": "2026-12-07T05:50:52.399Z",
  "ok": true,
  "pages_controlees": 61,
  "articles_en_ligne": 15,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/serrure-connectee-airbnb-boite-a-cles",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 6,
   "reponse": 200
