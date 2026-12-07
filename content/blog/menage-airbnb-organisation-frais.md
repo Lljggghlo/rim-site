@@ -136,7 +136,7 @@ Une rotation réussie suit toujours le même ordre : constater l'état du logeme
 6. **Sols** : aspirateur puis lavage, en finissant par l'entrée.
 7. **Déchets** : sacs fermés et déposés dans les bacs de l'immeuble, en respectant le tri de la commune.
 8. **Réassort** : consommables remis au niveau prévu.
-9. **Vérification** : chauffage, eau chaude, Wi-Fi, télécommandes, serrure ou boîte à clés.
+9. **Vérification** : chauffage, eau chaude, Wi-Fi, télécommandes, serrure ou boîte à clés (voir [notre guide serrure connectée ou boîte à clés](/blog/serrure-connectee-airbnb-boite-a-cles)).
 10. **Constat de départ** : nouvelle vidéo ou nouvelles photos du logement prêt, puis signalement de tout problème.
 
 ### Les consommables à prévoir

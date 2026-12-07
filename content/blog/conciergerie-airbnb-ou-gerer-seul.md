@@ -39,7 +39,7 @@ Une location courte durée demande une présence quotidienne : messages des voya
 Concrètement, la gestion d'un logement sur Airbnb ou Booking, c'est :
 
 - répondre aux voyageurs avant, pendant et après le séjour, souvent le soir et le week-end ;
-- organiser les arrivées et les départs, avec des clés, une boîte ou une serrure à code ;
+- organiser les arrivées et les départs, avec des clés, une boîte ou une serrure à code (nos conseils pour [choisir entre serrure connectée et boîte à clés](/blog/serrure-connectee-airbnb-boite-a-cles)) ;
 - faire faire le ménage entre chaque séjour, puis le contrôler ;
 - laver et remplacer le linge, racheter les consommables ;
 - ajuster les prix selon la saison, les jours de la semaine et les événements ;

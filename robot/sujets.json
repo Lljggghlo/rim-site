@@ -193,11 +193,11 @@
    "categorie": "Gestion",
    "intention": "information → services",
    "angle": "Comparer boîte à clés, serrure connectée et remise en main propre : sécurité, coût d'équipement (fourchettes uniquement avec source), copropriété (autorisation de poser une boîte sur les parties communes), panne et plan B. Ce que nous faisons : arrivées autonomes. Pas de marque mise en avant.",
-   "note": "480 + 170 recherches par mois, difficulté 0.",
+   "note": "480 + 170 recherches par mois, difficulté 0. Angle retenu : intégration directe Airbnb réservée aux États-Unis et au Canada, arrêté parisien du 24/01/2025, article 25 en copropriété (pose et mode d’ouverture des portes de l’immeuble), plan B, assurance (F769), critère d’accueil Atout France. Aucun prix d’équipement publié faute de source.",
    "priorite": 1,
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "serrure-connectee-airbnb-boite-a-cles",
+   "publie_le": "2026-12-07",
    "volume": 650
   },
   {
