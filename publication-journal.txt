@@ -1,29 +1,34 @@
-0 image(s) préparée(s).
+✔ Couverture choisir-conciergerie-airbnb : File:Modern living room with large windows showing view of trees and lake in daylight.jpg (CC BY 2.0, 87 ko)
+1 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 65 pages HTML, 61 dans le sitemap (2026-12-07).
-  Articles publiés : 15 · programmés : 0
+✔ Site généré dans dist/ : 66 pages HTML, 62 dans le sitemap (2026-12-09).
+  Articles publiés : 16 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
-Aucun article à contrôler.
+⚠ 1 point(s) à vérifier :
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 3 page(s) modifiée(s), dont /, /blog, /blog/choisir-conciergerie-airbnb
+✔ choisir-conciergerie-airbnb — 2457 mots, 8 parties, 10 liens internes, 8 sources (6 officielles)
+✔ conciergerie-airbnb-ou-gerer-seul — 1339 mots, 7 parties, 12 liens internes, 3 sources (0 officielles)
+✔ fin-contrat-conciergerie — 1277 mots, 7 parties, 6 liens internes, 4 sources (4 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 65 pages HTML, 61 dans le sitemap (2026-12-07).
-  Articles publiés : 15 · programmés : 0
+✔ Site généré dans dist/ : 66 pages HTML, 62 dans le sitemap (2026-12-09).
+  Articles publiés : 16 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-07T05:50:52.399Z",
+ "date": "2026-12-09T05:40:26.242Z",
  "ok": true,
- "pages_controlees": 61,
- "articles_en_ligne": 15,
+ "pages_controlees": 62,
+ "articles_en_ligne": 16,
  "jours_depuis_dernier_article": -1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "article_attendu": "/blog/choisir-conciergerie-airbnb",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 6,
+  "envoyees": 5,
   "reponse": 200
  },
  "erreurs": [],
