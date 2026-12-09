@@ -1,4 +1,4 @@
-✔ Couverture choisir-conciergerie-airbnb : File:Modern living room with large windows showing view of trees and lake in daylight.jpg (CC BY 2.0, 87 ko)
+✔ Couverture choisir-conciergerie-airbnb : File:Modern kitchen and dining area with stylish furnishings and natural light in a contemporary home setting.jpg (CC BY 2.0, 59 ko)
 1 image(s) préparée(s).
 
 > build
@@ -10,8 +10,6 @@
 ⚠ 1 point(s) à vérifier :
   - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 3 page(s) modifiée(s), dont /, /blog, /blog/choisir-conciergerie-airbnb
 ✔ choisir-conciergerie-airbnb — 2457 mots, 8 parties, 10 liens internes, 8 sources (6 officielles)
-✔ conciergerie-airbnb-ou-gerer-seul — 1339 mots, 7 parties, 12 liens internes, 3 sources (0 officielles)
-✔ fin-contrat-conciergerie — 1277 mots, 7 parties, 6 liens internes, 4 sources (4 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -20,13 +18,13 @@
   Articles publiés : 16 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-09T05:40:26.242Z",
+ "date": "2026-12-09T05:46:48.858Z",
  "ok": true,
  "pages_controlees": 62,
  "articles_en_ligne": 16,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/choisir-conciergerie-airbnb",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 5,
   "reponse": 200

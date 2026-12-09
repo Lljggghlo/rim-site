@@ -1,11 +1,11 @@
 {
- "date": "2026-12-09T05:40:26.242Z",
+ "date": "2026-12-09T05:46:48.858Z",
  "ok": true,
  "pages_controlees": 62,
  "articles_en_ligne": 16,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/choisir-conciergerie-airbnb",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 5,
   "reponse": 200
