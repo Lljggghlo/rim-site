@@ -98,7 +98,7 @@ Les obligations liées au logement, elles, ne changent pas avec la conciergerie 
 
 ## Notre conseil
 
-Lisez la clause de sortie avant la clause de prix. Un contrat clair sur la sortie est le signe d'une conciergerie qui compte vous garder par la qualité de son travail, pas par le contrat. Si vous hésitez encore entre déléguer et gérer vous-même, comparez les formules dans [conciergerie Airbnb ou gérer seul](/blog/conciergerie-airbnb-ou-gerer-seul).
+Lisez la clause de sortie avant la clause de prix. Un contrat clair sur la sortie est le signe d'une conciergerie qui compte vous garder par la qualité de son travail, pas par le contrat. Si vous hésitez encore entre déléguer et gérer vous-même, comparez les formules dans [conciergerie Airbnb ou gérer seul](/blog/conciergerie-airbnb-ou-gerer-seul). Pour comparer plusieurs prestataires, servez-vous de nos [12 questions pour choisir une conciergerie Airbnb](/blog/choisir-conciergerie-airbnb).
 
 Comparez aussi l'assiette de la commission : la nôtre va de 20 à 25 % des recettes locatives nettes, selon le logement et le nombre de biens, avec un tarif dégressif, comme l'expliquent [nos tarifs de conciergerie](/tarifs). Le contenu de la prestation est décrit sur la page [gestion Airbnb et Booking](/gestion-airbnb-booking).
 

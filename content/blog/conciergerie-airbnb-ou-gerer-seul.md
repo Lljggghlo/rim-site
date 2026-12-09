@@ -121,6 +121,8 @@ Si vous choisissez une conciergerie, cinq questions suffisent à écarter la plu
 4. **Quelle est la durée du contrat, et comment en sortir ?** Durée, reconduction, préavis : tout doit être écrit. Les règles de la loi sur la reconduction et la rétractation sont détaillées dans notre article sur la [fin d'un contrat de conciergerie](/blog/fin-contrat-conciergerie).
 5. **Sur quoi porte la commission ?** Sur les recettes brutes ou nettes, avant ou après le ménage.
 
+Pour aller plus loin, notre guide [comment choisir une conciergerie Airbnb](/blog/choisir-conciergerie-airbnb) détaille 12 questions et les vérifications à faire vous-même avant de signer.
+
 > [!TERRAIN] Chez Rim Conciergerie, basée à [Guyancourt](/conciergerie-airbnb-guyancourt), vos annonces sont publiées sur vos comptes Airbnb et Booking, et les plateformes vous versent les loyers directement. Chaque ménage est filmé avant et après, en vidéo horodatée et géolocalisée. La commission porte sur les recettes locatives nettes, et le contrat dure 12 mois avec un préavis d'un mois avant l'échéance.
 
 Le détail de ce qui est compris figure sur notre page [tarifs de conciergerie](/tarifs), et le déroulé d'une prise en charge sur la page [gestion Airbnb et Booking](/gestion-airbnb-booking).
