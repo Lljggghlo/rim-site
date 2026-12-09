@@ -1,43 +1,90 @@
 ---
-title: "Comment choisir une conciergerie Airbnb : 12 questions à poser avant de signer"
-seo_title: "Comment choisir une conciergerie Airbnb | Rim Conciergerie"
-description: "Comment choisir une conciergerie Airbnb : 12 questions à poser, les vérifications à faire soi-même et les signaux qui doivent vous alerter."
-date: 2026-12-09
-categorie: "Contrat"
-requete: "comment choisir une conciergerie Airbnb"
-image_source: "File:Modern living room with large windows showing view of trees and lake in daylight.jpg"
-image_alt: "Salon lumineux avec un canapé et de grandes baies vitrées donnant sur des arbres et un lac"
-verifie: 2026-12-09
+title: 'Comment choisir une conciergerie Airbnb : 12 questions à poser avant de signer'
+seo_title: Comment choisir une conciergerie Airbnb | Rim Conciergerie
+description: >-
+  Comment choisir une conciergerie Airbnb : 12 questions à poser, les
+  vérifications à faire soi-même et les signaux qui doivent vous alerter.
+date: 2026-12-09T00:00:00.000Z
+categorie: Contrat
+requete: comment choisir une conciergerie Airbnb
+image_source: >-
+  File:Modern living room with large windows showing view of trees and lake in
+  daylight.jpg
+image_alt: >-
+  Salon lumineux avec un canapé et de grandes baies vitrées donnant sur des
+  arbres et un lac
+verifie: 2026-12-09T00:00:00.000Z
 essentiel:
-  - "Vérifiez l'entreprise avant le premier rendez-vous : son numéro Siren sur l'Annuaire des entreprises, et les mentions légales de son site."
-  - "Posez les mêmes 12 questions à chaque conciergerie et comparez les réponses écrites : comptes, argent, terrain, pilotage, sortie."
-  - "Avant que vous soyez lié, un professionnel doit vous donner par écrit le service, le prix, son identité et la possibilité de recourir à un médiateur de la consommation (article L111-1 du Code de la consommation)."
-  - "Lisez les avis comme la DGCCRF le conseille : contrôle des avis, date, détails concrets, plusieurs sources."
-  - "Une conciergerie qui ne vous demande rien sur la situation réglementaire de votre logement, ou qui refuse de vous remettre le contrat avant la signature, n'est pas la bonne."
+  - >-
+    Vérifiez l'entreprise avant le premier rendez-vous : son numéro Siren sur
+    l'Annuaire des entreprises, et les mentions légales de son site.
+  - >-
+    Posez les mêmes 12 questions à chaque conciergerie et comparez les réponses
+    écrites : comptes, argent, terrain, pilotage, sortie.
+  - >-
+    Avant que vous soyez lié, un professionnel doit vous donner par écrit le
+    service, le prix, son identité et la possibilité de recourir à un médiateur
+    de la consommation (article L111-1 du Code de la consommation).
+  - >-
+    Lisez les avis comme la DGCCRF le conseille : contrôle des avis, date,
+    détails concrets, plusieurs sources.
+  - >-
+    Une conciergerie qui ne vous demande rien sur la situation réglementaire de
+    votre logement, ou qui refuse de vous remettre le contrat avant la
+    signature, n'est pas la bonne.
 sources:
-  - nom: "Légifrance — Code de la consommation, article L111-1 (information précontractuelle)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142438"
-  - nom: "Légifrance — Code de la consommation, article L111-7-2 (avis en ligne)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571119"
-  - nom: "DGCCRF — Avis en ligne : attention aux faux commentaires !"
-    url: "https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires"
-  - nom: "Service Public Entreprendre — Médiation des litiges de la consommation, vérifié le 16/10/2026"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F33338"
-  - nom: "Service Public Entreprendre — Mentions obligatoires sur le site internet d'une entreprise, vérifié le 13/10/2026"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F37351"
-  - nom: "Service-Public.fr — Annuaire des entreprises : rechercher toutes les informations d'une entreprise"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R60912"
-  - nom: "Airbnb, centre d'aide — Qu'est-ce qu'un co-hôte ?"
-    url: "https://www.airbnb.fr/help/article/1243"
-  - nom: "Airbnb, centre d'aide — Passer à un nouveau logiciel de gestion locative"
-    url: "https://www.airbnb.fr/help/article/2958"
+  - nom: >-
+      Légifrance — Code de la consommation, article L111-1 (information
+      précontractuelle)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044142438'
+  - nom: 'Légifrance — Code de la consommation, article L111-7-2 (avis en ligne)'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049571119'
+  - nom: 'DGCCRF — Avis en ligne : attention aux faux commentaires !'
+    url: >-
+      https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/avis-en-ligne-attention-aux-faux-commentaires
+  - nom: >-
+      Service Public Entreprendre — Médiation des litiges de la consommation,
+      vérifié le 16/10/2026
+    url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F33338'
+  - nom: >-
+      Service Public Entreprendre — Mentions obligatoires sur le site internet
+      d'une entreprise, vérifié le 13/10/2026
+    url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F37351'
+  - nom: >-
+      Service-Public.fr — Annuaire des entreprises : rechercher toutes les
+      informations d'une entreprise
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/R60912'
+  - nom: 'Airbnb, centre d''aide — Qu''est-ce qu''un co-hôte ?'
+    url: 'https://www.airbnb.fr/help/article/1243'
+  - nom: 'Airbnb, centre d''aide — Passer à un nouveau logiciel de gestion locative'
+    url: 'https://www.airbnb.fr/help/article/2958'
 faq:
-  - q: "Faut-il choisir une conciergerie proche de chez soi ou proche du logement ?"
-    a: "Proche du logement. Ce qui compte, c'est le temps qu'il faut à quelqu'un pour être sur place quand un voyageur ne trouve pas la clé ou qu'une fuite apparaît un dimanche. Vous pouvez suivre votre location à distance grâce au compte rendu ; l'équipe, elle, doit pouvoir se déplacer vite."
-  - q: "Peut-on changer de conciergerie en cours de route ?"
-    a: "Oui, dans les conditions de sortie prévues au contrat. Si les annonces sont sur vos comptes, le changement est simple : vous retirez l'accès des co-hôtes et du logiciel de l'ancienne conciergerie, puis vous donnez les accès à la nouvelle. L'annonce étant sur votre compte, son historique et ses commentaires restent avec vous."
-  - q: "La conciergerie la moins chère est-elle forcément la moins rentable pour moi ?"
-    a: "Pas forcément, et l'inverse non plus. Comparez d'abord l'assiette de la commission (sur quel montant elle est calculée) et la liste de ce qui est facturé à part : ménage, linge, consommables, photos, petites réparations. Un pourcentage bas sur un montant large, avec beaucoup d'options payantes, peut coûter plus qu'un pourcentage plus haut tout compris."
+  - q: >-
+      Faut-il choisir une conciergerie proche de chez soi ou proche du logement
+      ?
+    a: >-
+      Proche du logement. Ce qui compte, c'est le temps qu'il faut à quelqu'un
+      pour être sur place quand un voyageur ne trouve pas la clé ou qu'une fuite
+      apparaît un dimanche. Vous pouvez suivre votre location à distance grâce
+      au compte rendu ; l'équipe, elle, doit pouvoir se déplacer vite.
+  - q: Peut-on changer de conciergerie en cours de route ?
+    a: >-
+      Oui, dans les conditions de sortie prévues au contrat. Si les annonces
+      sont sur vos comptes, le changement est simple : vous retirez l'accès des
+      co-hôtes et du logiciel de l'ancienne conciergerie, puis vous donnez les
+      accès à la nouvelle. L'annonce étant sur votre compte, son historique et
+      ses commentaires restent avec vous.
+  - q: >-
+      La conciergerie la moins chère est-elle forcément la moins rentable pour
+      moi ?
+    a: >-
+      Pas forcément, et l'inverse non plus. Comparez d'abord l'assiette de la
+      commission (sur quel montant elle est calculée) et la liste de ce qui est
+      facturé à part : ménage, linge, consommables, photos, petites réparations.
+      Un pourcentage bas sur un montant large, avec beaucoup d'options payantes,
+      peut coûter plus qu'un pourcentage plus haut tout compris.
+image: /images/blog/choisir-conciergerie-airbnb-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Vous avez décidé de confier votre logement à une conciergerie, et trois sites vous promettent tous « une gestion sereine ». Comment choisir une conciergerie Airbnb quand les plaquettes se ressemblent ? En vérifiant vous-même ce qui peut l'être, puis en posant à chacune les mêmes questions et en comparant les réponses écrites. Voici la méthode, les 12 questions, et les signaux qui doivent vous faire passer votre chemin.
 
