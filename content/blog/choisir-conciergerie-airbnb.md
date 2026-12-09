@@ -8,7 +8,8 @@ date: 2026-12-09T00:00:00.000Z
 categorie: Contrat
 requete: comment choisir une conciergerie Airbnb
 image_source: >-
-  File:Modern kitchen and dining area with stylish furnishings and natural light in a contemporary home setting.jpg
+  File:Modern kitchen and dining area with stylish furnishings and natural light
+  in a contemporary home setting.jpg
 image_alt: >-
   Cuisine moderne et coin repas avec une grande table, éclairés par la lumière
   naturelle des fenêtres
