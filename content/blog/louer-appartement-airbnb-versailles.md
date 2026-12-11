@@ -1,46 +1,99 @@
 ---
-title: "Louer son appartement sur Airbnb à Versailles : règles, démarches et saison"
-seo_title: "Louer sur Airbnb à Versailles : règles | Rim Conciergerie"
-description: "Louer son appartement sur Airbnb à Versailles : 120 jours, changement d'usage, DPE, numéro, boîtes à clés. Les règles de la Ville vérifiées pas à pas."
-date: 2026-12-11
-categorie: "Villes"
-requete: "louer son appartement sur Airbnb à Versailles"
+title: 'Louer son appartement sur Airbnb à Versailles : règles, démarches et saison'
+seo_title: 'Louer sur Airbnb à Versailles : règles | Rim Conciergerie'
+description: >-
+  Louer son appartement sur Airbnb à Versailles : 120 jours, changement d'usage,
+  DPE, numéro, boîtes à clés. Les règles de la Ville vérifiées pas à pas.
+date: 2026-12-11T00:00:00.000Z
+categorie: Villes
+requete: louer son appartement sur Airbnb à Versailles
 ville: versailles
-image_source: "File:Versailles-Potager_du_Roi.jpg"
-image_alt: "Le Potager du Roi à Versailles, avec la cathédrale Saint-Louis en arrière-plan"
-verifie: 2026-12-11
+image_source: 'File:Versailles-Potager_du_Roi.jpg'
+image_alt: 'Le Potager du Roi à Versailles, avec la cathédrale Saint-Louis en arrière-plan'
+verifie: 2026-12-11T00:00:00.000Z
 essentiel:
-  - "Votre résidence principale se loue sur Airbnb à Versailles jusqu'à 120 jours par an, avec une déclaration en mairie et un numéro d'enregistrement sur chaque annonce."
-  - "Une résidence secondaire demande en plus une autorisation de changement d'usage dès la première nuit : temporaire et sans compensation pour un premier meublé détenu en nom propre, définitive et avec compensation au-delà ou pour une société."
-  - "Le dossier de changement d'usage doit contenir un DPE classé de A à E ; à partir de 2034, de A à D."
-  - "Seul le propriétaire peut déposer la demande. La mairie a deux mois pour répondre ; sans réponse, la demande est réputée refusée."
-  - "Avant tout, lisez votre règlement de copropriété et n'accrochez pas de boîte à clés au mobilier urbain : un arrêté municipal l'interdit."
+  - >-
+    Votre résidence principale se loue sur Airbnb à Versailles jusqu'à 120 jours
+    par an, avec une déclaration en mairie et un numéro d'enregistrement sur
+    chaque annonce.
+  - >-
+    Une résidence secondaire demande en plus une autorisation de changement
+    d'usage dès la première nuit : temporaire et sans compensation pour un
+    premier meublé détenu en nom propre, définitive et avec compensation au-delà
+    ou pour une société.
+  - >-
+    Le dossier de changement d'usage doit contenir un DPE classé de A à E ; à
+    partir de 2034, de A à D.
+  - >-
+    Seul le propriétaire peut déposer la demande. La mairie a deux mois pour
+    répondre ; sans réponse, la demande est réputée refusée.
+  - >-
+    Avant tout, lisez votre règlement de copropriété et n'accrochez pas de boîte
+    à clés au mobilier urbain : un arrêté municipal l'interdit.
 sources:
-  - nom: "Ville de Versailles et Versailles Grand Parc — Guide pratique 2026 des meublés de tourisme"
-    url: "https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/economie_commerces/hebergement_touristique/pdf/Guide_des_meubles_VGP_2026_Versailles.pdf"
-  - nom: "Ville de Versailles — Règlement municipal du changement d'usage des locaux d'habitation"
-    url: "https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/economie_commerces/hebergement_touristique/pdf/Reglement_muncipal_changement_d_usage_2021.pdf"
-  - nom: "Légifrance — Code du tourisme, article L324-1-1 (version en vigueur depuis le 20 mai 2026)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-10 (DPE d'un meublé de tourisme)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-7"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546358"
-  - nom: "Service-Public.fr — Faire de sa résidence secondaire une location de vacances (meublé de tourisme), vérifié le 21/05/2026"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2043"
-  - nom: "Château de Versailles — Les Grandes Eaux musicales et les Jardins musicaux"
-    url: "https://en.chateauversailles.fr/news/shows/musical-fountains-show-and-musical-gardens"
-  - nom: "Château de Versailles — Informations pratiques (horaires et accès)"
-    url: "https://en.chateauversailles.fr/plan-your-visit/practical-information"
+  - nom: >-
+      Ville de Versailles et Versailles Grand Parc — Guide pratique 2026 des
+      meublés de tourisme
+    url: >-
+      https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/economie_commerces/hebergement_touristique/pdf/Guide_des_meubles_VGP_2026_Versailles.pdf
+  - nom: >-
+      Ville de Versailles — Règlement municipal du changement d'usage des locaux
+      d'habitation
+    url: >-
+      https://www.versailles.fr/fileadmin/www.versailles.fr/MEDIA/economie_commerces/hebergement_touristique/pdf/Reglement_muncipal_changement_d_usage_2021.pdf
+  - nom: >-
+      Légifrance — Code du tourisme, article L324-1-1 (version en vigueur depuis
+      le 20 mai 2026)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378'
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, article L631-10
+      (DPE d'un meublé de tourisme)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427'
+  - nom: 'Légifrance — Code de la construction et de l''habitation, article L631-7'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053546358'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence secondaire une location de
+      vacances (meublé de tourisme), vérifié le 21/05/2026
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2043'
+  - nom: Château de Versailles — Les Grandes Eaux musicales et les Jardins musicaux
+    url: >-
+      https://en.chateauversailles.fr/news/shows/musical-fountains-show-and-musical-gardens
+  - nom: Château de Versailles — Informations pratiques (horaires et accès)
+    url: 'https://en.chateauversailles.fr/plan-your-visit/practical-information'
 faq:
-  - q: "Une SCI peut-elle louer un appartement sur Airbnb à Versailles ?"
-    a: "Oui, le guide 2026 de la Ville n'impose aucune restriction sur le statut du loueur. Mais une société n'a pas droit à l'autorisation temporaire sans compensation : dès son premier meublé, il lui faut l'autorisation définitive, accordée contre une compensation (transformation d'un autre local en logement, ou rachat d'un titre de commercialité). C'est souvent ce qui rend le projet difficile."
-  - q: "Un locataire peut-il sous-louer son appartement sur Airbnb à Versailles ?"
-    a: "Oui, s'il s'agit de sa résidence principale et qu'il a l'autorisation écrite de son propriétaire. Le guide de la Ville ajoute que le prix demandé au sous-locataire ne peut pas dépasser le loyer payé au propriétaire. Les limites de la résidence principale s'appliquent aussi : 120 jours par an au plus, et une déclaration en mairie."
-  - q: "Combien de temps faut-il pour obtenir l'autorisation de changement d'usage à Versailles ?"
-    a: "Le règlement municipal donne deux mois à la mairie, à compter de la réception du formulaire, pour accorder ou refuser l'autorisation. Si elle ne répond pas dans ce délai, la demande est réputée refusée. Comptez donc ce délai, plus le temps de réunir le DPE et les pièces, avant la première réservation."
-  - q: "Faut-il déclarer une chambre louée chez soi à Versailles ?"
-    a: "Non, selon le guide 2026 de la Ville : une chambre chez l'habitant, louée pendant que vous êtes présent, n'exige ni numéro d'enregistrement ni déclaration en mairie. Conditions : la chambre est dans votre résidence principale, que vous occupez au moins huit mois par an, elle fait au moins 9 m², a une fenêtre et un minimum de mobilier."
+  - q: Une SCI peut-elle louer un appartement sur Airbnb à Versailles ?
+    a: >-
+      Oui, le guide 2026 de la Ville n'impose aucune restriction sur le statut
+      du loueur. Mais une société n'a pas droit à l'autorisation temporaire sans
+      compensation : dès son premier meublé, il lui faut l'autorisation
+      définitive, accordée contre une compensation (transformation d'un autre
+      local en logement, ou rachat d'un titre de commercialité). C'est souvent
+      ce qui rend le projet difficile.
+  - q: Un locataire peut-il sous-louer son appartement sur Airbnb à Versailles ?
+    a: >-
+      Oui, s'il s'agit de sa résidence principale et qu'il a l'autorisation
+      écrite de son propriétaire. Le guide de la Ville ajoute que le prix
+      demandé au sous-locataire ne peut pas dépasser le loyer payé au
+      propriétaire. Les limites de la résidence principale s'appliquent aussi :
+      120 jours par an au plus, et une déclaration en mairie.
+  - q: >-
+      Combien de temps faut-il pour obtenir l'autorisation de changement d'usage
+      à Versailles ?
+    a: >-
+      Le règlement municipal donne deux mois à la mairie, à compter de la
+      réception du formulaire, pour accorder ou refuser l'autorisation. Si elle
+      ne répond pas dans ce délai, la demande est réputée refusée. Comptez donc
+      ce délai, plus le temps de réunir le DPE et les pièces, avant la première
+      réservation.
+  - q: Faut-il déclarer une chambre louée chez soi à Versailles ?
+    a: >-
+      Non, selon le guide 2026 de la Ville : une chambre chez l'habitant, louée
+      pendant que vous êtes présent, n'exige ni numéro d'enregistrement ni
+      déclaration en mairie. Conditions : la chambre est dans votre résidence
+      principale, que vous occupez au moins huit mois par an, elle fait au moins
+      9 m², a une fenêtre et un minimum de mobilier.
+image: /images/blog/louer-appartement-airbnb-versailles-1200.webp
+image_credit: 'Ji-Elle, CC BY-SA 4.0, via Wikimedia Commons'
 ---
 Louer son appartement sur Airbnb à Versailles est possible, mais la Ville l'encadre de près : numéro d'enregistrement depuis 2018, changement d'usage pour les résidences secondaires. Tout dépend d'une question : le logement est-il votre résidence principale ? Nous avons relu aujourd'hui le guide 2026 de la Ville, son règlement de changement d'usage et le Code du tourisme. Voici ce qui s'applique à votre cas, dans quel ordre faire les démarches, et comment la saison du château pèse sur l'organisation.
 
@@ -141,7 +194,7 @@ Trois sujets font échouer des locations qui avaient pourtant leurs autorisation
 
 À Versailles, le calendrier du château pèse sur les réservations. Le château est fermé le lundi. Les Grandes Eaux musicales et les Jardins musicaux reviennent du 23 mars au 31 octobre 2027, le week-end et certains jours de semaine, selon le site officiel. Ces informations doivent apparaître dans l'annonce et dans le livret d'accueil.
 
-![Façade de la cathédrale Saint-Louis de Versailles en fin de journée](commons:File:Versailles_-_Cathédrale_Saint-Louis_de_Versailles_-_2025-10-09_17-27-07_001.jpg "La cathédrale Saint-Louis, au cœur du quartier du même nom")
+![Façade de la cathédrale Saint-Louis de Versailles en fin de journée](/images/blog/louer-appartement-airbnb-versailles-1-1200.webp "La cathédrale Saint-Louis, au cœur du quartier du même nom — Photo : User:Rkieferbaum, CC BY-SA 4.0, via Wikimedia Commons")
 
 Trois conséquences pratiques pour un propriétaire :
 
