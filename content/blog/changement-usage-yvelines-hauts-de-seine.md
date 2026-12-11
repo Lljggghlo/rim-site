@@ -81,7 +81,7 @@ Dans les Yvelines, Versailles impose le numéro d'enregistrement depuis le 30 ju
 - **L'autorisation temporaire**, sans compensation : délivrée pour 9 ans selon le guide (durée à reconfirmer auprès de la mairie), attachée au propriétaire personne physique (pas à une SCI), non cessible en cas de vente. Elle est possible pour le premier logement en résidence secondaire d'une même personne.
 - **L'autorisation définitive**, avec compensation : exigée à partir du deuxième meublé, ou dès le premier pour une société. Elle est attachée au logement et peut être cédée avec lui en cas de vente.
 
-La compensation consiste à transformer en logement un local qui ne l'était pas, pour « compenser » la surface d'habitation perdue. C'est l'exemple de ce qu'une commune peut décider ; les autres villes des Yvelines n'ont pas forcément de règle. Notre page [conciergerie Airbnb à Versailles](/conciergerie-airbnb-versailles) détaille la situation locale.
+La compensation consiste à transformer en logement un local qui ne l'était pas, pour « compenser » la surface d'habitation perdue. C'est l'exemple de ce qu'une commune peut décider ; les autres villes des Yvelines n'ont pas forcément de règle. Notre page [conciergerie Airbnb à Versailles](/conciergerie-airbnb-versailles) détaille la situation locale. Pour les démarches pas à pas, voyez notre guide pour [louer son appartement sur Airbnb à Versailles](/blog/louer-appartement-airbnb-versailles).
 
 ## Comment vérifier dans votre commune ?
 

@@ -232,9 +232,9 @@
    "priorite": 1,
    "ville": "versailles",
    "angle": "Guide des meublés de la Ville de Versailles, autorisation temporaire, saisonnalité du château, quartiers. Lien fort vers la page ville.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "louer-appartement-airbnb-versailles",
+   "publie_le": "2026-12-11",
    "volume": 190
   },
   {
