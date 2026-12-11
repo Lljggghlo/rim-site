@@ -1,13 +1,13 @@
 {
- "date": "2026-12-10T23:32:39.039Z",
+ "date": "2026-12-11T05:40:02.958Z",
  "ok": true,
- "pages_controlees": 62,
- "articles_en_ligne": 16,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 63,
+ "articles_en_ligne": 17,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/louer-appartement-airbnb-versailles",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 3,
+  "envoyees": 5,
   "reponse": 200
  },
  "erreurs": [],
