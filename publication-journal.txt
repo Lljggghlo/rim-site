@@ -1,6 +1,4 @@
-✔ Couverture louer-appartement-airbnb-versailles : File:Versailles-Potager du Roi.jpg (CC BY-SA 4.0, 188 ko)
-✔ Photo 1 de louer-appartement-airbnb-versailles : File:Versailles - Cathédrale Saint-Louis de Versailles - 2025-10-09 17-27-07 001.jpg (CC BY-SA 4.0)
-2 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -9,10 +7,8 @@
   Articles publiés : 17 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /conciergerie-airbnb-versailles, /blog
-✔ changement-usage-yvelines-hauts-de-seine — 1167 mots, 7 parties, 7 liens internes, 6 sources (6 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/louer-appartement-airbnb-versailles
 ✔ louer-appartement-airbnb-versailles — 1977 mots, 7 parties, 8 liens internes, 8 sources (6 officielles)
-✔ numero-enregistrement-meuble-de-tourisme-2026 — 1326 mots, 7 parties, 9 liens internes, 5 sources (5 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -21,13 +17,13 @@
   Articles publiés : 17 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-11T05:40:02.958Z",
+ "date": "2026-12-11T05:45:05.447Z",
  "ok": true,
  "pages_controlees": 63,
  "articles_en_ligne": 17,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/louer-appartement-airbnb-versailles",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 5,
   "reponse": 200
