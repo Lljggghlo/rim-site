@@ -194,8 +194,6 @@ Trois sujets font échouer des locations qui avaient pourtant leurs autorisation
 
 À Versailles, le calendrier du château pèse sur les réservations. Le château est fermé le lundi. Les Grandes Eaux musicales et les Jardins musicaux reviennent du 23 mars au 31 octobre 2027, le week-end et certains jours de semaine, selon le site officiel. Ces informations doivent apparaître dans l'annonce et dans le livret d'accueil.
 
-![Façade de la cathédrale Saint-Louis de Versailles en fin de journée](/images/blog/louer-appartement-airbnb-versailles-1-1200.webp "La cathédrale Saint-Louis, au cœur du quartier du même nom — Photo : User:Rkieferbaum, CC BY-SA 4.0, via Wikimedia Commons")
-
 Trois conséquences pratiques pour un propriétaire :
 
 - **Prévenir les voyageurs** qui arrivent le dimanche : le lendemain, le château est fermé. Écrivez-le dans l'annonce, avec les [informations pratiques du château](https://en.chateauversailles.fr/plan-your-visit/practical-information), pour éviter les déceptions.
