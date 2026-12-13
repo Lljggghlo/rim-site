@@ -49,3 +49,15 @@ Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger :
 | /blog/taxe-de-sejour-airbnb | 98 | 100 | 2.18 | 0 | 0 | 212 |
 
 Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page hors seuil.
+
+## Vitesse du site sur téléphone (Lighthouse, 2026-12-13)
+
+| Page | Performance | SEO | LCP (s) | CLS | Blocage (ms) | Poids (ko) |
+|---|---|---|---|---|---|---|
+| / | 90 | 100 | 2.56 | 0 | 303 | 316 |
+| /gestion-airbnb-booking | 100 | 100 | 1.58 | 0 | 0 | 153 |
+| /conciergerie-airbnb-versailles | 99 | 100 | 2.17 | 0 | 8 | 253 |
+| /estimation | 100 | 100 | 1.54 | 0 | 0 | 151 |
+| /blog/louer-appartement-airbnb-versailles | 95 | 100 | 2.79 | 0 | 0 | 350 |
+
+Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger : / : LCP 2.56 s, CLS 0, SEO 100 ; /blog/louer-appartement-airbnb-versailles : LCP 2.79 s, CLS 0, SEO 100.
