@@ -3,25 +3,25 @@
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-11).
+✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-13).
   Articles publiés : 17 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/louer-appartement-airbnb-versailles
-✔ louer-appartement-airbnb-versailles — 1977 mots, 7 parties, 8 liens internes, 8 sources (6 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/fiscalite-airbnb-micro-bic-reel
+✔ fiscalite-airbnb-micro-bic-reel — 2458 mots, 8 parties, 7 liens internes, 11 sources (11 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-11).
+✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-13).
   Articles publiés : 17 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-11T05:45:05.447Z",
+ "date": "2026-12-13T07:55:30.803Z",
  "ok": true,
  "pages_controlees": 63,
  "articles_en_ligne": 17,
- "jours_depuis_dernier_article": -1,
+ "jours_depuis_dernier_article": 2,
  "article_attendu": null,
  "article_en_ligne": null,
  "indexnow": {
