@@ -12,7 +12,7 @@ image_alt: >-
   Façade sud du palais du Luxembourg, siège du Sénat, vue depuis le jardin, à
   Paris
 verifie: 2026-11-25T00:00:00.000Z
-modif: 2026-11-30
+modif: 2026-12-13
 essentiel:
   - >-
     Les loyers d'un meublé de tourisme sont des bénéfices industriels et
@@ -70,6 +70,8 @@ sources:
       Assemblée nationale — Dossier législatif du projet de loi de finances pour
       2027
     url: 'https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027'
+  - nom: Sénat — Dossier législatif « Budget 2027 » (projet de loi de finances pour 2027)
+    url: 'https://www.senat.fr/dossier-legislatif/pjlf2027.html'
 faq:
   - q: >-
       Faut-il déclarer ses revenus Airbnb si l'on loue seulement quelques
@@ -222,11 +224,11 @@ En pratique, gardez chaque année :
 
 ## Budget 2027 : ce qui est en discussion, rien n'est voté
 
-Le projet de loi de finances pour 2027 prévoit, dans sa version déposée, de plafonner l'amortissement des logements meublés non professionnels, avec une limite plus basse pour les meublés de tourisme. L'Assemblée nationale a rejeté le texte en première lecture le 4 novembre 2026 ; le Sénat l'examine depuis le 19 novembre. Aujourd'hui, ces mesures ne s'appliquent pas.
+Mis à jour le 13/12/2026 : le budget 2027 n'est toujours pas voté. Le projet de loi de finances prévoit de plafonner l'amortissement des meublés non professionnels, plus bas pour les meublés de tourisme. Rejeté par l'Assemblée nationale le 4 novembre, adopté par le Sénat le 9 décembre, il repart en nouvelle lecture après l'échec de la commission mixte paritaire. Ces mesures ne s'appliquent pas.
 
 Dans le [texte déposé à l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi), l'article 7 limite la déduction de l'amortissement d'un meublé non professionnel à un taux de 2,5 % et à 7 000 € par an et par foyer fiscal. Pour un meublé de tourisme, le taux tombe à 1,5 % et le plafond à 5 000 €.
 
-Le [dossier législatif de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027) donne les étapes : dépôt le 1er octobre 2026, rejet en première lecture le 4 novembre, examen au Sénat à partir du 19 novembre. Le texte définitif peut reprendre, modifier ou abandonner cet article.
+Le [dossier législatif de l'Assemblée nationale](https://www.assemblee-nationale.fr/dyn/17/dossiers/plf_2027) donne les étapes : dépôt le 1er octobre 2026, rejet en première lecture le 4 novembre, examen au Sénat à partir du 19 novembre. Le [dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html) donne la suite : texte adopté par le Sénat le 9 décembre, désaccord en commission mixte paritaire le même jour, nouvelle lecture à l'Assemblée nationale (rapport déposé le 10 décembre). Au 13 décembre 2026, aucun vote définitif. Le texte définitif peut reprendre, modifier ou abandonner cet article.
 
 Ce que nous en retenons pour un propriétaire :
 

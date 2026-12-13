@@ -1,0 +1,98 @@
+{
+ "date": "2026-12-13",
+ "source": "Search Console : NON RELEVÉE (Windsor.ai a suspendu les lectures : 3 propriétés Search Console reliées au compte alors que le plan gratuit n'en autorise qu'une). Visites par Vercel Web Analytics du 06/12 au 12/12 inclus (production).",
+ "totaux": null,
+ "comparaison": "Pas de chiffres Search Console cette semaine : aucune comparaison possible avec le relevé du 06/12 (100 clics, 6 195 impressions, position 13,0, 54 pages). Visites Vercel : 165 vues (184 la semaine précédente), dont 28 vues et 23 visiteurs depuis Google (31 vues et 25 visiteurs) ; 0 demande d'estimation (/merci), contre 2. Le Search Status Dashboard signale une « December 2026 spam update » (début le 08/12/2026, durée 1 jour et 4 heures, terminée) en plus de l'entrée « December 2026 core update » (24/11/2026).",
+ "pages": [],
+ "pages_a_pousser": [],
+ "titres_a_retravailler": [
+  {
+   "page": "/blog/numero-enregistrement-meuble-de-tourisme-2026",
+   "raison": "Repris du relevé du 06/12 (929 impressions, 2 clics, position 8,7). Titre et description à réécrire au plus tôt le 20/12/2026, sur des chiffres Search Console frais."
+  },
+  {
+   "page": "/blog/loi-le-meur-ce-qui-change",
+   "raison": "Repris du relevé du 06/12 (108 impressions, 0 clic, position 8,9). Pas de retouche avant le 28/12/2026."
+  }
+ ],
+ "actions_de_la_semaine": [
+  "Aucune décision de titre ni de maillage prise sur les chiffres : Search Console indisponible (Windsor.ai) et pages trop récemment modifiées (règle de patience).",
+  "Veille : aucune règle changée ; robot/veille.md mis à jour (PLF 2027 adopté par le Sénat le 09/12, CMP en désaccord, nouvelle lecture à l'Assemblée ; téléservice national toujours annoncé « au quatrième trimestre 2026 » ; spam update de Google du 08/12).",
+  "Liens externes des dix articles les plus anciens vérifiés par Firecrawl (voir journal)."
+ ],
+ "constats": [
+  "Windsor.ai : lectures Search Console suspendues (3 propriétés reliées, 1 autorisée en plan gratuit). Seul Nassim peut déconnecter les deux propriétés en trop dans Windsor.",
+  "Vercel : le référent Google apparaît désormais sous « google.com » et non plus « www.google.com » : le filtre du relevé doit couvrir les deux (fait cette semaine).",
+  "Premier passage venu d'un assistant IA (chatgpt.com : 1 vue) et 2 vues depuis Instagram (l.instagram.com).",
+  "Pages d'entrée depuis Google : accueil (8 vues), /conciergerie-airbnb-guyancourt (5), /blog/changement-usage-yvelines-hauts-de-seine (3), Clamart et Versailles (2 chacune).",
+  "/blog/changement-usage-yvelines-hauts-de-seine est l'article le plus lu de la semaine (14 vues, 13 visiteurs), majoritairement en accès direct.",
+  "Aucune demande d'estimation (/merci) du 06/12 au 12/12 ; /estimation : 10 vues (15 la semaine précédente)."
+ ],
+ "idees_de_sujets": [],
+ "visites": {
+  "periode": "2026-12-06 → 2026-12-12 inclus (7 jours, Vercel Web Analytics, production)",
+  "total_vues": 165,
+  "vues_par_page": [
+   {"page": "/", "vues": 48, "visiteurs": 31},
+   {"page": "/tarifs", "vues": 18, "visiteurs": 11},
+   {"page": "/blog/changement-usage-yvelines-hauts-de-seine", "vues": 14, "visiteurs": 13},
+   {"page": "/estimation", "vues": 10, "visiteurs": 9},
+   {"page": "/services", "vues": 10, "visiteurs": 5},
+   {"page": "/avis", "vues": 8, "visiteurs": 3},
+   {"page": "/qui-sommes-nous", "vues": 7, "visiteurs": 7},
+   {"page": "/conciergerie-airbnb-guyancourt", "vues": 6, "visiteurs": 6},
+   {"page": "/blog", "vues": 6, "visiteurs": 5},
+   {"page": "/blog/loi-le-meur-ce-qui-change", "vues": 5, "visiteurs": 5},
+   {"page": "/mentions-legales", "vues": 5, "visiteurs": 5},
+   {"page": "/blog/fin-contrat-conciergerie", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/louer-appartement-airbnb-versailles", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/menage-airbnb-organisation-frais", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/serrure-connectee-airbnb-boite-a-cles", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/taxe-de-sejour-airbnb", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/theme/gestion", "vues": 2, "visiteurs": 2},
+   {"page": "/conciergerie-airbnb-clamart", "vues": 2, "visiteurs": 2},
+   {"page": "/conciergerie-airbnb-versailles", "vues": 2, "visiteurs": 2},
+   {"page": "/blog/caution-airbnb-empreinte-bancaire", "vues": 1, "visiteurs": 1},
+   {"page": "/blog/choisir-conciergerie-airbnb", "vues": 1, "visiteurs": 1},
+   {"page": "/blog/classement-meuble-de-tourisme", "vues": 1, "visiteurs": 1},
+   {"page": "/blog/demarches-mettre-logement-airbnb", "vues": 1, "visiteurs": 1},
+   {"page": "/blog/theme/fiscalite", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-hauts-de-seine", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-montrouge", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-orly", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-suresnes", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-val-de-marne", "vues": 1, "visiteurs": 1},
+   {"page": "/conciergerie-airbnb-yvelines", "vues": 1, "visiteurs": 1},
+   {"page": "/gestion-airbnb-booking", "vues": 1, "visiteurs": 1}
+  ],
+  "provenances": [
+   {"source": "accès direct ou non renseigné", "vues": 133, "visiteurs": 68},
+   {"source": "google.com", "vues": 27, "visiteurs": 22},
+   {"source": "l.instagram.com", "vues": 2, "visiteurs": 2},
+   {"source": "chatgpt.com", "vues": 1, "visiteurs": 1},
+   {"source": "google.fr", "vues": 1, "visiteurs": 1},
+   {"source": "rimconciergerie.fr", "vues": 1, "visiteurs": 1}
+  ],
+  "entrees_google": {
+   "filtre": "referrerHostname in ('google.com', 'www.google.com', 'google.fr')",
+   "vues": 28,
+   "visiteurs": 23,
+   "pages": [
+    {"page": "/", "vues": 8, "visiteurs": 7},
+    {"page": "/conciergerie-airbnb-guyancourt", "vues": 5, "visiteurs": 5},
+    {"page": "/blog/changement-usage-yvelines-hauts-de-seine", "vues": 3, "visiteurs": 2},
+    {"page": "/conciergerie-airbnb-clamart", "vues": 2, "visiteurs": 2},
+    {"page": "/conciergerie-airbnb-versailles", "vues": 2, "visiteurs": 2},
+    {"page": "/blog/demarches-mettre-logement-airbnb", "vues": 1, "visiteurs": 1},
+    {"page": "/blog/fin-contrat-conciergerie", "vues": 1, "visiteurs": 1},
+    {"page": "/blog/louer-appartement-airbnb-versailles", "vues": 1, "visiteurs": 1},
+    {"page": "/conciergerie-airbnb-hauts-de-seine", "vues": 1, "visiteurs": 1},
+    {"page": "/conciergerie-airbnb-orly", "vues": 1, "visiteurs": 1},
+    {"page": "/conciergerie-airbnb-suresnes", "vues": 1, "visiteurs": 1},
+    {"page": "/conciergerie-airbnb-yvelines", "vues": 1, "visiteurs": 1},
+    {"page": "/qui-sommes-nous", "vues": 1, "visiteurs": 1}
+   ]
+  },
+  "demandes_estimation": {"page": "/merci", "vues": 0, "visiteurs": 0}
+ }
+}

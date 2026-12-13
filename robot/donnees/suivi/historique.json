@@ -43,5 +43,17 @@
   "visiteurs_7j_google": 25,
   "demandes_estimation_7j": 2,
   "source": "Search Console via Windsor.ai ; visites Vercel Web Analytics du 29/11 au 05/12"
+ },
+ {
+  "date": "2026-12-13",
+  "periode": "28 jours",
+  "clics": null,
+  "impressions": null,
+  "position_moyenne": null,
+  "pages_avec_impressions": null,
+  "visites_7j": 165,
+  "visiteurs_7j_google": 23,
+  "demandes_estimation_7j": 0,
+  "source": "Search Console non relevée (Windsor.ai : lectures suspendues, 3 propriétés pour 1 autorisée) ; visites Vercel Web Analytics du 06/12 au 12/12 (Google = google.com + www.google.com + google.fr)"
  }
 ]
