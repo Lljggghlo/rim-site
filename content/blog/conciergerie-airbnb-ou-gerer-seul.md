@@ -72,7 +72,7 @@ Les profils pour qui la gestion en direct tient dans la durée :
 2. Vous habitez le même immeuble ou le même quartier que le logement loué.
 3. Vous aimez le contact avec les voyageurs et suivre les prix vous-même.
 
-> [!CONSEIL] Avant de vous lancer seul, chronométrez une rotation complète : départ, ménage, contrôle, linge, arrivée suivante. Multipliez par le nombre de séjours d'un mois chargé. C'est ce temps-là que vous comparez à une commission.
+> [!CONSEIL] Avant de vous lancer seul, chronométrez une rotation complète : départ, ménage, contrôle, linge, arrivée suivante. Multipliez par le nombre de séjours d'un mois chargé. C'est ce temps-là que vous comparez à une commission. Pour placer cette commission parmi les autres charges, voyez notre modèle pour [calculer la rentabilité d'une location courte durée](/blog/calculer-rentabilite-location-courte-duree), ligne par ligne.
 
 ## Entre les deux : le co-hôte sur Airbnb
 

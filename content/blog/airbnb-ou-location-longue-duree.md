@@ -183,7 +183,7 @@ Pour la ligne 3, lisez les frais dans votre compte. Airbnb indique des [frais de
 
 Dans cet exemple, 21 nuits sur 30 représentent un calendrier rempli à 70 % en moyenne sur l'année : les mois pleins doivent compenser les mois creux. Les logements comparables au vôtre, dans votre quartier, tiennent-ils ce rythme ? Leurs calendriers en ligne donnent un indice, pas une mesure : une date bloquée peut être une nuit vendue ou une nuit que le propriétaire se réserve.
 
-Le seuil ne dit pas tout. Ajoutez du côté de la courte durée l'ameublement de départ et le linge. Ajoutez du côté de la longue durée les semaines vides entre deux locataires et, si vous déléguez, les honoraires de gestion.
+Le seuil ne dit pas tout. Ajoutez du côté de la courte durée l'ameublement de départ et le linge. Ajoutez du côté de la longue durée les semaines vides entre deux locataires et, si vous déléguez, les honoraires de gestion. Calcul complet, impôt compris : [calculer la rentabilité d'une location courte durée](/blog/calculer-rentabilite-location-courte-duree).
 
 ## Les charges qui changent d'une formule à l'autre
 

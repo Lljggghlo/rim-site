@@ -250,9 +250,9 @@
    "intention": "information",
    "priorite": 1,
    "angle": "Méthode pas à pas : recettes, commissions des plateformes, ménage, charges, fiscalité, vacance. Tableau modèle avec valeurs d'exemple étiquetées.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "calculer-rentabilite-location-courte-duree",
+   "publie_le": "2026-12-14",
    "volume": 190
   },
   {
