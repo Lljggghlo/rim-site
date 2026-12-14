@@ -1,7 +1,7 @@
 {
  "/": {
-  "h": "3167a3ddd01e",
-  "d": "2026-12-11"
+  "h": "2181eff55999",
+  "d": "2026-12-14"
  },
  "/gestion-airbnb-booking": {
   "h": "291661277462",
@@ -156,43 +156,47 @@
   "d": "2026-11-30"
  },
  "/blog": {
-  "h": "131c48752747",
-  "d": "2026-12-11"
+  "h": "71de8aa836cb",
+  "d": "2026-12-14"
  },
  "/blog/theme/gestion": {
-  "h": "2236635f811f",
+  "h": "18da2d043206",
   "d": "2026-12-07"
  },
  "/blog/theme/reglementation": {
-  "h": "9401b7eb5592",
+  "h": "73f1df8f6b75",
   "d": "2026-11-27"
  },
  "/blog/theme/fiscalite": {
-  "h": "9548b771f445",
+  "h": "0d6b08e73714",
   "d": "2026-12-04"
  },
+ "/blog/calculer-rentabilite-location-courte-duree": {
+  "h": "cbc00496aae1",
+  "d": "2026-12-14"
+ },
  "/blog/louer-appartement-airbnb-versailles": {
-  "h": "444c2595acf5",
+  "h": "b70f16924a48",
   "d": "2026-12-11"
  },
  "/blog/choisir-conciergerie-airbnb": {
-  "h": "11ca8bf1693b",
+  "h": "e8ad7fb9a662",
   "d": "2026-12-09"
  },
  "/blog/serrure-connectee-airbnb-boite-a-cles": {
-  "h": "db1fb7192a8e",
+  "h": "80ab82c18b18",
   "d": "2026-12-07"
  },
  "/blog/taxe-de-sejour-airbnb": {
-  "h": "444c010bad62",
+  "h": "ba8850d02b95",
   "d": "2026-12-04"
  },
  "/blog/caution-airbnb-empreinte-bancaire": {
-  "h": "080267a918de",
+  "h": "4b5533ce6d8c",
   "d": "2026-12-02"
  },
  "/blog/classement-meuble-de-tourisme": {
-  "h": "cafebff37ca8",
+  "h": "053754901a8e",
   "d": "2026-12-04"
  },
  "/blog/reglementation-airbnb-paris": {
@@ -200,15 +204,15 @@
   "d": "2026-11-27"
  },
  "/blog/fin-contrat-conciergerie": {
-  "h": "39c433a5a486",
+  "h": "447619eda870",
   "d": "2026-12-06"
  },
  "/blog/fiscalite-airbnb-micro-bic-reel": {
-  "h": "90f260d66dcb",
+  "h": "ed3a74746a47",
   "d": "2026-12-13"
  },
  "/blog/menage-airbnb-organisation-frais": {
-  "h": "0942dcb20fb0",
+  "h": "4c4b0acbd077",
   "d": "2026-11-23"
  },
  "/blog/loi-le-meur-ce-qui-change": {
@@ -216,7 +220,7 @@
   "d": "2026-11-30"
  },
  "/blog/airbnb-ou-location-longue-duree": {
-  "h": "b18e98f1f9b7",
+  "h": "9d73d50f3db1",
   "d": "2026-11-29"
  },
  "/blog/demarches-mettre-logement-airbnb": {
@@ -224,7 +228,7 @@
   "d": "2026-12-04"
  },
  "/blog/degats-voyageur-aircover-booking": {
-  "h": "07679aeed35f",
+  "h": "c46d761eeb89",
   "d": "2026-12-02"
  },
  "/blog/changement-usage-yvelines-hauts-de-seine": {
@@ -232,7 +236,7 @@
   "d": "2026-11-22"
  },
  "/blog/conciergerie-airbnb-ou-gerer-seul": {
-  "h": "b22dbedc7184",
+  "h": "2f1c85928b03",
   "d": "2026-12-06"
  },
  "/blog/numero-enregistrement-meuble-de-tourisme-2026": {
