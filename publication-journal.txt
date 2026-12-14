@@ -1,31 +1,34 @@
-0 image(s) préparée(s).
+✔ Couverture calculer-rentabilite-location-courte-duree : File:Façades d'immeubles haussmanniens (51920057865).jpg (CC BY 2.0, 180 ko)
+1 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-13).
-  Articles publiés : 17 · programmés : 0
+✔ Site généré dans dist/ : 68 pages HTML, 64 dans le sitemap (2026-12-14).
+  Articles publiés : 18 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/fiscalite-airbnb-micro-bic-reel
-✔ fiscalite-airbnb-micro-bic-reel — 2458 mots, 8 parties, 7 liens internes, 11 sources (11 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 3 page(s) modifiée(s), dont /, /blog, /blog/calculer-rentabilite-location-courte-duree
+✔ airbnb-ou-location-longue-duree — 2795 mots, 8 parties, 10 liens internes, 17 sources (16 officielles)
+✔ calculer-rentabilite-location-courte-duree — 2265 mots, 8 parties, 11 liens internes, 8 sources (6 officielles)
+✔ conciergerie-airbnb-ou-gerer-seul — 1361 mots, 7 parties, 13 liens internes, 3 sources (0 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 67 pages HTML, 63 dans le sitemap (2026-12-13).
-  Articles publiés : 17 · programmés : 0
+✔ Site généré dans dist/ : 68 pages HTML, 64 dans le sitemap (2026-12-14).
+  Articles publiés : 18 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 0
 {
- "date": "2026-12-13T07:55:30.803Z",
+ "date": "2026-12-14T05:46:26.057Z",
  "ok": true,
- "pages_controlees": 63,
- "articles_en_ligne": 17,
- "jours_depuis_dernier_article": 2,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 64,
+ "articles_en_ligne": 18,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/calculer-rentabilite-location-courte-duree",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 5,
+  "envoyees": 4,
   "reponse": 200
  },
  "erreurs": [],
