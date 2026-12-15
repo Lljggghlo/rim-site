@@ -330,7 +330,7 @@ ${sec('services', 'Ce que nous faisons', `<div class="g4">
 
 ${plateformes()}
 
-<section class="sec" id="protocole" aria-labelledby="protocole-t"><div class="wrap split">
+<section class="sec sec-gray" id="protocole" aria-labelledby="protocole-t"><div class="wrap split">
   <div>
     <p class="kicker">Notre protocole anti-dégradation</p>
     <h2 class="h2" id="protocole-t">Chaque ménage est <span class="script">filmé</span></h2>
