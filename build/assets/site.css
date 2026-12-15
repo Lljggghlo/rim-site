@@ -1567,19 +1567,57 @@ svg.ab,.score-s,.proof svg,.btn-ab svg{flex:none;overflow:visible}
   .pbars{padding:16px;border-radius:16px}
 }
 
-/* ---------- Plateformes de diffusion ---------- */
-.pf-g{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:8px}
-.pf-t{display:grid;place-items:center;min-height:80px;padding:14px 12px;border-radius:var(--r-m);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
-.pf-t:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 40px -18px rgba(0,0,0,.22)}
-.pf-n{font-size:17px;font-weight:600;letter-spacing:-.02em;color:var(--ink);text-align:center}
-.pf-t img{display:block;height:var(--h);width:auto;max-width:86%}
-.pf-direct{grid-column:1/-1;display:flex;align-items:center;justify-content:flex-start;gap:14px;padding:16px 18px;background:linear-gradient(135deg,var(--pink-50),var(--pink-100));border-color:var(--pink-200);box-shadow:none}
-.pf-ic{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;background:var(--accent);color:#fff}
-.pf-direct b{display:block;color:var(--ink);font-size:17px;letter-spacing:-.02em}
-.pf-direct small{display:block;color:var(--muted);font-size:14px;line-height:1.35;margin-top:2px}
-.pf-sync{display:flex;align-items:center;gap:8px;margin:22px 0 0;color:var(--soft);font-size:15px}
-.pf-sync .i{color:var(--accent)}
-.pf-legal{margin:14px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5;max-width:46rem}
-@media (min-width:720px){.pf-g{grid-template-columns:repeat(3,1fr);gap:14px}.pf-t{min-height:100px}.pf-n{font-size:20px}.pf-t img{height:calc(var(--h) * 1.25)}}
-@media (min-width:980px){.pf-g{grid-template-columns:repeat(4,1fr)}.pf-direct{grid-column:span 2;padding:18px 22px}}
-@media (prefers-reduced-motion:reduce){.pf-t{transition:none}.pf-t:hover{transform:none}}
+/* ---------- Plateformes de diffusion : schéma animé (ordinateur) / bande défilante (mobile) ---------- */
+.pf{overflow:hidden}
+.pf-wrap{display:grid;gap:8px}
+.pf-pts{list-style:none;display:grid;gap:10px;margin:0}
+.pf-pts li{display:flex;align-items:flex-start;gap:10px;color:var(--soft);font-size:15px;line-height:1.45}
+.pf-pts .i{color:var(--accent);margin-top:2px}
+.pf-pts b{color:var(--ink)}
+.pf-legal{margin:18px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5;max-width:46rem}
+.pf-n{font-size:15px;font-weight:600;letter-spacing:-.02em;color:var(--ink)}
+.pf img{display:block;height:var(--h);width:auto}
+
+/* Bande défilante (mobile) */
+.pf-band{margin:18px calc(var(--pad) * -1) 0;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.pf-track{list-style:none;display:flex;gap:10px;width:max-content;padding:6px 0 14px;animation:pf-defil 26s linear infinite}
+.pf-b{display:grid;place-items:center;width:150px;height:72px;border-radius:var(--r-m);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow)}
+@keyframes pf-defil{to{transform:translateX(calc(-50% - 5px))}}
+.pf-band:hover .pf-track{animation-play-state:paused}
+
+/* Schéma (tablette et ordinateur) */
+.pf-hub{display:none;position:relative;width:100%;max-width:540px;aspect-ratio:1;margin-inline:auto}
+.pf-svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.pf-l{fill:none;stroke:var(--accent);stroke-opacity:.35;stroke-width:.35;stroke-dasharray:1 1.6;vector-effect:non-scaling-stroke;stroke-width:1.5px;stroke-dasharray:2 6;animation:pf-flux 1.6s linear infinite;animation-delay:var(--d)}
+@keyframes pf-flux{to{stroke-dashoffset:-16}}
+.pf-dot{fill:var(--accent);offset-distance:0%;opacity:0;animation:pf-envoi 3.2s cubic-bezier(.45,0,.2,1) infinite;animation-delay:var(--d)}
+@keyframes pf-envoi{0%{offset-distance:0%;opacity:0}12%{opacity:1}80%{opacity:1}100%{offset-distance:100%;opacity:0}}
+.pf-core{position:absolute;left:50%;top:50%;width:31%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center}
+.pf-core-in{position:relative;z-index:1;width:100%;height:100%;border-radius:50%;display:grid;place-content:center;justify-items:center;gap:4px;text-align:center;background:linear-gradient(160deg,#fff,var(--pink-50));border:1px solid var(--pink-200);box-shadow:0 20px 50px -20px rgba(215,15,69,.35)}
+.pf-core-in .i{width:30px;height:30px;color:var(--accent)}
+.pf-core-in b{font-size:15px;letter-spacing:-.02em;color:var(--ink)}
+.pf-core-in small{font-size:12px;color:var(--muted)}
+.pf-pulse{position:absolute;inset:0;border-radius:50%;border:1.5px solid var(--accent);opacity:0;animation:pf-onde 3.2s ease-out infinite}
+.pf-pulse-2{animation-delay:1.6s}
+@keyframes pf-onde{0%{transform:scale(1);opacity:.45}100%{transform:scale(1.7);opacity:0}}
+.pf-node{position:absolute;transform:translate(-50%,-50%);width:23%;height:11%;min-width:104px;min-height:52px;display:grid;place-items:center;border-radius:16px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);animation:pf-flotte 6s ease-in-out infinite;animation-delay:calc(var(--i) * -.85s);transition:box-shadow .3s var(--ease)}
+.pf-node:hover{box-shadow:0 1px 2px rgba(0,0,0,.04),0 22px 44px -18px rgba(0,0,0,.25)}
+@keyframes pf-flotte{0%,100%{transform:translate(-50%,-50%)}50%{transform:translate(-50%,calc(-50% - 5px))}}
+.pf-node-direct{display:flex;gap:8px;padding:0 12px;background:linear-gradient(135deg,var(--pink-50),var(--pink-100));border-color:var(--pink-200);font-size:13px;font-weight:600;line-height:1.15;color:var(--ink);text-align:left}
+.pf-ic{width:30px;height:30px;flex:none;border-radius:10px;display:grid;place-items:center;background:var(--accent);color:#fff}
+
+@media (min-width:720px){
+  .pf-band{display:none}
+  .pf-hub{display:block;margin-top:24px}
+}
+@media (min-width:980px){
+  .pf-wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);column-gap:56px;align-items:center}
+  .pf-hub{margin-top:0;grid-column:2;grid-row:1 / span 2}
+  .pf-txt{grid-column:1}
+  .pf-legal{grid-column:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .pf-track,.pf-l,.pf-dot,.pf-pulse,.pf-node{animation:none}
+  .pf-dot,.pf-pulse{display:none}
+  .pf-band{overflow-x:auto}
+}

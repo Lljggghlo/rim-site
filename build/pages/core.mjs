@@ -231,27 +231,50 @@ const PLATEFORMES = [
 const LOGO_DIR = new URL('../../static/images/plateformes/', import.meta.url);
 const logoDe = (id) => ['svg', 'webp', 'png'].map((x) => `${id}.${x}`).find((f) => fs.existsSync(new URL(f, LOGO_DIR)));
 export function plateformes() {
-  const tuiles = PLATEFORMES.map((p) => {
+  // Logo + taille optique (même surface visuelle quel que soit le format du logo).
+  const logo = (p, k = 1) => {
     const f = logoDe(p.id);
-    if (!f) return `<li class="pf-t"><span class="pf-n">${esc(p.nom)}</span></li>`;
-    // Taille optique : même surface visuelle pour chaque logo, quel que soit son format.
+    if (!f) return `<span class="pf-n">${esc(p.nom)}</span>`;
     let ratio = 4;
     if (f.endsWith('.svg')) {
       const vb = fs.readFileSync(new URL(f, LOGO_DIR), 'utf8').match(/viewBox="([^"]+)"/);
       if (vb) { const [, , w, h] = vb[1].trim().split(/[\s,]+/).map(Number); if (w && h) ratio = w / h; }
     }
-    const h = Math.sqrt(2800 / ratio) * (p.echelle || 1);
-    return `<li class="pf-t"><img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="${Math.round(h * ratio)}" height="${Math.round(h)}" style="--h:${h.toFixed(1)}px" loading="lazy" decoding="async"></li>`;
+    const h = Math.sqrt(2800 / ratio) * (p.echelle || 1) * k;
+    return `<img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="${Math.round(h * ratio)}" height="${Math.round(h)}" style="--h:${h.toFixed(1)}px" loading="lazy" decoding="async">`;
+  };
+  // Schéma « hub » : le logement au centre, 7 canaux en cercle (positions en % du carré).
+  const noeuds = [...PLATEFORMES, { id: 'direct' }];
+  const R = 38;
+  const pos = noeuds.map((_, i) => {
+    const a = -Math.PI / 2 + (i * 2 * Math.PI) / noeuds.length;
+    return [50 + R * Math.cos(a), 50 + R * Math.sin(a)];
+  });
+  const lignes = pos.map(([x, y], i) => `<path class="pf-l" d="M50 50 L${x.toFixed(2)} ${y.toFixed(2)}" style="--d:${(i * 0.35).toFixed(2)}s"/>`).join('');
+  const points = pos.map(([x, y], i) => `<circle class="pf-dot" r="0.9" style="offset-path:path('M50 50 L${x.toFixed(2)} ${y.toFixed(2)}');--d:${(i * 0.45).toFixed(2)}s"/>`).join('');
+  const cartes = noeuds.map((p, i) => {
+    const [x, y] = pos[i];
+    const st = `left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;--i:${i}`;
+    if (p.id === 'direct') return `<div class="pf-node pf-node-direct" style="${st}"><span class="pf-ic">${icon('users', 'i i-s')}</span><span>Réservation<br>directe</span></div>`;
+    return `<div class="pf-node" style="${st}">${logo(p, 0.78)}</div>`;
   }).join('');
-  return `<section class="sec" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap">
-  <p class="kicker">Diffusion multi-plateformes</p>
-  <h2 class="h2" id="plateformes-t">Votre logement, visible <span class="script">partout</span></h2>
-  ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
-  <ul class="pf-g" aria-label="Plateformes de diffusion">
-    ${tuiles}
-    <li class="pf-t pf-direct"><span class="pf-ic">${icon('users')}</span><span><b>Réservation directe</b><small>Nos voyageurs habitués réservent en direct, loyers versés sur votre compte</small></span></li>
-  </ul>
-  <p class="pf-sync">${icon('sync', 'i i-s')}<span>Un seul calendrier pour tout : pas de double réservation</span></p>
+  const bande = PLATEFORMES.map((p) => `<li class="pf-b">${logo(p, 0.9)}</li>`).join('');
+  return `<section class="sec pf" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap pf-wrap">
+  <div class="pf-txt">
+    <p class="kicker">Diffusion multi-plateformes</p>
+    <h2 class="h2" id="plateformes-t">Une annonce, <span class="script">sept vitrines</span></h2>
+    ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
+    <ul class="pf-pts">
+      <li>${icon('sync', 'i i-s')}<span><b>Un seul calendrier</b> : pas de double réservation</span></li>
+      <li>${icon('users', 'i i-s')}<span><b>Réservation directe</b> : loyers versés sur votre compte</span></li>
+    </ul>
+  </div>
+  <div class="pf-hub" aria-hidden="true">
+    <svg class="pf-svg" viewBox="0 0 100 100" preserveAspectRatio="none">${lignes}${points}</svg>
+    <div class="pf-core"><span class="pf-pulse"></span><span class="pf-pulse pf-pulse-2"></span><span class="pf-core-in">${icon('home')}<b>Votre logement</b><small>1 calendrier</small></span></div>
+    ${cartes}
+  </div>
+  <div class="pf-band" aria-hidden="true"><ul class="pf-track">${bande}${bande}</ul></div>
   <p class="pf-legal">Rim Conciergerie est un tiers indépendant : elle n'est ni approuvée par Airbnb, Booking.com ou Expedia Group, ni associée à ces sociétés. Les noms cités sont des marques de leurs propriétaires.</p>
 </div></section>`;
 }
