@@ -245,7 +245,7 @@ export function plateformes() {
   };
   // Schéma « hub » : le logement au centre, 7 canaux en cercle (positions en % du carré).
   const noeuds = [...PLATEFORMES, { id: 'direct' }];
-  const R = 38;
+  const R = 40;
   const pos = noeuds.map((_, i) => {
     const a = -Math.PI / 2 + (i * 2 * Math.PI) / noeuds.length;
     return [50 + R * Math.cos(a), 50 + R * Math.sin(a)];
