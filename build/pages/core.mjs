@@ -262,7 +262,7 @@ export function plateformes() {
   return `<section class="sec pf" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap pf-wrap">
   <div class="pf-txt">
     <p class="kicker">Diffusion multi-plateformes</p>
-    <h2 class="h2" id="plateformes-t">Une annonce, <span class="script">sept vitrines</span></h2>
+    <h2 class="h2" id="plateformes-t">Une annonce, <span class="script">7 vitrines</span></h2>
     ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
     <ul class="pf-pts">
       <li>${icon('sync', 'i i-s')}<span><b>Un seul calendrier</b> : pas de double réservation</span></li>
