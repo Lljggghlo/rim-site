@@ -223,7 +223,7 @@ const bienMini = (b) => `<article class="bmini">
 const PLATEFORMES = [
   { id: 'airbnb', nom: 'Airbnb' },
   { id: 'booking', nom: 'Booking.com' },
-  { id: 'abritel', nom: 'Abritel' },
+  { id: 'abritel', nom: 'Abritel', echelle: 0.86 },
   { id: 'vrbo', nom: 'Vrbo' },
   { id: 'expedia', nom: 'Expedia' },
   { id: 'hotels', nom: 'Hotels.com' },
@@ -233,7 +233,15 @@ const logoDe = (id) => ['svg', 'webp', 'png'].map((x) => `${id}.${x}`).find((f) 
 export function plateformes() {
   const tuiles = PLATEFORMES.map((p) => {
     const f = logoDe(p.id);
-    return `<li class="pf-t">${f ? `<img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="160" height="40" loading="lazy" decoding="async">` : `<span class="pf-n">${esc(p.nom)}</span>`}</li>`;
+    if (!f) return `<li class="pf-t"><span class="pf-n">${esc(p.nom)}</span></li>`;
+    // Taille optique : même surface visuelle pour chaque logo, quel que soit son format.
+    let ratio = 4;
+    if (f.endsWith('.svg')) {
+      const vb = fs.readFileSync(new URL(f, LOGO_DIR), 'utf8').match(/viewBox="([^"]+)"/);
+      if (vb) { const [, , w, h] = vb[1].trim().split(/[\s,]+/).map(Number); if (w && h) ratio = w / h; }
+    }
+    const h = Math.sqrt(2800 / ratio) * (p.echelle || 1);
+    return `<li class="pf-t"><img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="${Math.round(h * ratio)}" height="${Math.round(h)}" style="--h:${h.toFixed(1)}px" loading="lazy" decoding="async"></li>`;
   }).join('');
   return `<section class="sec" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap">
   <p class="kicker">Diffusion multi-plateformes</p>

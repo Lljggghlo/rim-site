@@ -1572,9 +1572,7 @@ svg.ab,.score-s,.proof svg,.btn-ab svg{flex:none;overflow:visible}
 .pf-t{display:grid;place-items:center;min-height:80px;padding:14px 12px;border-radius:var(--r-m);background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
 .pf-t:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(0,0,0,.04),0 20px 40px -18px rgba(0,0,0,.22)}
 .pf-n{font-size:17px;font-weight:600;letter-spacing:-.02em;color:var(--ink);text-align:center}
-.pf-t img{height:28px;width:auto;max-width:78%;object-fit:contain}
-.pf-t img[src*='airbnb'],.pf-t img[src*='vrbo']{height:32px}
-.pf-t img[src*='abritel']{height:24px}
+.pf-t img{display:block;height:var(--h);width:auto;max-width:86%}
 .pf-direct{grid-column:1/-1;display:flex;align-items:center;justify-content:flex-start;gap:14px;padding:16px 18px;background:linear-gradient(135deg,var(--pink-50),var(--pink-100));border-color:var(--pink-200);box-shadow:none}
 .pf-ic{width:42px;height:42px;flex:none;border-radius:13px;display:grid;place-items:center;background:var(--accent);color:#fff}
 .pf-direct b{display:block;color:var(--ink);font-size:17px;letter-spacing:-.02em}
@@ -1582,6 +1580,6 @@ svg.ab,.score-s,.proof svg,.btn-ab svg{flex:none;overflow:visible}
 .pf-sync{display:flex;align-items:center;gap:8px;margin:22px 0 0;color:var(--soft);font-size:15px}
 .pf-sync .i{color:var(--accent)}
 .pf-legal{margin:14px 0 0;color:var(--muted);font-size:12.5px;line-height:1.5;max-width:46rem}
-@media (min-width:720px){.pf-g{grid-template-columns:repeat(3,1fr);gap:14px}.pf-t{min-height:100px}.pf-n{font-size:20px}.pf-t img{height:32px}.pf-t img[src*='airbnb'],.pf-t img[src*='vrbo']{height:38px}.pf-t img[src*='abritel']{height:28px}}
+@media (min-width:720px){.pf-g{grid-template-columns:repeat(3,1fr);gap:14px}.pf-t{min-height:100px}.pf-n{font-size:20px}.pf-t img{height:calc(var(--h) * 1.25)}}
 @media (min-width:980px){.pf-g{grid-template-columns:repeat(4,1fr)}.pf-direct{grid-column:span 2;padding:18px 22px}}
 @media (prefers-reduced-motion:reduce){.pf-t{transition:none}.pf-t:hover{transform:none}}
