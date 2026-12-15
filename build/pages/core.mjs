@@ -235,13 +235,13 @@ export function plateformes() {
     const f = logoDe(p.id);
     return `<li class="pf-t">${f ? `<img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="160" height="40" loading="lazy" decoding="async">` : `<span class="pf-n">${esc(p.nom)}</span>`}</li>`;
   }).join('');
-  return `<section class="sec pf" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap">
+  return `<section class="sec" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap">
   <p class="kicker">Diffusion multi-plateformes</p>
   <h2 class="h2" id="plateformes-t">Votre logement, visible <span class="script">partout</span></h2>
   ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
   <ul class="pf-g" aria-label="Plateformes de diffusion">
     ${tuiles}
-    <li class="pf-t pf-direct"><span class="pf-ic">${icon('users')}</span><span><b>Réservation directe</b><small>Nos voyageurs habitués réservent sans plateforme</small></span></li>
+    <li class="pf-t pf-direct"><span class="pf-ic">${icon('users')}</span><span><b>Réservation directe</b><small>Nos voyageurs habitués réservent en direct, loyers versés sur votre compte</small></span></li>
   </ul>
   <p class="pf-sync">${icon('sync', 'i i-s')}<span>Un seul calendrier pour tout : pas de double réservation</span></p>
   <p class="pf-legal">Rim Conciergerie est un tiers indépendant : elle n'est ni approuvée par Airbnb, Booking.com ou Expedia Group, ni associée à ces sociétés. Les noms cités sont des marques de leurs propriétaires.</p>
