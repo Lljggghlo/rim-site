@@ -1622,4 +1622,4 @@ svg.ab,.score-s,.proof svg,.btn-ab svg{flex:none;overflow:visible}
   .pf-band{overflow-x:auto}
 }
 .pf-node img{max-width:80%;object-fit:contain}
-.pf-sept{display:inline-block;font-size:1.3em;line-height:.8;vertical-align:-.04em}
+.pf-sept{display:inline-block;font-size:1.3em;line-height:.8;vertical-align:-.04em;background:none;-webkit-background-clip:border-box;background-clip:border-box;-webkit-text-fill-color:#D70F45;color:#D70F45}
