@@ -256,7 +256,7 @@ export function plateformes() {
     const [x, y] = pos[i];
     const st = `left:${x.toFixed(2)}%;top:${y.toFixed(2)}%;--i:${i}`;
     if (p.id === 'direct') return `<div class="pf-node pf-node-direct" style="${st}"><span class="pf-ic">${icon('users', 'i i-s')}</span><span>Réservation<br>directe</span></div>`;
-    return `<div class="pf-node" style="${st}">${logo(p, 0.78)}</div>`;
+    return `<div class="pf-node" style="${st}">${logo(p, 0.98)}</div>`;
   }).join('');
   const bande = PLATEFORMES.map((p) => `<li class="pf-b">${logo(p, 0.9)}</li>`).join('');
   return `<section class="sec pf" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap pf-wrap">
