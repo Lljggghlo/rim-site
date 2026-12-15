@@ -1,4 +1,5 @@
 // Pages principales : accueil, gestion Airbnb & Booking, services, tarifs
+import fs from 'node:fs';
 import { postCard } from './blog.mjs';
 import { ctx, esc, icon, waIcon, bienImg, answer, faqBlock, breadcrumbs, bienCard, finalCta, googleReviews, videoTestimonials, microForm, proofs, sec, waLink, scoreCards, bienRate, bienBadge, googleBand, socialPills, presentationVideo, presentationVideoSchema, heroTel } from '../lib.mjs';
 
@@ -214,6 +215,39 @@ const bienMini = (b) => `<article class="bmini">
   <h3>${esc(b.titre)}</h3><p>${esc(b.ville)} (${esc(b.departement)}) · ${esc((b.tags || []).slice(1, 3).join(' · '))}</p>${bienRate(b)}
 </article>`;
 
+
+// ---------- Plateformes de diffusion ----------
+// Logo officiel : déposer le fichier dans static/images/plateformes/<id>.svg (ou .png / .webp),
+// téléchargé depuis le kit de marque de la plateforme et seulement si son usage est autorisé.
+// Sans fichier, le nom s'affiche en texte. Airbnb : pas de logo sans accord écrit d'Airbnb.
+const PLATEFORMES = [
+  { id: 'airbnb', nom: 'Airbnb' },
+  { id: 'booking', nom: 'Booking.com' },
+  { id: 'abritel', nom: 'Abritel' },
+  { id: 'vrbo', nom: 'Vrbo' },
+  { id: 'expedia', nom: 'Expedia' },
+  { id: 'hotels', nom: 'Hotels.com' },
+];
+const LOGO_DIR = new URL('../../static/images/plateformes/', import.meta.url);
+const logoDe = (id) => ['svg', 'webp', 'png'].map((x) => `${id}.${x}`).find((f) => fs.existsSync(new URL(f, LOGO_DIR)));
+export function plateformes() {
+  const tuiles = PLATEFORMES.map((p) => {
+    const f = logoDe(p.id);
+    return `<li class="pf-t">${f ? `<img src="/images/plateformes/${f}" alt="${esc(p.nom)}" width="160" height="40" loading="lazy" decoding="async">` : `<span class="pf-n">${esc(p.nom)}</span>`}</li>`;
+  }).join('');
+  return `<section class="sec pf" id="plateformes" aria-labelledby="plateformes-t"><div class="wrap">
+  <p class="kicker">Diffusion multi-plateformes</p>
+  <h2 class="h2" id="plateformes-t">Votre logement, visible <span class="script">partout</span></h2>
+  ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
+  <ul class="pf-g" aria-label="Plateformes de diffusion">
+    ${tuiles}
+    <li class="pf-t pf-direct"><span class="pf-ic">${icon('users')}</span><span><b>Réservation directe</b><small>Nos voyageurs habitués réservent sans plateforme</small></span></li>
+  </ul>
+  <p class="pf-sync">${icon('sync', 'i i-s')}<span>Un seul calendrier pour tout : pas de double réservation</span></p>
+  <p class="pf-legal">Rim Conciergerie est un tiers indépendant : elle n'est ni approuvée par Airbnb, Booking.com ou Expedia Group, ni associée à ces sociétés. Les noms cités sont des marques de leurs propriétaires.</p>
+</div></section>`;
+}
+
 // ---------- Accueil ----------
 export function accueil(data) {
   const s = ctx.s;
@@ -262,6 +296,8 @@ ${sec('services', 'Ce que nous faisons', `<div class="g4">
     script: 'pour vous',
     intro: "La courte durée devient vite un second métier : messages tard le soir, ménages entre deux séjours, prix à revoir chaque semaine. Nous prenons tout en charge, et vous gardez les décisions importantes.",
   })}
+
+${plateformes()}
 
 <section class="sec" id="protocole" aria-labelledby="protocole-t"><div class="wrap split">
   <div>
@@ -373,6 +409,8 @@ ${sec('annonce', 'Une annonce qui donne', `<div class="g3">
   <article class="feat card"><span class="ic">${icon('file')}</span><h3>Texte et équipements</h3><p>Titre, description, équipements, règles de la maison et numéro d'enregistrement : tout ce que les voyageurs et les plateformes regardent.</p></article>
   <article class="feat card"><span class="ic">${icon('star')}</span><h3>Suivi chaque mois</h3><p>Nous suivons la position de l'annonce et corrigeons ce qui freine les réservations.</p></article>
 </div>`, { script: 'envie de réserver', intro: "Une annonce se joue sur les photos, le titre et la clarté des informations. Nous la rédigeons à partir de votre logement, avec ses vrais atouts, puis nous la publions sur vos comptes Airbnb et Booking." })}
+
+${plateformes()}
 
 ${sec('prix', 'Des prix ajustés', `<ul class="checks">
   <li>${icon('chart')}<span><b>Chaque jour</b>, selon la saison, les week-ends et la demande locale</span></li>
