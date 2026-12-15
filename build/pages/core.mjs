@@ -266,7 +266,7 @@ export function plateformes() {
     ${answer("Nous publions votre logement sur six plateformes de réservation : Airbnb, Booking.com, Abritel, Vrbo, Expedia et Hotels.com. Nos voyageurs habitués réservent aussi en direct. Toutes les annonces sont reliées à un seul calendrier : une réservation prise sur l'une ferme aussitôt les mêmes dates sur les autres.")}
     <ul class="pf-pts">
       <li>${icon('sync', 'i i-s')}<span><b>Un seul calendrier</b> : pas de double réservation</span></li>
-      <li>${icon('users', 'i i-s')}<span><b>Réservation directe</b> : loyers versés sur votre compte</span></li>
+      <li>${icon('bank', 'i i-s')}<span><b>Loyers versés sur votre compte</b>, pas le nôtre</span></li>
     </ul>
   </div>
   <div class="pf-hub" aria-hidden="true">
@@ -342,19 +342,6 @@ ${plateformes()}
     </ul>
   </div>
   ${phoneProtocole()}
-</div></section>
-
-<section class="sec sec-gray" id="controle" aria-labelledby="controle-t"><div class="wrap">
-  <p class="kicker">Votre accès propriétaire</p>
-  <h2 class="h2" id="controle-t">Vous gardez <span class="script">la main</span></h2>
-  ${answer("Vous voyez tout, en temps réel : chaque réservation Airbnb et Booking, le nom et le nombre de voyageurs, les dates, le prix de chaque nuit et les dates que vous avez bloquées pour vous. Les plateformes vous versent les loyers directement.")}
-  ${channelManager()}
-  <ul class="cm-points">
-    <li>${icon('calendar')}<span>Toutes les réservations dans un seul calendrier</span></li>
-    <li>${icon('users')}<span>Voyageurs, dates et montants de chaque séjour</span></li>
-    <li>${icon('euro')}<span>Prix ajusté chaque nuit, jamais sous votre plancher</span></li>
-    <li>${icon('bank')}<span>Loyers versés sur votre compte, pas le nôtre</span></li>
-  </ul>
 </div></section>
 
 ${sec('avis', 'Ce qu’en disent', `${videoTestimonials(data.temoignages)}
