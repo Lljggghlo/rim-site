@@ -1,55 +1,127 @@
 ---
-title: "Changement d'usage en Île-de-France : quelles communes l'exigent ?"
-seo_title: "Changement d'usage en Île-de-France | Rim Conciergerie"
-description: "Changement d'usage en Île-de-France : qui décide, règles publiées dans le 93, le 94, le 91, le 77 et le 95, et comment vérifier celle de votre commune."
-date: 2026-12-16
-categorie: "Réglementation"
-requete: "changement d'usage Île-de-France communes"
-image_source: "File:Champs-sur-Marne château sud.jpg"
-image_alt: "Façade sud du château de Champs-sur-Marne, en Seine-et-Marne, sous un ciel bleu"
-verifie: 2026-12-16
+title: 'Changement d''usage en Île-de-France : quelles communes l''exigent ?'
+seo_title: Changement d'usage en Île-de-France | Rim Conciergerie
+description: >-
+  Changement d'usage en Île-de-France : qui décide, règles publiées dans le 93,
+  le 94, le 91, le 77 et le 95, et comment vérifier celle de votre commune.
+date: 2026-12-16T00:00:00.000Z
+categorie: Réglementation
+requete: changement d'usage Île-de-France communes
+image_source: 'File:Champs-sur-Marne château sud.jpg'
+image_alt: >-
+  Façade sud du château de Champs-sur-Marne, en Seine-et-Marne, sous un ciel
+  bleu
+verifie: 2026-12-16T00:00:00.000Z
 essentiel:
-  - "Depuis la loi du 19 novembre 2024, aucune commune d'Île-de-France n'impose le changement d'usage d'office : il faut une délibération de la commune ou de l'intercommunalité compétente pour le plan local d'urbanisme."
-  - "Dans la métropole du Grand Paris, c'est souvent le territoire (Est Ensemble, Paris Est Marne & Bois) qui fixe le règlement ; la mairie instruit la demande."
-  - "Les règlements publiés diffèrent beaucoup : autorisation d'un an au Val d'Europe, de deux ans à Vincennes, de trois ans dans Est Ensemble ou à Enghien-les-Bains, compensation aux Lilas."
-  - "Là où une autorisation est exigée, une résidence secondaire ne peut pas être louée en meublé de tourisme sans elle, dès la première nuit. L'amende civile peut atteindre 100 000 € par logement."
-  - "Avant de meubler ou de publier une annonce, demandez par écrit à la mairie et au territoire s'il existe une délibération et un règlement."
+  - >-
+    Depuis la loi du 19 novembre 2024, aucune commune d'Île-de-France n'impose
+    le changement d'usage d'office : il faut une délibération de la commune ou
+    de l'intercommunalité compétente pour le plan local d'urbanisme.
+  - >-
+    Dans la métropole du Grand Paris, c'est souvent le territoire (Est Ensemble,
+    Paris Est Marne & Bois) qui fixe le règlement ; la mairie instruit la
+    demande.
+  - >-
+    Les règlements publiés diffèrent beaucoup : autorisation d'un an au Val
+    d'Europe, de deux ans à Vincennes, de trois ans dans Est Ensemble ou à
+    Enghien-les-Bains, compensation aux Lilas.
+  - >-
+    Là où une autorisation est exigée, une résidence secondaire ne peut pas être
+    louée en meublé de tourisme sans elle, dès la première nuit. L'amende civile
+    peut atteindre 100 000 € par logement.
+  - >-
+    Avant de meubler ou de publier une annonce, demandez par écrit à la mairie
+    et au territoire s'il existe une délibération et un règlement.
 sources:
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-7 (en vigueur depuis le 21 février 2026)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037669825"
-  - nom: "Légifrance — Code de la construction et de l'habitation, articles L631-7 à L631-10 (dont L631-7-1 A, L631-9 et L631-10)"
-    url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000019286496/"
-  - nom: "Légifrance — Loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les outils de régulation des meublés de tourisme, article 5"
-    url: "https://www.legifrance.gouv.fr/jorf/id/JORFARTI000050612740"
-  - nom: "Ministère chargé du logement — Régulation des meublés touristiques : l'essentiel à destination des élus (janvier 2025)"
-    url: "https://www.ecologie.gouv.fr/sites/default/files/documents/Plaquette%20-%20R%C3%A9gulation%20des%20meubl%C3%A9s%20touristiques.pdf"
-  - nom: "Ville de Paris — La location meublée touristique : les règles à suivre"
-    url: "https://www.paris.fr/pages/meubles-touristiques-3637"
-  - nom: "Service-Public.fr — Faire de sa résidence secondaire une location de vacances (vérifié le 21 mai 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2043"
-  - nom: "Service-Public.fr — Vérifier si votre commune est en zone tendue (simulateur)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R65012"
-  - nom: "Est Ensemble — Meublé de tourisme (règlement de changement d'usage 2024 et formulaires)"
-    url: "https://www.est-ensemble.fr/meuble-de-tourisme"
-  - nom: "Plaine Commune — Mes démarches d'urbanisme (autorisation de changement d'usage)"
-    url: "https://plainecommune.fr/services/urbanisme-reglementaire/mes-demarches-durbanisme"
-  - nom: "Ville de Vincennes — Fiche copropriété « Location saisonnière » (novembre 2025)"
-    url: "https://www.vincennes.fr/sites/default/files/2025-11/Fiches%20COPRO%20-%20location%20saisonnie%CC%80re_vd.pdf"
-  - nom: "Ville de Savigny-sur-Orge — Délibération du 25 septembre 2025 sur le changement d'usage des meublés de tourisme"
-    url: "https://www.savigny.org/wp-content/uploads/2025/10/DELIB2025525_ReglementationChangementUsageMeublesTourisme_ocred.pdf"
-  - nom: "Ville d'Enghien-les-Bains — Règlement des autorisations temporaires de changement d'usage (délibération du 20 mars 2025)"
-    url: "https://enghienlesbains.fr/sites/default/files/media/downloads/D%202025-40-03%20A-Instauration%20auto%20temporaire%20%20changt%20usage%20loc%20local%20meuble%CC%81.pdf"
-  - nom: "Val d'Europe Agglomération — Questions et réponses sur les meublés de tourisme"
-    url: "https://www.valdeuropeagglo.fr/foire-aux-questions-2/"
-  - nom: "Tribunal administratif de Melun — Communiqué du 19 juin 2024 sur la délibération de Val d'Europe Agglomération"
-    url: "https://melun.tribunal-administratif.fr/Media/mediatheque-ta-melun/documents/2024/juin/communique-de-presse-locations-courte-duree-val-d-europe"
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, article L631-7
+      (en vigueur depuis le 21 février 2026)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037669825'
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, articles L631-7 à
+      L631-10 (dont L631-7-1 A, L631-9 et L631-10)
+    url: >-
+      https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000019286496/
+  - nom: >-
+      Légifrance — Loi n° 2024-1039 du 19 novembre 2024 visant à renforcer les
+      outils de régulation des meublés de tourisme, article 5
+    url: 'https://www.legifrance.gouv.fr/jorf/id/JORFARTI000050612740'
+  - nom: >-
+      Ministère chargé du logement — Régulation des meublés touristiques :
+      l'essentiel à destination des élus (janvier 2025)
+    url: >-
+      https://www.ecologie.gouv.fr/sites/default/files/documents/Plaquette%20-%20R%C3%A9gulation%20des%20meubl%C3%A9s%20touristiques.pdf
+  - nom: 'Ville de Paris — La location meublée touristique : les règles à suivre'
+    url: 'https://www.paris.fr/pages/meubles-touristiques-3637'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence secondaire une location de
+      vacances (vérifié le 21 mai 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2043'
+  - nom: >-
+      Service-Public.fr — Vérifier si votre commune est en zone tendue
+      (simulateur)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/R65012'
+  - nom: >-
+      Est Ensemble — Meublé de tourisme (règlement de changement d'usage 2024 et
+      formulaires)
+    url: 'https://www.est-ensemble.fr/meuble-de-tourisme'
+  - nom: >-
+      Plaine Commune — Mes démarches d'urbanisme (autorisation de changement
+      d'usage)
+    url: >-
+      https://plainecommune.fr/services/urbanisme-reglementaire/mes-demarches-durbanisme
+  - nom: >-
+      Ville de Vincennes — Fiche copropriété « Location saisonnière » (novembre
+      2025)
+    url: >-
+      https://www.vincennes.fr/sites/default/files/2025-11/Fiches%20COPRO%20-%20location%20saisonnie%CC%80re_vd.pdf
+  - nom: >-
+      Ville de Savigny-sur-Orge — Délibération du 25 septembre 2025 sur le
+      changement d'usage des meublés de tourisme
+    url: >-
+      https://www.savigny.org/wp-content/uploads/2025/10/DELIB2025525_ReglementationChangementUsageMeublesTourisme_ocred.pdf
+  - nom: >-
+      Ville d'Enghien-les-Bains — Règlement des autorisations temporaires de
+      changement d'usage (délibération du 20 mars 2025)
+    url: >-
+      https://enghienlesbains.fr/sites/default/files/media/downloads/D%202025-40-03%20A-Instauration%20auto%20temporaire%20%20changt%20usage%20loc%20local%20meuble%CC%81.pdf
+  - nom: >-
+      Val d'Europe Agglomération — Questions et réponses sur les meublés de
+      tourisme
+    url: 'https://www.valdeuropeagglo.fr/foire-aux-questions-2/'
+  - nom: >-
+      Tribunal administratif de Melun — Communiqué du 19 juin 2024 sur la
+      délibération de Val d'Europe Agglomération
+    url: >-
+      https://melun.tribunal-administratif.fr/Media/mediatheque-ta-melun/documents/2024/juin/communique-de-presse-locations-courte-duree-val-d-europe
 faq:
-  - q: "Le changement d'usage est-il obligatoire dans toute la Seine-Saint-Denis ?"
-    a: "Non, pas d'office. Depuis la loi du 19 novembre 2024, il faut une délibération. Dans Est Ensemble, un règlement territorial s'applique aux neuf communes, dont Montreuil, Pantin et Bobigny, et Plaine Commune reçoit les demandes de changement d'usage sur son guichet d'urbanisme en ligne. Pour les autres communes du département, la mairie confirme la règle."
-  - q: "Ma commune n'a voté aucun règlement : puis-je louer ma résidence secondaire ?"
-    a: "Selon la fiche du ministère chargé du logement, dans une commune qui n'applique pas le changement d'usage, une résidence secondaire peut être louée en meublé de tourisme sans limite de durée, après déclaration du meublé. Le règlement de copropriété et les obligations de déclaration et d'enregistrement restent à respecter. Faites confirmer l'absence de délibération par écrit."
-  - q: "Combien de temps la mairie met-elle à répondre à une demande ?"
-    a: "Les règlements d'Est Ensemble et d'Enghien-les-Bains prévoient deux mois à partir d'un dossier complet, et une absence de réponse dans ce délai vaut accord. La délibération de Savigny-sur-Orge annonce aussi un délai d'instruction de deux mois au plus. Chaque règlement fixe ses propres pièces, dont le DPE et une attestation sur l'honneur relative au règlement de copropriété."
+  - q: Le changement d'usage est-il obligatoire dans toute la Seine-Saint-Denis ?
+    a: >-
+      Non, pas d'office. Depuis la loi du 19 novembre 2024, il faut une
+      délibération. Dans Est Ensemble, un règlement territorial s'applique aux
+      neuf communes, dont Montreuil, Pantin et Bobigny, et Plaine Commune reçoit
+      les demandes de changement d'usage sur son guichet d'urbanisme en ligne.
+      Pour les autres communes du département, la mairie confirme la règle.
+  - q: >-
+      Ma commune n'a voté aucun règlement : puis-je louer ma résidence
+      secondaire ?
+    a: >-
+      Selon la fiche du ministère chargé du logement, dans une commune qui
+      n'applique pas le changement d'usage, une résidence secondaire peut être
+      louée en meublé de tourisme sans limite de durée, après déclaration du
+      meublé. Le règlement de copropriété et les obligations de déclaration et
+      d'enregistrement restent à respecter. Faites confirmer l'absence de
+      délibération par écrit.
+  - q: Combien de temps la mairie met-elle à répondre à une demande ?
+    a: >-
+      Les règlements d'Est Ensemble et d'Enghien-les-Bains prévoient deux mois à
+      partir d'un dossier complet, et une absence de réponse dans ce délai vaut
+      accord. La délibération de Savigny-sur-Orge annonce aussi un délai
+      d'instruction de deux mois au plus. Chaque règlement fixe ses propres
+      pièces, dont le DPE et une attestation sur l'honneur relative au règlement
+      de copropriété.
+image: /images/blog/changement-usage-ile-de-france-communes-1200.webp
+image_credit: 'Jebulon, CC0, via Wikimedia Commons'
 ---
 Vous voulez louer en courte durée un logement qui n'est pas votre résidence principale, ailleurs qu'à Paris ? La première question est celle du changement d'usage. En Île-de-France, la réponse dépend désormais de votre commune et de son intercommunalité, pas du département. Nous avons lu ce que publient les collectivités de petite et de grande couronne : voici ce qu'elles exigent, qui décide et comment vérifier votre cas.
 
