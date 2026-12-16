@@ -266,7 +266,7 @@
    "categorie": "Fiscalité",
    "intention": "information",
    "angle": "Ce que recouvre le statut de loueur en meublé non professionnel pour un meublé de tourisme, seuils LMNP/LMP, micro-BIC ou réel : uniquement depuis impots.gouv.fr, BOFiP et Service-Public. Renvoi vers un expert-comptable pour le choix.",
-   "note": "170 + 1 300 (statut LMNP) recherches par mois.",
+   "note": "170 + 1 300 (statut LMNP) recherches par mois. Passé le 16/12/2026 : budget 2027 (réforme de l'amortissement des meublés non professionnels) non définitif au dernier point de veille du 13/12, et fort recoupement avec /blog/fiscalite-airbnb-micro-bic-reel ; à reprendre après promulgation de la loi de finances, avec un angle LMNP/LMP distinct.",
    "priorite": 2,
    "statut": "a_faire",
    "slug": null,
@@ -286,9 +286,9 @@
    "intention": "information",
    "priorite": 2,
    "angle": "Règle par département (petite couronne, grande couronne), comment vérifier sa commune. Complète l'article Yvelines et Hauts-de-Seine sans le répéter.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "changement-usage-ile-de-france-communes",
+   "publie_le": "2026-12-16",
    "volume": 430
   },
   {

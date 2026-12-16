@@ -162,7 +162,7 @@ Pour un logement qui n'est pas votre résidence principale, la loi Le Meur renfo
 
 Les points qui comptent pour vous, d'après les [articles 3 et 5 de la loi](https://www.legifrance.gouv.fr/eli/loi/2024/11/19/TECX2330139L/jo/texte) et la fiche [Service-Public.fr sur la résidence secondaire](https://www.service-public.gouv.fr/particuliers/vosdroits/F2043) :
 
-- **Le changement d'usage dépend d'une délibération.** L'article L631-7 du Code de la construction et de l'habitation prévoit désormais que le changement d'usage « peut être soumis, sur décision de l'organe délibérant », à autorisation préalable. Seule votre mairie peut vous dire si c'est le cas chez vous.
+- **Le changement d'usage dépend d'une délibération.** L'article L631-7 du Code de la construction et de l'habitation prévoit désormais que le changement d'usage « peut être soumis, sur décision de l'organe délibérant », à autorisation préalable. Seule votre mairie peut vous dire si c'est le cas chez vous ; notre guide détaille [les règles de changement d'usage publiées en Île-de-France](/blog/changement-usage-ile-de-france-communes).
 - **Les quotas sont possibles.** La délibération peut fixer, dans des zones qu'elle délimite, un nombre maximal d'autorisations temporaires ou une part maximale de logements concernés. Les autorisations sont alors accordées pour une même durée, inférieure à cinq ans.
 - **Le règlement de copropriété doit le permettre.** La demande d'autorisation s'accompagne d'une déclaration sur l'honneur attestant que le changement d'usage est conforme au règlement.
 - **Le DPE conditionne l'autorisation.** En métropole, il doit être classé entre A et E, puis entre A et D à partir du 1er janvier 2034.

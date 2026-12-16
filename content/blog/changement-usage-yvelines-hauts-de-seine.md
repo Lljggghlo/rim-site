@@ -72,7 +72,7 @@ L'[article L631-7](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI00003
 
 Pour les autres communes, l'[article L631-9](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000019286496/) permet d'instaurer la même règle par délibération de l'intercommunalité compétente pour le plan local d'urbanisme, ou à défaut du conseil municipal. Cette délibération doit être motivée par un déséquilibre entre l'offre et la demande de logements, et peut ne couvrir qu'une partie de la commune.
 
-> [!RETENIR] Dans les deux cas, c'est un vote local qui rend l'autorisation obligatoire. Une commune voisine de la vôtre peut donc l'exiger alors que la vôtre ne le fait pas.
+> [!RETENIR] Dans les deux cas, c'est un vote local qui rend l'autorisation obligatoire. Une commune voisine de la vôtre peut donc l'exiger alors que la vôtre ne le fait pas. Pour la Seine-Saint-Denis, le Val-de-Marne, l'Essonne, la Seine-et-Marne et le Val-d'Oise, voyez [le changement d'usage dans les autres communes d'Île-de-France](/blog/changement-usage-ile-de-france-communes).
 
 ## L'exemple de Versailles
 

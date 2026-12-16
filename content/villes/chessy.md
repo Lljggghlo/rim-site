@@ -21,7 +21,7 @@ faq:
 - q: Comment gérez-vous un logement à Chessy depuis Guyancourt ?
   a: Chessy est notre zone la plus éloignée, à environ 55 minutes hors heures de pointe. Nous planifions à l'avance les ménages et les passages sur place, avec le même protocole vidéo, et les arrivées des voyageurs sont autonomes.
 - q: Faut-il une autorisation de changement d'usage à Chessy ?
-  a: 'Pas automatiquement : en Seine-et-Marne, il faut une délibération du conseil municipal. Lisez aussi de près le règlement de copropriété des résidences récentes autour des parcs. Nous faisons ces vérifications avec vous.'
+  a: 'Oui, pour une résidence secondaire, ou pour une résidence principale louée plus de 120 jours par an. Val d''Europe Agglomération applique depuis le 1er juin 2024 un règlement par commune, voté le 14 décembre 2023 : pour un particulier, l''autorisation vaut un an, avec un meublé par personne et par commune. Lisez aussi de près le règlement de copropriété des résidences récentes autour des parcs. Nous faisons ces vérifications avec vous (vérifié le 16/12/2026 sur le site de Val d''Europe Agglomération).'
 publie: true
 photo: "/images/villes/chessy-1920.webp"
 photo_alt: "Église Saint-Nicolas de Chessy"
