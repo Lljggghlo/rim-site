@@ -1,13 +1,13 @@
 {
- "date": "2026-12-16T02:39:01.812Z",
+ "date": "2026-12-16T05:51:05.312Z",
  "ok": true,
- "pages_controlees": 64,
- "articles_en_ligne": 18,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 65,
+ "articles_en_ligne": 19,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/changement-usage-ile-de-france-communes",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 4,
+  "envoyees": 7,
   "reponse": 200
  },
  "erreurs": [],
