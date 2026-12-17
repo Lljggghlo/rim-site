@@ -288,7 +288,7 @@ export function videoTestimonials(list, slots = 6) {
   </div>
   <div class="vt-body">
     ${t.citation ? `<blockquote class="vt-q"><p>« ${esc(t.citation)} »</p></blockquote>` : ''}
-    <p class="vt-who"><span class="vt-av" aria-hidden="true">${esc(String(t.prenom).trim()[0] || '?')}</span><span><b>${esc(t.prenom)}</b>, ${esc(t.bien)}${t.visage_floute ? '<small>Visage flouté à sa demande</small>' : ''}</span></p>
+    <p class="vt-who"><span class="vt-av" aria-hidden="true">${esc(String(t.prenom).trim()[0] || '?')}</span><span><b>${esc(t.prenom)}</b>, ${esc(t.bien)}${t.visage_floute ? '<small>Visage flouté à sa demande</small>' : ''}${t.mention ? `<small>${esc(t.mention)}</small>` : ''}</span></p>
     ${transcription ? `<details class="vt-tr"><summary>Lire la transcription</summary>${transcription.split(/\n\s*\n/).map((p) => `<p>${esc(p.trim())}</p>`).join('')}</details>` : ''}
   </div>
 </article>`;
@@ -308,7 +308,7 @@ export function videoTestimonialsSchema(list) {
         '@type': 'VideoObject',
         '@id': `${s.url}/avis#video-${slugify(t.prenom)}`,
         name: `Témoignage de ${t.prenom}, propriétaire, sur Rim Conciergerie`,
-        description: `${t.titre ? `${t.titre}. ` : ''}${t.prenom} (${t.bien}, ${t.ville}) raconte en vidéo son expérience avec Rim Conciergerie.`,
+        description: `${t.titre ? `${t.titre}. ` : ''}${t.prenom} (${[t.bien, t.ville].filter(Boolean).join(', ')}) raconte en vidéo son expérience avec Rim Conciergerie.`,
         thumbnailUrl: `${s.url}${t.vignette}`,
         contentUrl: `${s.url}${t.video}`,
         uploadDate: `${d}T09:00:00+01:00`,

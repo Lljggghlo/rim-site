@@ -157,6 +157,7 @@ collections:
       - { label: "Sous-titres (fichier .vtt)", name: sous_titres, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
       - { label: "Durée de la vidéo (en secondes)", name: duree_secondes, widget: number, value_type: int, required: false }
       - { label: "Visage flouté à la demande du propriétaire", name: visage_floute, widget: boolean, default: false, required: false }
+      - { label: "Petite mention sous le prénom (ex. pour un chiffre cité)", name: mention, widget: string, required: false }
       - { label: "Ou identifiant YouTube (facultatif)", name: youtube, widget: string, required: false }
       - { label: "Vignette verticale (image)", name: vignette, widget: image }
       - { label: "Accord écrit du propriétaire reçu", name: accord_ecrit, widget: boolean, default: false }
