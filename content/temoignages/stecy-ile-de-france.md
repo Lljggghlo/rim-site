@@ -4,11 +4,11 @@ ville: Île-de-France
 bien: 4 logements, dont un spa privatif à Montrouge
 profil: Propriétaire
 titre: Plusieurs appartements, dont un spa privatif
-citation: "Toutes leurs demandes étaient traitées en temps et en heure. […] Tout était géré parfaitement."
+citation: "Toutes leurs demandes étaient traitées en temps et en heure."
 faits:
-  - 4 logements, dont un spa privatif
-  - 90 % de taux d'occupation
-mention: Chiffre donné par la propriétaire pour ses logements, sans valeur de promesse.
+  - 4 logements, dont un spa
+  - 90 % d'occupation
+mention: Chiffre donné par la propriétaire, sans valeur de promesse.
 video: /videos/temoignage-stecy.mp4
 sous_titres: /videos/temoignage-stecy.vtt
 youtube: ""

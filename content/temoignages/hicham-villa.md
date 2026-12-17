@@ -4,10 +4,9 @@ ville: ""
 bien: une villa confiée
 profil: Propriétaire
 titre: Une gestion « vraiment carrée », sur la plateforme comme sur le terrain
-citation: "Tout a été vraiment carré, aussi bien la gestion de la plateforme que la gestion sur le terrain."
+citation: "Tout a été vraiment carré. J'ai vu tout de suite la différence."
 faits:
   - Une villa confiée
-  - Passé par une autre conciergerie avant
 video: /videos/temoignage-hicham.mp4
 sous_titres: /videos/temoignage-hicham.vtt
 youtube: ""

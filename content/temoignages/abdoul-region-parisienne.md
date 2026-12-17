@@ -4,10 +4,9 @@ ville: Région parisienne
 bien: 12 logements en location courte durée
 profil: Investisseur immobilier
 titre: Il gérait seul 12 logements, avec un CDI à côté
-citation: "Au début, j'ai commencé par leur confier la gestion de 5 biens. […] Je lui ai confié les 7 autres biens."
+citation: "J'ai commencé par leur confier 5 biens. […] Je lui ai confié les 7 autres."
 faits:
   - 12 logements confiés
-  - 5 au départ, puis les 7 autres
 video: /videos/temoignage-abdoul.mp4
 sous_titres: /videos/temoignage-abdoul.vtt
 youtube: ""

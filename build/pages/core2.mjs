@@ -21,7 +21,7 @@ export function avis(data) {
 ${vids.length ? sec('videos', 'Nos propriétaires', videoTestimonials(vids), {
     gray: true,
     script: 'en vidéo',
-    intro: "Des propriétaires qui nous confient leurs logements racontent pourquoi ils ont choisi de déléguer et ce que cela a changé pour eux. Les vidéos sont sous-titrées, la transcription complète figure sous chaque témoignage, et chacune est publiée avec l'accord écrit du propriétaire.",
+    intro: "Des propriétaires qui nous confient leurs logements racontent pourquoi ils ont choisi de déléguer et ce que cela a changé pour eux. Chaque vidéo est sous-titrée et publiée avec l'accord écrit du propriétaire.",
   }) : ''}
 
 <section class="sec" id="google" aria-labelledby="google-t"><div class="wrap">

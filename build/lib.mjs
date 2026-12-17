@@ -273,25 +273,16 @@ export function videoTestimonials(list, slots = 6) {
     const yt = t.youtube ? `https://www.youtube-nocookie.com/embed/${esc(t.youtube)}?autoplay=1&rel=0` : '';
     const sec = Number(t.duree_secondes) || 0;
     const label = `Lire le témoignage vidéo de ${t.prenom}${sec ? ` (${dureeLabel(sec)}${t.sous_titres ? ', sous-titré' : ''})` : ''}`;
-    const transcription = String(t.body || '').trim();
-    const faits = (t.faits || []).filter(Boolean);
-    return `<article class="vt">
+    const chips = [`<span class="pk">${esc(t.ville || t.profil || '')}</span>`, ...(t.faits || []).filter(Boolean).map((f) => `<span>${esc(f)}</span>`)];
+    return `<figure class="vt">
   <a class="vt-play" href="${esc(yt || t.video)}" ${yt ? `data-yt="${yt}"` : `data-mp4="${esc(t.video)}"`}${t.sous_titres ? ` data-vtt="${esc(t.sous_titres)}"` : ''} data-poster="${esc(t.vignette)}" aria-label="${esc(label)}">
     <img src="${esc(t.vignette)}" alt="" width="540" height="960" loading="lazy" decoding="async">
+    <span class="vt-badge">${icon('play', 'i i-s')}Vidéo${sec ? ` · ${dureeCourte(sec)}` : ''}</span>
     <span class="pbtn">${icon('play')}</span>
-    ${t.sous_titres ? '<span class="vt-cc">Sous-titrée</span>' : ''}${sec ? `<span class="vt-dur">${dureeCourte(sec)}</span>` : ''}
+    <span class="vt-meta"><strong>${esc(t.prenom)}</strong><span class="vt-chips">${chips.join('')}</span></span>
   </a>
-  <div class="vt-head">
-    <p class="vt-tag">${esc([t.profil, t.ville].filter(Boolean).join(' · '))}</p>
-    <h3 class="vt-h">${esc(t.titre || `${t.prenom}, ${t.ville}`)}</h3>
-    ${faits.length ? `<ul class="vt-facts">${faits.map((f) => `<li>${icon('check', 'i i-s')}${esc(f)}</li>`).join('')}</ul>` : ''}
-  </div>
-  <div class="vt-body">
-    ${t.citation ? `<blockquote class="vt-q"><p>« ${esc(t.citation)} »</p></blockquote>` : ''}
-    <p class="vt-who"><span class="vt-av" aria-hidden="true">${esc(String(t.prenom).trim()[0] || '?')}</span><span><b>${esc(t.prenom)}</b>, ${esc(t.bien)}${t.visage_floute ? '<small>Visage flouté à sa demande</small>' : ''}${t.mention ? `<small>${esc(t.mention)}</small>` : ''}</span></p>
-    ${transcription ? `<details class="vt-tr"><summary>Lire la transcription</summary>${transcription.split(/\n\s*\n/).map((p) => `<p>${esc(p.trim())}</p>`).join('')}</details>` : ''}
-  </div>
-</article>`;
+  ${t.citation ? `<figcaption class="vt-q">« ${esc(t.citation)} »${t.visage_floute || t.mention ? `<small>${[t.visage_floute ? 'Visage flouté à sa demande' : '', t.mention || ''].filter(Boolean).map(esc).join(' · ')}</small>` : ''}</figcaption>` : ''}
+</figure>`;
   });
   return `<div class="vtgrid">${cards.join('')}</div>`;
 }

@@ -349,7 +349,7 @@ ${googleBand()}
 <p class="more center"><a class="lnk" href="/avis">Tous nos avis, Google et Airbnb ${icon('arrow')}</a></p>`, {
     script: 'les propriétaires',
     intro: data.temoignages.length
-      ? `Des propriétaires qui nous confient leurs logements racontent en vidéo pourquoi ils ont délégué et comment cela se passe au quotidien. Chaque vidéo est sous-titrée et publiée avec leur accord écrit. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`
+      ? `Des propriétaires qui nous confient leurs logements racontent en vidéo pourquoi ils ont délégué et comment cela se passe au quotidien, avec leur accord écrit. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`
       : `Nos avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`,
   })}
 
