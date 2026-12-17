@@ -1,7 +1,7 @@
 // Pages principales : accueil, gestion Airbnb & Booking, services, tarifs
 import fs from 'node:fs';
 import { postCard } from './blog.mjs';
-import { ctx, esc, icon, waIcon, bienImg, answer, faqBlock, breadcrumbs, bienCard, finalCta, googleReviews, videoTestimonials, microForm, proofs, sec, waLink, scoreCards, bienRate, bienBadge, googleBand, socialPills, presentationVideo, presentationVideoSchema, heroTel } from '../lib.mjs';
+import { ctx, esc, icon, waIcon, bienImg, answer, faqBlock, breadcrumbs, bienCard, finalCta, googleReviews, videoTestimonials, microForm, proofs, sec, waLink, scoreCards, bienRate, bienBadge, googleBand, socialPills, presentationVideo, presentationVideoSchema, videoTestimonialsSchema, heroTel } from '../lib.mjs';
 
 export const VERIF = '31/10/2026';
 
@@ -349,7 +349,7 @@ ${googleBand()}
 <p class="more center"><a class="lnk" href="/avis">Tous nos avis, Google et Airbnb ${icon('arrow')}</a></p>`, {
     script: 'les propriétaires',
     intro: data.temoignages.length
-      ? `Des propriétaires qui nous confient leur logement racontent leur expérience en vidéo, publiée avec leur accord. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`
+      ? `Des propriétaires qui nous confient leurs logements racontent en vidéo pourquoi ils ont délégué et comment cela se passe au quotidien. Chaque vidéo est sous-titrée et publiée avec leur accord écrit. Leurs avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`
       : `Nos avis écrits sont publics, sur notre fiche Google : nous ne pouvons ni les choisir ni les modifier.`,
   })}
 
@@ -392,7 +392,7 @@ ${finalCta()}`;
     ogTitle: 'Rim Conciergerie, conciergerie Airbnb en Île-de-France',
     description: `Conciergerie Airbnb et location saisonnière en Île-de-France, depuis Guyancourt : annonces, prix, voyageurs 24 h/24, ménage filmé. ${s.avis_google_note}/5 sur Google.`,
     body,
-    schema: [faq.schema, presentationVideoSchema()].filter(Boolean),
+    schema: [faq.schema, presentationVideoSchema(), ...videoTestimonialsSchema(data.temoignages)].filter(Boolean),
     lastmod: ctx.today,
   };
 }

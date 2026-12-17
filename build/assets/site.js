@@ -108,20 +108,45 @@
     f.addEventListener('submit', function () { track(f.getAttribute('data-event'), { page: location.pathname }); });
   });
 
-  /* ---------- Vidéos : chargées au clic seulement ---------- */
-  d.querySelectorAll('.vplay').forEach(function (b) {
-    b.addEventListener('click', function () {
-      var src = b.getAttribute('data-src'), yt = b.getAttribute('data-yt');
-      if (yt) {
-        var f = d.createElement('iframe'); f.src = yt; f.allow = 'autoplay; encrypted-media; picture-in-picture'; f.allowFullscreen = true; f.title = b.getAttribute('aria-label') || 'Vidéo';
-        b.appendChild(f);
-      } else if (src) {
-        var v = d.createElement('video'); v.src = src; v.controls = true; v.autoplay = true; v.playsInline = true; v.setAttribute('playsinline', '');
-        b.appendChild(v); v.play && v.play().catch(function () {});
+  /* ---------- Témoignages vidéo : lus dans une fenêtre, sous-titres activés ---------- */
+  var vtDlg = null;
+  function vtClose() {
+    if (!vtDlg) return;
+    var m = vtDlg.querySelector('video,iframe'); if (m) { if (m.pause) m.pause(); m.remove(); }
+    if (vtDlg.open) vtDlg.close();
+  }
+  d.querySelectorAll('.vt-play').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (typeof HTMLDialogElement !== 'function') return; // navigateur ancien : le lien ouvre la vidéo seule
+      e.preventDefault();
+      if (!vtDlg) {
+        vtDlg = d.createElement('dialog'); vtDlg.className = 'vt-dlg'; vtDlg.setAttribute('aria-label', 'Témoignage vidéo');
+        vtDlg.innerHTML = '<div class="vt-dlg-in"><button type="button" class="vt-x" aria-label="Fermer la vidéo"><svg class="i" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>';
+        body.appendChild(vtDlg);
+        vtDlg.querySelector('.vt-x').addEventListener('click', vtClose);
+        vtDlg.addEventListener('click', function (ev) { if (ev.target === vtDlg || ev.target.classList.contains('vt-dlg-in')) vtClose(); });
+        vtDlg.addEventListener('close', vtClose);
       }
-      b.removeAttribute('data-src'); b.removeAttribute('data-yt');
-      track('view_testimonial', { name: b.getAttribute('aria-label') });
-    }, { once: true });
+      var box = vtDlg.querySelector('.vt-dlg-in'), el, yt = a.getAttribute('data-yt'), vtt = a.getAttribute('data-vtt');
+      if (yt) {
+        el = d.createElement('iframe'); el.src = yt; el.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; el.allowFullscreen = true; el.title = a.getAttribute('aria-label') || 'Vidéo';
+      } else {
+        el = d.createElement('video');
+        el.controls = true; el.autoplay = true; el.playsInline = true; el.setAttribute('playsinline', ''); el.preload = 'auto';
+        el.poster = a.getAttribute('data-poster') || '';
+        el.setAttribute('aria-label', a.getAttribute('aria-label') || 'Vidéo');
+        if (vtt) {
+          var tr = d.createElement('track'); tr.kind = 'captions'; tr.srclang = 'fr'; tr.label = 'Français'; tr.src = vtt; tr.default = true;
+          el.appendChild(tr);
+          el.addEventListener('loadedmetadata', function () { if (el.textTracks[0]) el.textTracks[0].mode = 'showing'; });
+        }
+        el.src = a.getAttribute('data-mp4');
+      }
+      box.appendChild(el);
+      vtDlg.showModal();
+      if (el.play) { var pr = el.play(); if (pr && pr.catch) pr.catch(function () {}); }
+      track('view_testimonial', { name: a.getAttribute('aria-label') });
+    });
   });
 
   /* ---------- Vidéo de présentation : lue dans la page, au clic ---------- */

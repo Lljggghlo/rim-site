@@ -263,19 +263,61 @@ export const scoreCards = () => {
 };
 
 // Aucun emplacement « à venir » : sans témoignage publié, rien n'est affiché.
-export function videoTestimonials(list, slots = 5) {
+// Chaque témoignage : vignette cliquable (vidéo lue dans une fenêtre, sous-titrée), titre, citation exacte,
+// faits clés et transcription complète dans le HTML (lisible par Google et les IA sans lancer la vidéo).
+const dureeLabel = (s) => (s >= 60 ? `${Math.floor(s / 60)} min ${String(s % 60).padStart(2, '0')}` : `${s} s`);
+const dureeCourte = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+export function videoTestimonials(list, slots = 6) {
   if (!list || !list.length) return '';
   const cards = list.slice(0, slots).map((t) => {
-    const src = t.youtube ? `https://www.youtube-nocookie.com/embed/${esc(t.youtube)}?autoplay=1&rel=0` : esc(t.video);
-    return `<figure class="vcard">
-  <button type="button" class="vplay" data-${t.youtube ? 'yt' : 'src'}="${src}" aria-label="Lire le témoignage vidéo de ${esc(t.prenom)}, ${esc(t.ville)}">
+    const yt = t.youtube ? `https://www.youtube-nocookie.com/embed/${esc(t.youtube)}?autoplay=1&rel=0` : '';
+    const sec = Number(t.duree_secondes) || 0;
+    const label = `Lire le témoignage vidéo de ${t.prenom}${sec ? ` (${dureeLabel(sec)}${t.sous_titres ? ', sous-titré' : ''})` : ''}`;
+    const transcription = String(t.body || '').trim();
+    const faits = (t.faits || []).filter(Boolean);
+    return `<article class="vt">
+  <a class="vt-play" href="${esc(yt || t.video)}" ${yt ? `data-yt="${yt}"` : `data-mp4="${esc(t.video)}"`}${t.sous_titres ? ` data-vtt="${esc(t.sous_titres)}"` : ''} data-poster="${esc(t.vignette)}" aria-label="${esc(label)}">
     <img src="${esc(t.vignette)}" alt="" width="540" height="960" loading="lazy" decoding="async">
     <span class="pbtn">${icon('play')}</span>
-    <span class="vmeta"><strong>${esc(t.prenom)}</strong><span class="vtags"><span class="pk">${esc(t.ville)}</span><span>${esc(t.bien)}</span></span></span>
-  </button>
-</figure>`;
+    ${t.sous_titres ? '<span class="vt-cc">Sous-titrée</span>' : ''}${sec ? `<span class="vt-dur">${dureeCourte(sec)}</span>` : ''}
+  </a>
+  <div class="vt-head">
+    <p class="vt-tag">${esc([t.profil, t.ville].filter(Boolean).join(' · '))}</p>
+    <h3 class="vt-h">${esc(t.titre || `${t.prenom}, ${t.ville}`)}</h3>
+    ${faits.length ? `<ul class="vt-facts">${faits.map((f) => `<li>${icon('check', 'i i-s')}${esc(f)}</li>`).join('')}</ul>` : ''}
+  </div>
+  <div class="vt-body">
+    ${t.citation ? `<blockquote class="vt-q"><p>« ${esc(t.citation)} »</p></blockquote>` : ''}
+    <p class="vt-who"><span class="vt-av" aria-hidden="true">${esc(String(t.prenom).trim()[0] || '?')}</span><span><b>${esc(t.prenom)}</b>, ${esc(t.bien)}${t.visage_floute ? '<small>Visage flouté à sa demande</small>' : ''}</span></p>
+    ${transcription ? `<details class="vt-tr"><summary>Lire la transcription</summary>${transcription.split(/\n\s*\n/).map((p) => `<p>${esc(p.trim())}</p>`).join('')}</details>` : ''}
+  </div>
+</article>`;
   });
-  return `<div class="vgrid">${cards.join('')}</div>`;
+  return `<div class="vtgrid">${cards.join('')}</div>`;
+}
+
+// Données structurées : un VideoObject par témoignage publié (vignette, durée, transcription).
+export function videoTestimonialsSchema(list) {
+  const s = ctx.s;
+  return (list || [])
+    .filter((t) => t.video && t.vignette)
+    .map((t) => {
+      const sec = Number(t.duree_secondes) || 0;
+      const d = t.date_accord instanceof Date ? t.date_accord.toISOString().slice(0, 10) : String(t.date_accord || ctx.today).slice(0, 10);
+      return {
+        '@type': 'VideoObject',
+        '@id': `${s.url}/avis#video-${slugify(t.prenom)}`,
+        name: `Témoignage de ${t.prenom}, propriétaire, sur Rim Conciergerie`,
+        description: `${t.titre ? `${t.titre}. ` : ''}${t.prenom} (${t.bien}, ${t.ville}) raconte en vidéo son expérience avec Rim Conciergerie.`,
+        thumbnailUrl: `${s.url}${t.vignette}`,
+        contentUrl: `${s.url}${t.video}`,
+        uploadDate: `${d}T09:00:00+01:00`,
+        ...(sec ? { duration: `PT${Math.floor(sec / 60) ? `${Math.floor(sec / 60)}M` : ''}${sec % 60}S` } : {}),
+        ...(t.body ? { transcript: String(t.body).replace(/\s+/g, ' ').trim() } : {}),
+        inLanguage: 'fr-FR',
+        publisher: { '@id': `${s.url}/#entreprise` },
+      };
+    });
 }
 
 // ---------- JSON-LD commun ----------

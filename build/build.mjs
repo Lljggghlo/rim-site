@@ -132,7 +132,7 @@ const pages = [
 ];
 
 ctx.indexnowKey = '02aee623294ba9e19a2624a3c754a840';
-const BANNIS = [/\bformation\b/i, /\bformateur/i, /\bélève/i, /academy/i, /rim-academy/i, /\bmandat\b/i, /\bmaximis/i, /tout risque/i, /\bmeilleur/i, /\bgarantir\b|\bgarantit\b|\bgarantissons\b/i, /À COMPLÉTER/i, /\[À /];
+const BANNIS = [/\bformation\b/i, /\bformateur/i, /\bélève/i, /academy/i, /rim-academy/i, /\bmandat\b/i, /\bmaximis/i, /tout risque/i, /\bmeilleur/i, /\bgarantir\b|\bgarantit\b|\bgarantissons\b/i, /À COMPLÉTER/i, /\[À /, /marrakech/i, /\bmaroc/i];
 // Date de dernière modification réelle de chaque page : celle fournie par le contenu (articles),
 // sinon celle du registre si le contenu n'a pas changé, sinon la date du jour.
 const lastmodNew = {};

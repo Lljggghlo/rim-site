@@ -149,14 +149,21 @@ collections:
       - { label: Prénom, name: prenom, widget: string }
       - { label: Ville du logement, name: ville, widget: string }
       - { label: "Type de bien (ex. Appartement T2)", name: bien, widget: string }
-      - { label: "Phrase courte tirée de la vidéo", name: citation, widget: string, required: false }
+      - { label: "Profil (ex. Investisseur immobilier, Propriétaire)", name: profil, widget: string, required: false }
+      - { label: "Titre de la carte (le fait marquant, en une ligne)", name: titre, widget: string, required: false }
+      - { label: "Citation exacte tirée de la vidéo (sans guillemets ; […] pour une coupure)", name: citation, widget: string, required: false }
+      - { label: "Faits clés (2 maximum, seulement ce que le propriétaire dit ou ce que vous pouvez prouver)", name: faits, widget: list, required: false }
       - { label: "Vidéo (MP4)", name: video, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
+      - { label: "Sous-titres (fichier .vtt)", name: sous_titres, widget: file, media_folder: /static/videos, public_folder: /videos, required: false }
+      - { label: "Durée de la vidéo (en secondes)", name: duree_secondes, widget: number, value_type: int, required: false }
+      - { label: "Visage flouté à la demande du propriétaire", name: visage_floute, widget: boolean, default: false, required: false }
       - { label: "Ou identifiant YouTube (facultatif)", name: youtube, widget: string, required: false }
       - { label: "Vignette verticale (image)", name: vignette, widget: image }
       - { label: "Accord écrit du propriétaire reçu", name: accord_ecrit, widget: boolean, default: false }
       - { label: "Date de l'accord", name: date_accord, widget: datetime, time_format: false, format: "YYYY-MM-DD", required: false }
       - { label: "Ordre d'affichage", name: ordre, widget: number, value_type: int, required: false }
       - { label: Publié, name: publie, widget: boolean, default: false }
+      - { label: "Transcription complète (affichée sous la vidéo, lue par Google)", name: body, widget: markdown, required: false }
 
   - name: reglages
     label: Réglages

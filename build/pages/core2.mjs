@@ -1,5 +1,5 @@
 // Pages : biens gérés, avis, qui sommes-nous, estimation, merci, zones, légal, 404
-import { ctx, esc, icon, waIcon, answer, faqBlock, breadcrumbs, bienCard, finalCta, googleReviews, videoTestimonials, TYPES, proofs, proofGoogle, proofAirbnb, sec, waLink, dateFr, scoreCards, googleBand, airbnbBand, socialBand, presentationVideo, presentationVideoSchema } from '../lib.mjs';
+import { ctx, esc, icon, waIcon, answer, faqBlock, breadcrumbs, bienCard, finalCta, googleReviews, videoTestimonials, TYPES, proofs, proofGoogle, proofAirbnb, sec, waLink, dateFr, scoreCards, googleBand, airbnbBand, socialBand, presentationVideo, presentationVideoSchema, videoTestimonialsSchema } from '../lib.mjs';
 import { ZONES_CHIPS, VERIF } from './core.mjs';
 
 // Date de la dernière modification réelle des pages légales (à changer à la main quand leur texte change)
@@ -21,7 +21,7 @@ export function avis(data) {
 ${vids.length ? sec('videos', 'Nos propriétaires', videoTestimonials(vids), {
     gray: true,
     script: 'en vidéo',
-    intro: "Des propriétaires qui nous confient leur logement racontent, en moins d'une minute, pourquoi ils ont choisi de déléguer et ce que cela a changé pour eux. Chaque vidéo est publiée avec leur accord écrit.",
+    intro: "Des propriétaires qui nous confient leurs logements racontent pourquoi ils ont choisi de déléguer et ce que cela a changé pour eux. Les vidéos sont sous-titrées, la transcription complète figure sous chaque témoignage, et chacune est publiée avec l'accord écrit du propriétaire.",
   }) : ''}
 
 <section class="sec" id="google" aria-labelledby="google-t"><div class="wrap">
@@ -41,7 +41,7 @@ ${finalCta()}`;
     title: 'Avis Rim Conciergerie : propriétaires et voyageurs',
     description: `${s.avis_google_note}/5 sur Google (${s.avis_google_nombre} avis) et ${s.airbnb_note}/5 sur Airbnb (${s.airbnb_evaluations} évaluations). Avis vérifiables et témoignages de propriétaires.`,
     body,
-    schema: [bc.schema],
+    schema: [bc.schema, ...videoTestimonialsSchema(vids)],
     lastmod: ctx.today,
   };
 }
