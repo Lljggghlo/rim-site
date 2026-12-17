@@ -102,6 +102,6 @@ Lisez la clause de sortie avant la clause de prix. Un contrat clair sur la sorti
 
 Comparez aussi l'assiette de la commission : la nôtre va de 20 à 25 % des recettes locatives nettes, selon le logement et le nombre de biens, avec un tarif dégressif, comme l'expliquent [nos tarifs de conciergerie](/tarifs). Le contenu de la prestation est décrit sur la page [gestion Airbnb et Booking](/gestion-airbnb-booking).
 
-Nous vous envoyons notre contrat avant toute signature, et nous rappelons chaque propriétaire sous 24 heures : [vérifiez d'abord si votre bien est éligible](/estimation).
+Nous vous envoyons notre contrat avant toute signature, et nous rappelons chaque propriétaire sous 24 h ouvrées : [vérifiez d'abord si votre bien est éligible](/estimation).
 
 *Règles vérifiées le 06/12/2026 sur Légifrance et Service-Public.fr. Cet article explique les règles générales ; pour un cas particulier, faites relire votre contrat par un professionnel du droit.*

@@ -101,7 +101,7 @@ export const TYPES = ['Studio', 'Appartement T2', 'Appartement T3 et plus', 'Mai
 export function microForm({ id = 'eligible', titre = 'Estimez votre bien', ville = '', note = true, h = 'h2' } = {}) {
   return `<form class="micro card" action="/estimation" method="get" data-event="begin_estimation" aria-labelledby="${id}-t">
   <${h} class="micro-t" id="${id}-t">${esc(titre)}</${h}>
-  <p class="micro-sub">Deux questions. Nous vous rappelons sous 24 h, sans engagement.</p>
+  <p class="micro-sub">Cinq questions courtes. Nous vous rappelons sous 24 h ouvrées, sans engagement.</p>
   <div class="micro-f">
     <label for="${id}-c">Commune du logement</label>
     <input type="text" id="${id}-c" name="commune" list="liste-communes" autocomplete="address-level2" placeholder="Ex. Versailles" value="${esc(ville)}" required>
@@ -111,7 +111,7 @@ export function microForm({ id = 'eligible', titre = 'Estimez votre bien', ville
     <select id="${id}-t2" name="type" required><option value="">Choisir le type</option>${TYPES.map((t) => `<option>${t}</option>`).join('')}</select>
   </div>
   <button class="btn btn-primary btn-block" type="submit">Estimer mon bien ${icon('arrow')}</button>
-  ${note ? `<p class="micro-note">${icon('lock', 'i i-s')}Gratuit · Réponse sous 24 h</p>` : ''}
+  ${note ? `<p class="micro-note">${icon('lock', 'i i-s')}Gratuit · Réponse sous 24 h ouvrées</p>` : ''}
 </form>`;
 }
 
@@ -175,7 +175,7 @@ export function bienCard(b, { lazy = true } = {}) {
 </article>`;
 }
 
-export function finalCta({ titre = 'Et si vous récupériez', script = 'votre temps ?', texte = 'Dites-nous où se trouve votre logement. Nous vous rappelons sous 24 h pour en parler, sans engagement.', ville = '' } = {}) {
+export function finalCta({ titre = 'Et si vous récupériez', script = 'votre temps ?', texte = 'Dites-nous où se trouve votre logement. Nous vous rappelons sous 24 h ouvrées pour en parler, sans engagement.', ville = '' } = {}) {
   return `<section class="sec final" id="contact" aria-labelledby="final-t"><div class="wrap final-g">
   <div class="final-txt">
     <h2 class="h2" id="final-t">${titre} <span class="script">${script}</span></h2>
@@ -293,6 +293,7 @@ export function orgGraph() {
     { '@type': 'AdministrativeArea', name: 'Seine-Saint-Denis' },
     { '@type': 'AdministrativeArea', name: "Val-d'Oise" },
     { '@type': 'AdministrativeArea', name: 'Saint-Quentin-en-Yvelines' },
+    { '@type': 'AdministrativeArea', name: "Val d'Europe" },
     ...ctx.villes.filter((v) => v.ville !== 'Paris').map((v) => ({ '@type': 'City', name: v.ville })),
   ];
   return [
@@ -308,6 +309,15 @@ export function orgGraph() {
       image: [`${s.url}/images/og-image.jpg`, `${s.url}/images/biens/sejour-luxe-guyancourt-1200.webp`],
       telephone: s.telephone_e164,
       email: s.email,
+      identifier: { '@type': 'PropertyValue', propertyID: 'SIRET', value: String(s.siret).replace(/\s/g, '') },
+      openingHoursSpecification: [
+        {
+          '@type': 'OpeningHoursSpecification',
+          dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+          opens: s.horaires_ouverture,
+          closes: s.horaires_fermeture,
+        },
+      ],
       address: {
         '@type': 'PostalAddress',
         postalCode: s.adresse_cp,
@@ -360,7 +370,7 @@ function footer() {
     <div class="foot-brand">
       <a class="brand" href="/"><img src="/images/logo-rim-conciergerie-96.webp" width="85" height="48" alt="Rim Conciergerie" loading="lazy"></a>
       <p class="foot-slogan">${esc(s.slogan)}</p>
-      <address class="nap"><b>${esc(s.nom)}</b><br>${esc(s.adresse_ville)} (${esc(s.adresse_cp)})<br><a href="tel:${s.telephone_e164}">${esc(s.telephone_affiche)}</a><br><a href="mailto:${esc(s.email)}">${esc(s.email)}</a></address>
+      <address class="nap"><b>${esc(s.nom)}</b><br>${esc(s.adresse_ville)} (${esc(s.adresse_cp)})<br><a href="tel:${s.telephone_e164}">${esc(s.telephone_affiche)}</a><br><a href="mailto:${esc(s.email)}">${esc(s.email)}</a><br><span class="nap-h">${esc(s.horaires_affiche)}</span></address>
       <ul class="social">
         <li><a class="fsoc" href="${esc(s.instagram)}" target="_blank" rel="noopener">${igIcon('i i-s')}Instagram</a></li>
         <li><a class="fsoc" href="${esc(s.tiktok)}" target="_blank" rel="noopener">${ttIcon('i i-s')}TikTok</a></li>

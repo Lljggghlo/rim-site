@@ -21,6 +21,7 @@ bien_intro: Cette maison de cinq chambres, avec jacuzzi et espace fitness, accue
 voisins:
 - athis-mons
 - massy
+- vincennes
 faq:
 - q: Comment gérer des arrivées à 2 h du matin près de l'aéroport ?
   a: 'Avec un accès autonome : boîte à clés ou serrure connectée, consignes envoyées avant l''arrivée, guidage jusqu''à la porte. Les voyageurs reçoivent leurs messages automatiquement, à toute heure, et un téléphone d''urgence reste joignable.'

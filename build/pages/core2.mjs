@@ -120,7 +120,7 @@ export function estimation() {
   <div class="est">
     <p class="kicker center">Estimation gratuite, sans engagement</p>
     <h1 class="h2 center" style="margin:0 auto 12px">Estimez votre bien en <span class="script">location courte durée</span></h1>
-    <p class="answer center" style="margin-bottom:26px">Cinq questions courtes. Nous vous rappelons sous 24 h avec une estimation, après avoir vérifié les règles de votre commune.</p>
+    <p class="answer center" style="margin-bottom:26px">Cinq questions courtes. Nous vous rappelons sous 24 h ouvrées avec une estimation, après avoir vérifié les règles de votre commune.</p>
     <div class="card est-card">
       <div class="progress" aria-hidden="true"><span></span></div>
       <form action="https://formsubmit.co/${esc(s.email_formulaire)}" method="POST" novalidate>
@@ -142,7 +142,7 @@ export function estimation() {
 
         <fieldset class="step"><legend>Quand voulez-vous commencer ?</legend><p class="hint">Aucun engagement, c'est pour organiser le rappel.</p>${radio('echeance', ['Dès que possible', 'Dans 1 à 3 mois', 'Plus tard'])}<p class="err">Choisissez une réponse.</p></fieldset>
 
-        <fieldset class="step"><legend>Où vous rappeler ?</legend><p class="hint">Nous vous appelons sous 24 h, du lundi au vendredi.</p>
+        <fieldset class="step"><legend>Où vous rappeler ?</legend><p class="hint">Nous vous appelons sous 24 h ouvrées.</p>
           <div class="field"><label for="e-prenom">Prénom</label><input type="text" id="e-prenom" name="prenom" autocomplete="given-name" required><p class="err">Indiquez votre prénom.</p></div>
           <div class="field"><label for="e-tel">Téléphone</label><input type="tel" id="e-tel" name="telephone" autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78" required><p class="err">Numéro de téléphone français invalide.</p></div>
           <div class="field"><label for="e-mail">E-mail <span class="opt-l">(facultatif)</span></label><input type="email" id="e-mail" name="email" autocomplete="email"><p class="err">Adresse e-mail invalide.</p></div>
@@ -157,12 +157,13 @@ export function estimation() {
     </div>
     <p class="center small muted" style="margin-top:18px">Vous préférez écrire ? <a class="lnk-wa" href="${waLink()}" target="_blank" rel="noopener">${waIcon('i i-s')}WhatsApp</a> ou <a href="tel:${s.telephone_e164}">${esc(s.telephone_affiche)}</a></p>
     <div class="center" style="display:flex;justify-content:center">${proofs()}</div>
+    <p class="center small muted est-guides">Avant notre appel, vous pouvez lire nos guides : <a href="/blog/calculer-rentabilite-location-courte-duree">calculer la rentabilité</a> · <a href="/blog/demarches-mettre-logement-airbnb">les démarches avant de louer</a> · <a href="/blog/changement-usage-ile-de-france-communes">le changement d'usage en Île-de-France</a> · <a href="/tarifs">nos tarifs</a></p>
   </div>
 </div></section>`;
   return {
     path: '/estimation',
     title: 'Estimation gratuite de votre bien Airbnb | Rim Conciergerie',
-    description: 'Estimez votre bien en location courte durée : cinq questions, règles de votre commune vérifiées, rappel sous 24 h. Gratuit, sans engagement.',
+    description: 'Estimez votre bien en location courte durée : cinq questions, règles de votre commune vérifiées, rappel sous 24 h ouvrées. Gratuit, sans engagement.',
     body,
     schema: [],
     bodyClass: 'no-mbar',
@@ -176,7 +177,7 @@ export function merci() {
   const body = `<section class="sec"><div class="wrap narrow center">
   <div class="merci-ic">${icon('check')}</div>
   <h1 class="h2" style="margin:0 auto">Votre demande est <span class="script">bien reçue</span><span data-prenom></span></h1>
-  <p class="answer" style="margin-inline:auto">Nous vous rappelons sous 24 h, du lundi au vendredi. Si vous voulez aller plus vite, écrivez-nous sur WhatsApp : votre message arrive directement chez Nassim.</p>
+  <p class="answer" style="margin-inline:auto">Nous vous rappelons sous 24 h ouvrées. Si vous voulez aller plus vite, écrivez-nous sur WhatsApp : votre message arrive directement chez Nassim.</p>
   <a class="btn btn-primary" data-wa-merci href="${waLink('Bonjour, je viens de faire une demande pour mon bien.')}" target="_blank" rel="noopener">${waIcon()} Écrire sur WhatsApp</a>
   <h2 class="h3" style="margin-top:48px">Pour gagner du temps lors de l'appel</h2>
   <ul class="todo">
@@ -186,7 +187,7 @@ export function merci() {
   </ul>
   <p class="more"><a class="lnk" href="/blog">En attendant, lire nos guides propriétaires ${icon('arrow')}</a></p>
 </div></section>`;
-  return { path: '/merci', title: 'Demande reçue | Rim Conciergerie', description: 'Votre demande est bien reçue. Nous vous rappelons sous 24 h.', body, noindex: true, event: 'lead_estimation', bodyClass: 'no-mbar' };
+  return { path: '/merci', title: 'Demande reçue | Rim Conciergerie', description: 'Votre demande est bien reçue. Nous vous rappelons sous 24 h ouvrées.', body, noindex: true, event: 'lead_estimation', bodyClass: 'no-mbar' };
 }
 
 // ---------- Légal ----------

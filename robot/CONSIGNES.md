@@ -238,7 +238,7 @@ Source : `preuves-autorisees.md`, tenu par Nassim. En cas de doute, n'écris pas
 - Protocole ménage : vidéo horodatée et géolocalisée du logement avant et après chaque ménage. Signalement des incidents sous 72 h avec photos.
 - Messagerie voyageurs 24 h/24 : messages automatiques à chaque étape, téléphone en cas d'urgence. Arrivées autonomes.
 - Prix ajustés chaque jour avec un outil de tarification dynamique ; le propriétaire fixe un prix plancher.
-- Contrat : 12 mois, reconduction par périodes de 12 mois, préavis d'un mois avant l'échéance, rétractation de 14 jours. Rappel du propriétaire sous 24 h. Photos professionnelles : 100 € TTC pour un logement de moins de 100 m².
+- Contrat : 12 mois, reconduction par périodes de 12 mois, préavis d'un mois avant l'échéance, rétractation de 14 jours. Rappel du propriétaire sous 24 h ouvrées. Photos professionnelles : 100 € TTC pour un logement de moins de 100 m².
 - Linge : fourni par le propriétaire ou par Rim Conciergerie, selon ce qui est convenu avant la signature.
 - Assurance : « nous ne sommes pas assureur, mais nous pouvons vous recommander des assurances adaptées à la location courte durée ».
 - Avis : les chiffres d'avis ne s'écrivent pas dans les articles (ils changent) ; renvoie vers la page `/avis`.

@@ -137,7 +137,7 @@ const PROTO = () => `<div class="proto card">
 </div>`;
 
 const STEPS = `<ol class="steps steps-n">
-  <li class="card"><span class="st-n">01</span><h3>Estimation gratuite</h3><p>Nous étudions votre logement, son quartier et ses atouts pour estimer ce qu'il peut rapporter en location courte durée.</p><span class="delai">${icon('clock', 'i i-s')}Rappel sous 24 h</span></li>
+  <li class="card"><span class="st-n">01</span><h3>Estimation gratuite</h3><p>Nous étudions votre logement, son quartier et ses atouts pour estimer ce qu'il peut rapporter en location courte durée.</p><span class="delai">${icon('clock', 'i i-s')}Rappel sous 24 h ouvrées</span></li>
   <li class="card"><span class="st-n">02</span><h3>Mise en place</h3><p>Photos, annonces Airbnb et Booking, prix, accès voyageurs, numéro d'enregistrement : nous préparons le logement pour sa mise en ligne.</p><span class="delai">${icon('key', 'i i-s')}Avant le premier voyageur</span></li>
   <li class="card"><span class="st-n">03</span><h3>Gestion quotidienne</h3><p>Réservations, messages voyageurs, prix, ménage filmé, linge, arrivées, départs et imprévus : nous nous occupons de tout.</p><span class="delai">${icon('calendar', 'i i-s')}Tous les jours</span></li>
   <li class="card"><span class="st-n">04</span><h3>Vous suivez les performances</h3><p>Vous voyez les réservations et les prix en temps réel, et vous recevez chaque mois une facture qui détaille chaque séjour.</p><span class="delai">${icon('chart', 'i i-s')}En temps réel</span></li>
@@ -398,6 +398,10 @@ ${finalCta()}`;
 }
 
 // ---------- Gestion Airbnb & Booking ----------
+// Liens vers les guides du blog depuis les pages de service
+export const guidesSec = (liens, { titre = 'Nos guides', script = 'pour aller plus loin', intro = '' } = {}) =>
+  sec('guides', titre, `<ul class="chips">${liens.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('')}</ul>`, { script, intro });
+
 export function gestion() {
   const bc = breadcrumbs([{ name: 'Gestion Airbnb & Booking', path: '/gestion-airbnb-booking' }]);
   const faq = faqBlock(
@@ -456,6 +460,13 @@ ${sec('voyageurs', 'Les voyageurs nous écrivent,', `<div class="g2">
 </div></section>
 
 ${faq.html}
+${guidesSec([
+  ['/blog/demarches-mettre-logement-airbnb', 'Mettre son logement sur Airbnb : les démarches avant'],
+  ['/blog/numero-enregistrement-meuble-de-tourisme-2026', "Le numéro d'enregistrement d'un meublé de tourisme"],
+  ['/blog/conciergerie-airbnb-ou-gerer-seul', 'Conciergerie Airbnb ou gestion seul'],
+  ['/blog/choisir-conciergerie-airbnb', 'Choisir une conciergerie Airbnb : 12 questions'],
+  ['/blog/serrure-connectee-airbnb-boite-a-cles', 'Serrure connectée ou boîte à clés'],
+], { intro: 'Avant de confier votre logement, nos articles répondent aux questions que les propriétaires nous posent sur les démarches et sur le choix d’une gestion.' })}
 ${finalCta()}`;
   return {
     path: '/gestion-airbnb-booking',
@@ -502,6 +513,13 @@ export function services() {
 <section class="sec sec-first" id="liste" aria-label="Nos services"><div class="wrap">${servicesGrid()}</div></section>
 
 ${faq.html}
+${guidesSec([
+  ['/blog/menage-airbnb-organisation-frais', 'Ménage Airbnb : organisation, contrôle et frais'],
+  ['/blog/serrure-connectee-airbnb-boite-a-cles', 'Serrure connectée ou boîte à clés'],
+  ['/blog/degats-voyageur-aircover-booking', "Dégâts d'un voyageur : AirCover et Booking.com"],
+  ['/blog/caution-airbnb-empreinte-bancaire', 'Caution et empreinte bancaire'],
+  ['/blog/taxe-de-sejour-airbnb', 'La taxe de séjour'],
+], { intro: 'Chaque service a son guide : comment nous organisons le ménage, les arrivées autonomes et les incidents, et ce que prévoient les plateformes.' })}
 ${finalCta()}`;
   return {
     path: '/services',
@@ -593,6 +611,13 @@ export function tarifs() {
 </div></section>
 
 ${faq.html}
+${guidesSec([
+  ['/blog/calculer-rentabilite-location-courte-duree', 'Calculer la rentabilité d’une location courte durée'],
+  ['/blog/airbnb-ou-location-longue-duree', 'Airbnb ou location longue durée : comment comparer'],
+  ['/blog/fiscalite-airbnb-micro-bic-reel', 'Fiscalité Airbnb : micro-BIC ou régime réel'],
+  ['/blog/choisir-conciergerie-airbnb', 'Choisir une conciergerie Airbnb : 12 questions'],
+  ['/blog/fin-contrat-conciergerie', 'Fin d’un contrat de conciergerie'],
+], { intro: 'Pour situer notre commission dans vos comptes : nos guides sur la rentabilité, la fiscalité et les contrats de conciergerie.' })}
 ${finalCta()}`;
   return {
     path: '/tarifs',

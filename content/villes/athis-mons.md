@@ -19,6 +19,14 @@ quartiers:
 voisins:
 - juvisy-sur-orge
 - orly
+# TODO : coller ci-dessous, mot pour mot, l'extrait de l'avis Google public qui mentionne les 7 appartements à Athis-Mons, avec le prénom et l'initiale du nom tels qu'affichés sur Google. Tant que « texte » et « auteur » sont vides, la page affiche seulement le chiffre et un lien vers la fiche Google.
+logements_geres:
+  nombre: 7
+  libelle: "appartements gérés à Athis-Mons"
+  intro: "Ce chiffre figure dans un avis public laissé sur notre fiche Google."
+  avis:
+    texte: ""
+    auteur: ""
 faq:
 - q: La demande d'Athis-Mons dépend-elle seulement de l'aéroport ?
   a: En grande partie, ce qui la rend régulière toute l'année. Les RER C et D vers Paris ajoutent des touristes qui cherchent un logement plus abordable qu'à Paris.

@@ -47,8 +47,8 @@ const cover = (p, sizes, { eager = false } = {}) => {
 };
 const cat = (p) => (p.categorie ? `<span class="pcat">${esc(p.categorie)}</span>` : '');
 
-export const postCard = (p, { big = false, hx = 'h2' } = {}) => `<a class="pcard${big ? ' pcard-big' : ''}" href="/blog/${p.slug}">
-  <div class="pcard-img">${cover(p, big ? '(min-width:980px) 620px, 92vw' : '(min-width:980px) 360px, (min-width:720px) 46vw, 84vw')}${cat(p)}</div>
+export const postCard = (p, { big = false, hx = 'h2', eager = false } = {}) => `<a class="pcard${big ? ' pcard-big' : ''}" href="/blog/${p.slug}">
+  <div class="pcard-img">${cover(p, big ? '(min-width:980px) 620px, 92vw' : '(min-width:980px) 360px, (min-width:720px) 46vw, 84vw', { eager })}${cat(p)}</div>
   <div class="pcard-b">
     <p class="post-meta">${dateFr(p.date)} · ${p.lecture} min de lecture</p>
     <${hx}>${esc(p.title)}</${hx}>
@@ -91,7 +91,7 @@ export function blogIndex(posts) {
   ${themesNav(posts)}
 </div></section>
 <section class="sec sec-first" aria-label="Derniers articles"><div class="wrap">
-  ${first ? card(first, { big: true }) : ''}
+  ${first ? card(first, { big: true, eager: true }) : ''}
   ${rest.length ? `<div class="pgrid">${rest.map((p) => card(p)).join('')}</div>` : ''}
 </div></section>
 ${tous}
@@ -127,7 +127,7 @@ export function blogThemes(posts) {
   ${themesNav(posts, c)}
 </div></section>
 <section class="sec sec-first" aria-label="Articles du thème ${esc(c)}"><div class="wrap">
-  <div class="pgrid">${list.map((p) => card(p)).join('')}</div>
+  <div class="pgrid">${list.map((p, i) => card(p, { eager: i === 0 })).join('')}</div>
   <p class="more"><a class="lnk" href="/blog">Tous les articles du blog ${icon('arrow')}</a></p>
 </div></section>
 ${finalCta()}`;
@@ -166,7 +166,7 @@ function barres(json) {
     .join('')}</dl>${d.source ? `<p class="pbars-s">Source : ${esc(d.source)}</p>` : ''}</figure>`;
 }
 
-const ctaMilieu = (p, ville) => `<aside class="art-cta"><div><p class="art-cta-t">${ville ? `Un logement à ${esc(ville.ville)} ?` : 'Un logement en Île-de-France ?'}</p><p>Nous vérifions les règles de votre commune et nous vous rappelons sous 24 h.</p></div><a class="btn btn-primary" href="/estimation${ville ? `?commune=${encodeURIComponent(ville.ville)}` : ''}">Estimer mon bien ${icon('arrow')}</a></aside>`;
+const ctaMilieu = (p, ville) => `<aside class="art-cta"><div><p class="art-cta-t">${ville ? `Un logement à ${esc(ville.ville)} ?` : 'Un logement en Île-de-France ?'}</p><p>Nous vérifions les règles de votre commune et nous vous rappelons sous 24 h ouvrées.</p></div><a class="btn btn-primary" href="/estimation${ville ? `?commune=${encodeURIComponent(ville.ville)}` : ''}">Estimer mon bien ${icon('arrow')}</a></aside>`;
 
 export function renderArticle(p) {
   const toc = [];
@@ -261,7 +261,7 @@ ${bc.html}
     ${essentiel}
     <div class="prose prose-blog">${html}</div>
     ${sources}
-    <aside class="art-box"><p class="art-box-k">${icon('home', 'i i-s')}Votre logement</p><h2>Estimez votre bien</h2><p>Dites-nous où il se trouve : nous vérifions les règles de votre commune et nous vous rappelons sous 24 h.</p><a class="btn" href="/estimation">Estimer mon bien ${icon('arrow')}</a></aside>
+    <aside class="art-box"><p class="art-box-k">${icon('home', 'i i-s')}Votre logement</p><h2>Estimez votre bien</h2><p>Dites-nous où il se trouve : nous vérifions les règles de votre commune et nous vous rappelons sous 24 h ouvrées.</p><a class="btn" href="/estimation">Estimer mon bien ${icon('arrow')}</a></aside>
     ${utiles}
     <div class="art-bio"><img src="/images/equipe/nassim-studio-480.webp" width="72" height="90" alt="Nassim RIM" loading="lazy"><div><p class="art-bio-k">L'auteur</p><b>Nassim RIM, fondateur de Rim Conciergerie</b><p>Basé à Guyancourt, il gère au quotidien des logements en location courte durée en Île-de-France et répond lui-même aux questions des propriétaires.</p>${socialPills('Une vidéo par semaine :')}<a class="lnk" href="/qui-sommes-nous">Qui sommes-nous ${icon('arrow')}</a></div></div>
   </div>

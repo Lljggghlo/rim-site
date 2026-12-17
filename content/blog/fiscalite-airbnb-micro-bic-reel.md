@@ -244,6 +244,6 @@ Aucun régime ne s'impose dans l'absolu. Le micro-BIC est simple mais ignore vos
 
 Avant de décider, réunissez trois chiffres : vos recettes annuelles prévisibles, vos charges réelles (copropriété, taxe foncière, assurance, ménage, frais de gestion, intérêts d'emprunt) et la valeur du logement et des meubles. Un expert-comptable compare ensuite les deux régimes sur votre cas. Nous ne donnons pas ce conseil fiscal : nous vous aidons à estimer les recettes de départ.
 
-Pour connaître ce que votre logement peut recevoir comme réservations et ce que coûte une gestion complète, consultez [nos tarifs de conciergerie](/tarifs) ou découvrez [notre gestion Airbnb et Booking](/gestion-airbnb-booking). La [demande d'estimation](/estimation) est gratuite et nous vous rappelons sous 24 h.
+Pour connaître ce que votre logement peut recevoir comme réservations et ce que coûte une gestion complète, consultez [nos tarifs de conciergerie](/tarifs) ou découvrez [notre gestion Airbnb et Booking](/gestion-airbnb-booking). La [demande d'estimation](/estimation) est gratuite et nous vous rappelons sous 24 h ouvrées.
 
 *Vérifié le 25/11/2026 sur Service-Public.fr, impots.gouv.fr et assemblee-nationale.fr. Pour votre situation personnelle, consultez votre service des impôts ou un expert-comptable.*

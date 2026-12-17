@@ -28,6 +28,7 @@ quartiers:
 voisins:
 - paris
 - orly
+- chessy
 regles_intro: "À Vincennes, la règle dépend de votre logement. Elle vient d'un règlement voté par le conseil du territoire Paris-Est-Marne&Bois le 7 décembre 2021, appliqué depuis le 1er janvier 2022 et modifié le 14 octobre 2025."
 regle_enregistrement: "Obligatoire. Vous déclarez le meublé auprès de la Ville ; la déclaration donne un numéro d'enregistrement, à afficher sur chaque annonce Airbnb ou Booking. La taxe de séjour est due à chaque location."
 regle_usage: "Obligatoire si le logement n'est pas votre résidence principale. Pièces demandées : l'accord formel du syndic. L'immeuble ne doit pas dépasser 30 % de locations de courte durée, et les résidences étudiantes et pour personnes âgées sont exclues. Pour un particulier, la compensation est exigée à partir du 3e meublé ; pour une société, dès le premier. L'autorisation est accordée pour deux ans renouvelables, sans limite de nuits."

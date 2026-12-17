@@ -14,6 +14,7 @@ image_alt: >-
   Façades d'immeubles haussmanniens en pierre de taille à Paris, avec leurs
   balcons en fer forgé
 verifie: 2026-12-14T00:00:00.000Z
+modif: 2026-12-17
 essentiel:
   - >-
     La rentabilité d'une location courte durée se calcule en trois temps : brute
@@ -109,7 +110,7 @@ Pour comparer avec un bail classique, appliquez exactement les mêmes trois éta
 
 Le premier chiffre est le nombre de nuits que vous pouvez vendre, puis celui que vous vendrez vraiment. La loi fixe un plafond pour une résidence principale, la saison et le quartier fixent le reste. Partir de 365 nuits, ou d'un taux d'occupation lu dans une publicité, fausse tout le calcul dès la première ligne.
 
-**Le plafond légal.** Selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F33175), dans les communes qui imposent la déclaration avec numéro d'enregistrement, une résidence principale ne se loue pas en meublé de tourisme plus de 90 à 120 jours par année civile, selon la commune. Le dépassement expose à une amende civile de 10 000 €. Votre mairie vous dira si elle impose cette déclaration ; pour Paris, voyez notre point sur la [réglementation Airbnb à Paris](/blog/reglementation-airbnb-paris).
+**Le plafond légal.** Selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F33175), dans les communes qui imposent la déclaration avec numéro d'enregistrement, une résidence principale ne se loue pas en meublé de tourisme plus de 90 à 120 jours par année civile, selon la commune. Le dépassement expose à une amende civile pouvant aller jusqu'à 15 000 €, selon l'[article L324-1-1 du Code du tourisme](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378) en vigueur depuis le 20 mai 2026. Votre mairie vous dira si elle impose cette déclaration ; pour Paris, voyez notre point sur la [réglementation Airbnb à Paris](/blog/reglementation-airbnb-paris).
 
 **Les autorisations.** Service-Public.fr n'énonce ce plafond de jours que pour la résidence principale. Pour un autre logement, la commune peut exiger une autorisation de changement d'usage. Sans elle, le nombre de nuits vendables est de zéro.
 
@@ -226,6 +227,8 @@ Sur le dernier point, notre liste des [démarches avant de mettre son logement s
 
 Reprenez le tableau avec vos propres chiffres, en commençant par les nuits que votre commune et votre immeuble autorisent. Ajoutez une colonne pour l'hypothèse prudente. Si le résultat après impôt vous paraît trop mince, comparez-le à la location à l'année avant de conclure, et faites vérifier la partie fiscale par un expert-comptable.
 
-Pour un logement en Île-de-France, nous pouvons établir les hypothèses de départ avec vous : prix par nuit selon le quartier, saisonnalité, règles de la commune, comme dans les Yvelines autour de notre base de [Saint-Quentin-en-Yvelines](/conciergerie-airbnb-saint-quentin-en-yvelines). [Demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h.
+Pour un logement en Île-de-France, nous pouvons établir les hypothèses de départ avec vous : prix par nuit selon le quartier, saisonnalité, règles de la commune, comme dans les Yvelines autour de notre base de [Saint-Quentin-en-Yvelines](/conciergerie-airbnb-saint-quentin-en-yvelines). [Demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h ouvrées.
+
+*Mis à jour le 17/12/2026 : montant de l'amende pour une résidence principale louée au-delà du plafond corrigé d'après la version de l'article L324-1-1 du Code du tourisme en vigueur sur Légifrance (15 000 € au plus).*
 
 *Vérifié le 14/12/2026. Règles fiscales : à confirmer pour votre situation auprès de votre service des impôts ou d'un expert-comptable. Règles locales : à reconfirmer auprès de la mairie de votre commune.*

@@ -86,6 +86,23 @@ collections:
       - { label: "Règle changement d'usage (laisser vide = texte standard)", name: regle_usage, widget: text, required: false }
       - { label: "Règle résidence principale (laisser vide = 120 nuits)", name: regle_rp, widget: text, required: false }
       - { label: "Source des règles", name: regle_source, widget: string, required: false }
+      - label: "Nos logements gérés dans la ville (facultatif)"
+        name: logements_geres
+        widget: object
+        required: false
+        hint: "Chiffre tiré d'un avis Google public. L'extrait d'avis s'affiche seulement si le texte et l'auteur sont remplis, et doit être copié mot pour mot."
+        fields:
+          - { label: "Nombre", name: nombre, widget: number }
+          - { label: "Libellé (ex. appartements gérés à Athis-Mons)", name: libelle, widget: string }
+          - { label: "Phrase d'introduction", name: intro, widget: string }
+          - label: "Avis Google"
+            name: avis
+            widget: object
+            required: false
+            fields:
+              - { label: "Extrait exact de l'avis", name: texte, widget: text, required: false }
+              - { label: "Prénom et initiale (ex. Marie D.)", name: auteur, widget: string, required: false }
+      - { label: "Date de vérification des règles (JJ/MM/AAAA)", name: verifie_le, widget: string, required: false }
       - { label: "Bien géré dans la ville (facultatif)", name: bien, widget: relation, collection: biens, value_field: "{{slug}}", search_fields: [titre, ville], display_fields: ["{{titre}} · {{ville}}"], required: false }
       - { label: "Présentation du bien (facultatif)", name: bien_intro, widget: text, required: false }
       - { label: "Villes voisines (2)", name: voisins, widget: relation, collection: villes, value_field: "{{slug}}", search_fields: [ville], display_fields: [ville], multiple: true, required: false }
@@ -172,6 +189,9 @@ collections:
           - { label: "Rue", name: adresse_rue, widget: string }
           - { label: "Code postal", name: adresse_cp, widget: string }
           - { label: "Ville", name: adresse_ville, widget: string }
+          - { label: "Horaires affichés (pied de page)", name: horaires_affiche, widget: string, hint: "Ex. Du lundi au dimanche, de 8 h 00 à 22 h 30" }
+          - { label: "Heure d'ouverture (données structurées, HH:MM)", name: horaires_ouverture, widget: string }
+          - { label: "Heure de fermeture (données structurées, HH:MM)", name: horaires_fermeture, widget: string }
           - { label: "Instagram", name: instagram, widget: string }
           - { label: "TikTok", name: tiktok, widget: string }
           - { label: "YouTube", name: youtube, widget: string }

@@ -19,6 +19,14 @@ quartiers:
 voisins:
 - issy-les-moulineaux
 - velizy-villacoublay
+# TODO : coller ci-dessous, mot pour mot, l'extrait de l'avis Google public qui mentionne les 3 logements à Clamart, avec le prénom et l'initiale du nom tels qu'affichés sur Google. Tant que « texte » et « auteur » sont vides, la page affiche seulement le chiffre et un lien vers la fiche Google.
+logements_geres:
+  nombre: 3
+  libelle: "logements gérés à Clamart"
+  intro: "Ce chiffre figure dans un avis public laissé sur notre fiche Google."
+  avis:
+    texte: ""
+    auteur: ""
 faq:
 - q: Louer à des familles de patients, comment ça se passe ?
   a: 'Ces voyageurs ont besoin de souplesse : dates qui bougent, séjours prolongés, arrivées à toute heure. Nous adaptons les règles de réservation et la communication, avec tact.'

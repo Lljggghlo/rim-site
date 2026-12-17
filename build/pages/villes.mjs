@@ -26,6 +26,23 @@ const regleEnregDefaut = (v) =>
   `Obligatoire pour tout meublé de tourisme depuis mai 2026. Le téléservice national n'est pas encore ouvert : la déclaration se fait auprès de la mairie de ${v.ville}, selon sa procédure actuelle.`;
 const regleRpDefaut = (v) => `120 nuits par an au maximum pour une résidence principale, sauf si la commune a abaissé ce plafond (jusqu'à 90).`;
 
+// Guides du blog liés à la section « Les règles » (pages villes et départements)
+const GUIDE_USAGE = {
+  '75': ['/blog/reglementation-airbnb-paris', 'La réglementation Airbnb à Paris'],
+  '78': ['/blog/changement-usage-yvelines-hauts-de-seine', "Le changement d'usage dans les Yvelines et les Hauts-de-Seine"],
+  '92': ['/blog/changement-usage-yvelines-hauts-de-seine', "Le changement d'usage dans les Yvelines et les Hauts-de-Seine"],
+};
+const GUIDE_USAGE_IDF = ['/blog/changement-usage-ile-de-france-communes', "Le changement d'usage en Île-de-France : quelles communes l'exigent"];
+export const guidesRegles = (dep, extra = []) => {
+  const liens = [
+    ...extra,
+    GUIDE_USAGE[dep] || GUIDE_USAGE_IDF,
+    ['/blog/numero-enregistrement-meuble-de-tourisme-2026', "Le numéro d'enregistrement d'un meublé de tourisme"],
+    ['/blog/taxe-de-sejour-airbnb', 'La taxe de séjour'],
+  ].filter((l, i, a) => a.findIndex((x) => x[0] === l[0]) === i);
+  return `<p class="more guides-regles"><span class="muted">Nos guides sur ces règles :</span> ${liens.map(([h, t]) => `<a class="lnk" href="${h}">${esc(t)} ${icon('arrow')}</a>`).join(' ')}</p>`;
+};
+
 // Communes de la communauté d'agglomération de Saint-Quentin-en-Yvelines (12)
 export const SQY = ['Guyancourt', 'Montigny-le-Bretonneux', 'Voisins-le-Bretonneux', 'Trappes', 'Élancourt', 'La Verrière', 'Magny-les-Hameaux', 'Maurepas', 'Plaisir', 'Les Clayes-sous-Bois', 'Villepreux', 'Coignières'];
 export const SQY_PATH = 'conciergerie-airbnb-saint-quentin-en-yvelines';
@@ -54,7 +71,14 @@ export function villePage(v, data) {
 <tr><td><b>Résidence principale</b></td><td>${esc(v.regle_rp || regleRpDefaut(v))}</td></tr>
 <tr><td><b>Taxe de séjour</b></td><td>Collectée par Airbnb et Booking sur les réservations qu'elles encaissent.</td></tr>
 </tbody></table></div>
-<p class="verif">Vérifié le ${v.verifie_le || VERIF}${v.regle_source ? `, d'après ${esc(v.regle_source)}` : ''}. À reconfirmer auprès de la mairie de ${esc(v.ville)}.</p>`;
+<p class="verif">Vérifié le ${v.verifie_le || VERIF}${v.regle_source ? `, d'après ${esc(v.regle_source)}` : ''}. À reconfirmer auprès de la mairie de ${esc(v.ville)}.</p>
+${guidesRegles(v.departement, guides.filter((p) => p.categorie === 'Réglementation' || p.categorie === 'Villes').slice(0, 1).map((p) => ['/blog/' + p.slug, p.title]))}`;
+  // Logements gérés dans la ville : chiffre tiré d'un avis Google public, et extrait mot pour mot de cet avis s'il est renseigné
+  const G = v.logements_geres;
+  const geres = G
+    ? sec('geres', 'Nos logements gérés', `<div class="card feat geres"><p class="geres-n"><b>${esc(String(G.nombre))}</b> <span>${esc(G.libelle)}</span></p>${G.avis && G.avis.texte && G.avis.auteur ? `<blockquote class="geres-q"><p>« ${esc(G.avis.texte)} »</p><footer>${esc(G.avis.auteur)}, <a href="${esc(ctx.s.fiche_google_lien)}" target="_blank" rel="noopener">avis publié sur notre fiche Google</a></footer></blockquote>` : `<p class="geres-src"><a class="lnk" href="${esc(ctx.s.fiche_google_lien)}" target="_blank" rel="noopener">Lire les avis sur notre fiche Google ${icon('arrow')}</a></p>`}</div>`, { gray: true, script: `à ${v.ville}`, intro: esc(G.intro) })
+    : '';
+  const enAvant = !!(bien || G);
 
   const body = `${bc.html}
 <section class="hero${v.photo ? ' hero-photo hero-ville' : ''}">${v.photo ? `<img class="hero-bg" src="${esc(v.photo)}"${/-1920\.webp$/.test(v.photo) ? ` srcset="${esc(v.photo.replace(/-1920\.webp$/, '-960.webp'))} 960w, ${esc(v.photo)} 1920w" sizes="100vw"` : ''} width="1920" height="1280" alt="${esc(v.photo_alt || v.ville)}" fetchpriority="high">${v.photo_credit ? `<p class="hero-credit">Photo : ${esc(v.photo_credit)}</p>` : ''}` : ''}<div class="wrap hero-g">
@@ -76,9 +100,11 @@ ${v.quartiers && v.quartiers.length ? `<h3 class="zone-h">Secteurs que nous conn
 
 ${sec('regles', 'Les règles', regles, { script: `à ${v.ville}`, intro: esc(v.regles_intro || `Avant de louer votre logement en courte durée à ${v.ville}, trois points se vérifient : l'enregistrement du meublé, le changement d'usage s'il ne s'agit pas de votre résidence principale, et le plafond de nuitées s'il s'agit de votre résidence principale.`) })}
 
+${geres}
+
 ${bien ? sec('bien', v.bien_titre || 'Un logement que nous gérons', `<div class="biens"><div>${bienCard(bien)}</div><div class="prose">${marked.parse(bien.histoire || '')}</div></div>`, { gray: true, script: v.bien_script || `à ${bien.ville}`, intro: esc(v.bien_intro || bien.resume) }) : ''}
 
-<section class="sec${bien ? '' : ' sec-gray'}" id="regard" aria-labelledby="regard-t"><div class="wrap narrow">
+<section class="sec${enAvant ? '' : ' sec-gray'}" id="regard" aria-labelledby="regard-t"><div class="wrap narrow">
   <h2 class="h2" id="regard-t">Notre regard <span class="script">sur ${esc(v.ville)}</span></h2>
   <div class="prose prose-lead">${marked.parse(v.body || '').replace(/<p>([^<]*?[.!?])(\s)/g, '<p><strong>$1</strong>$2')}</div>
 </div></section>
@@ -88,7 +114,7 @@ ${sec('gestion', 'Gestion Airbnb', `<div class="g3">
   <article class="feat card"><span class="ic">${icon('message')}</span><h3>Voyageurs</h3><p>Messages 24 h/24, automatiques à chaque étape, arrivées autonomes, urgences par téléphone.</p></article>
   <article class="feat card"><span class="ic">${icon('video')}</span><h3>Ménage filmé</h3><p>Vidéo horodatée avant et après chaque ménage, ${v.trajet_min === 0 ? 'à quelques minutes de notre base' : `à ${esc(v.trajet)} de notre base de Guyancourt`}.</p></article>
 </div>
-<p class="more"><a class="lnk" href="/gestion-airbnb-booking">Notre gestion Airbnb et Booking en détail ${icon('arrow')}</a> <a class="lnk" href="/services">Tous nos services ${icon('arrow')}</a></p>`, { gray: !bien, script: `à ${v.ville}`, intro: `À ${esc(v.ville)} comme ailleurs, nous prenons en charge toute la location : annonces, prix, voyageurs, ménage contrôlé et incidents. Vos loyers vous sont versés directement par les plateformes.` })}
+<p class="more"><a class="lnk" href="/gestion-airbnb-booking">Notre gestion Airbnb et Booking en détail ${icon('arrow')}</a> <a class="lnk" href="/services">Tous nos services ${icon('arrow')}</a></p>`, { gray: !enAvant, script: `à ${v.ville}`, intro: `À ${esc(v.ville)} comme ailleurs, nous prenons en charge toute la location : annonces, prix, voyageurs, ménage contrôlé et incidents. Vos loyers vous sont versés directement par les plateformes.` })}
 
 ${guides.length ? `<section class="sec" id="guides" aria-labelledby="guides-t"><div class="wrap"><h2 class="h2" id="guides-t">Nos guides <span class="script">sur ${esc(v.ville)}</span></h2><p class="answer">Pour aller plus loin que cette page : nos articles consacrés à la location courte durée à ${esc(v.ville)}, avec les règles de la commune et leur date de vérification.</p><div class="pgrid" style="margin-top:28px">${guides.map((p) => postCard(p, { hx: 'h3' })).join('')}</div></div></section>` : ''}
 
@@ -96,7 +122,7 @@ ${faq.html}
 
 ${sec('autour', 'Nous intervenons aussi', `<ul class="chips">${voisins.map((x) => `<li><a href="/${x.path}">Conciergerie Airbnb à ${esc(x.ville)}</a></li>`).join('')}${dansSqy ? `<li><a href="/${SQY_PATH}">Conciergerie Airbnb à Saint-Quentin-en-Yvelines</a></li>` : ''}${v.departement !== '75' ? `<li><a href="/${D.path}">Toutes nos communes : ${esc(D.nom)}</a></li>` : ''}</ul>`, {
     script: `autour de ${v.ville}`,
-    intro: `Depuis Guyancourt, nous gérons aussi des logements dans les communes voisines de ${esc(v.ville)}${voisins.length ? ', notamment ' + voisins.map((x) => esc(x.ville)).join(' et ') : ''}. Notre équipe intervient dans toute l'Île-de-France.`,
+    intro: `Nous intervenons dans toute l'Île-de-France.`,
   })}
 
 ${finalCta({ ville: v.ville, titre: `Estimez votre logement`, script: `à ${esc(v.ville)}` })}`;
@@ -152,6 +178,7 @@ const DEPT_TXT = {
     lead: "Autour de l'aéroport d'Orly et aux portes de l'est parisien, nous gérons des logements dans le Val-de-Marne. Orly est à 25 minutes de Guyancourt hors heures de pointe ; l'est du département demande davantage de route.",
     regles: "Dans le Val-de-Marne, louer en courte durée un logement qui n'est pas une résidence principale était soumis d'office au changement d'usage dans toutes les communes jusqu'en novembre 2024. Depuis la loi du 19 novembre 2024, l'autorisation dépend d'une délibération de la commune ou de son intercommunalité, qui en fixe les conditions : la règle en vigueur se vérifie auprès de chaque mairie du Val-de-Marne. Le numéro d'enregistrement est obligatoire partout depuis mai 2026.",
     voyageurs: "Deux moteurs de demande : l'aéroport d'Orly (escales, équipages, départs matinaux) et la proximité de Paris par le métro (lignes 1, 7, 8 et 14) et le RER A. Le bois de Vincennes et les bords de Marne attirent aussi des familles.",
+    lien_ville: ['/conciergerie-airbnb-vincennes', 'Vincennes : métro 1, château, bois et règlement local du territoire'],
     title: 'Conciergerie Airbnb Val-de-Marne (94) | Rim Conciergerie',
     description: "Conciergerie Airbnb dans le Val-de-Marne : Orly, Vincennes, Ivry, Villejuif et toutes nos communes du 94. Changement d'usage et règles expliqués.",
   },
@@ -165,15 +192,15 @@ const DEPT_TXT = {
   },
   '77': {
     h1: ['Conciergerie Airbnb', "au Val d'Europe"],
-    lead: "Autour de Disneyland Paris, nous gérons des logements à Chessy, Serris et dans les communes voisines. C'est notre zone la plus éloignée : environ 55 minutes de Guyancourt hors heures de pointe. Elle a aussi son propre règlement, voté par Val d'Europe Agglomération, que nous lisons avec vous avant toute mise en ligne.",
+    lead: "Autour de Disneyland Paris, nous gérons des logements à Chessy et à Serris. C'est notre zone la plus éloignée : environ 55 minutes de Guyancourt hors heures de pointe. Elle a aussi son propre règlement, voté par Val d'Europe Agglomération, que nous lisons avec vous avant toute mise en ligne.",
     regles: "Au Val d'Europe, le changement d'usage est soumis à autorisation préalable dans les dix communes de Val d'Europe Agglomération, d'après un règlement voté le 14 décembre 2023 et en partie en vigueur depuis le 1er juin 2024. Le numéro d'enregistrement est obligatoire sur chaque annonce. Autour des parcs, vérifiez aussi le règlement de copropriété des résidences récentes.",
-    // TODO (à confirmer) : les pages de l'agglomération datent de 2024 et 2025 (dernière mise à jour affichée : 28/03/2025). Vérifier auprès de Val d'Europe Agglomération qu'aucune règle n'a changé depuis, notamment après la loi du 19/11/2024 et la loi du 19/02/2026.
+    // TODO (à confirmer) : la foire aux questions de l'agglomération, relue le 17/12/2026, ne signale aucun changement depuis 2024. Faire confirmer par Val d'Europe Agglomération qu'aucune règle n'a changé après la loi du 19/11/2024 et la loi du 19/02/2026.
     // TODO : nombre de logements gérés à Chessy, Serris et alentour, et avis de propriétaires de la zone (rien n'est publié ici tant que ce n'est pas confirmé).
-    verifie_le: '30/11/2026',
-    regles_source: "les pages « Règlementation des meublés de tourisme » et « Foire aux questions » de Val d'Europe Agglomération (dernière mise à jour affichée : 28 mars 2025)",
+    verifie_le: '17/12/2026',
+    regles_source: "les pages « Règlementation des meublés de tourisme » et « Foire aux questions » de Val d'Europe Agglomération, et la page « Les meublés de tourisme » de la commune de Chessy",
     regles_rows: [
-      ["Numéro d'enregistrement", "Obligatoire sur toutes les annonces, en ligne comme sur papier, depuis le 1er juin 2024. Il est délivré automatiquement à chaque déclaration sur la plateforme Declaloc de l'agglomération."],
-      ["Changement d'usage", "Autorisation préalable instaurée pour les dix communes de l'agglomération, chacune ayant son propre règlement. Pour un particulier : un meublé par personne et par commune. La demande se fait en ligne sur Declaloc, pas sur papier."],
+      ["Numéro d'enregistrement", "Obligatoire sur toutes les annonces, en ligne comme sur papier, depuis le 1er juin 2024. Il est délivré automatiquement à chaque déclaration sur la plateforme DéclaLoc' de l'agglomération."],
+      ["Changement d'usage", "Autorisation préalable instaurée pour les dix communes de l'agglomération, chacune ayant son propre règlement. Pour un particulier : un meublé par personne et par commune. La demande se fait en ligne sur DéclaLoc', pas sur papier."],
       ["Résidence principale", "En dessous de 120 jours de location par an, pas d'autorisation préalable de changement d'usage. Au-delà de 120 jours, l'agglomération demande une autorisation temporaire, d'un an renouvelable."],
       ["Sociétés à Chessy et Serris", "Deux zones. En zone 1 (centre urbain et studios et congrès à Chessy ; centre urbain et Pré de Claye à Serris), la compensation est obligatoire depuis le 1er décembre 2024 et l'autorisation est attachée au bien. En zone 2, un meublé par personne morale."],
       ["Taxe de séjour", "Perçue par Val d'Europe Agglomération, avec des taxes additionnelles ; déclarée sur la plateforme de l'agglomération quand la plateforme de réservation ne la collecte pas."],
@@ -186,18 +213,19 @@ const DEPT_TXT = {
     ],
     secteurs_intro: "Les communes du Val d'Europe n'attirent pas les mêmes voyageurs. Voici les secteurs que nous connaissons, avec ce que chacun apporte à une annonce.",
     secteurs: [
-      { nom: "Chessy : les parcs", note: "Le Disneyland Park, Disney Adventure World et le Disney Village sont autour de la gare Marne-la-Vallée–Chessy : les familles veulent y aller à pied." },
+      { nom: "Chessy : les parcs", note: "Le Disneyland Park, Disney Adventure World et le Disney Village sont autour de la gare Marne-la-Vallée–Chessy : les familles veulent y aller à pied.", lien: ['/conciergerie-airbnb-chessy', 'Notre page Chessy'] },
       { nom: "Serris : le centre urbain", note: "Le centre commercial Val d'Europe, avec l'aquarium Sea Life, et La Vallée Village dans sa continuité : un secteur pratique pour les séjours de plusieurs nuits." },
       { nom: "Magny-le-Hongre et Bailly-Romainvilliers", note: "Plus résidentiels. Magny-le-Hongre compte des hôtels Disney sur son territoire, et Bailly-Romainvilliers est proche de Villages Nature Paris." },
       { nom: "Montévrain", note: "Son quartier Val d'Europe est desservi par la même gare RER, mais Montévrain ne fait pas partie des dix communes de l'agglomération : sa règle se vérifie séparément auprès de la mairie." },
     ],
+    lien_ville: ['/conciergerie-airbnb-chessy', 'Chessy : Disneyland Paris à pied, gare TGV et RER A, règles de la commune'],
     voyageurs: "Les familles qui viennent à Disneyland Paris forment l'essentiel de la demande, toute l'année, avec des pics pendant les vacances scolaires. La gare Marne-la-Vallée–Chessy (TGV, Ouigo, Eurostar et RER A) amène aussi des voyageurs d'autres régions et de l'étranger.",
     saisons: [
       "Vacances scolaires françaises et européennes : les familles remplissent le calendrier, et nous ajustons les prix et la durée minimale de séjour pour suivre ces périodes.",
       "Le reste de l'année : la demande ne dépend pas des entreprises mais du calendrier des parcs, ce qui change la façon de fixer les prix par rapport à une ville d'affaires.",
     ],
     faq: [
-      { q: "Faut-il une autorisation de changement d'usage au Val d'Europe ?", a: "Oui, dans les dix communes de Val d'Europe Agglomération, pour un logement qui n'est pas une résidence principale louée moins de 120 jours par an. L'agglomération a voté son règlement le 14 décembre 2023, en partie en vigueur depuis le 1er juin 2024 ; chaque commune a le sien. La demande se dépose en ligne sur Declaloc. Nous vérifions avec vous la règle de votre commune avant de signer. Notre guide détaille [le changement d'usage](/blog/changement-usage-yvelines-hauts-de-seine)." },
+      { q: "Faut-il une autorisation de changement d'usage au Val d'Europe ?", a: "Oui, dans les dix communes de Val d'Europe Agglomération, pour un logement qui n'est pas une résidence principale louée moins de 120 jours par an. L'agglomération a voté son règlement le 14 décembre 2023, en partie en vigueur depuis le 1er juin 2024 ; chaque commune a le sien. La demande se dépose en ligne sur DéclaLoc'. Nous vérifions avec vous la règle de votre commune avant de signer. Notre guide détaille [le changement d'usage en Île-de-France](/blog/changement-usage-ile-de-france-communes), et notre page [Chessy](/conciergerie-airbnb-chessy) les règles de cette commune." },
       { q: "Peut-on posséder plusieurs meublés de tourisme au Val d'Europe ?", a: "Pour un particulier, l'agglomération limite l'autorisation à un meublé par personne et par commune. Pour une société à Chessy ou à Serris, la règle dépend de la zone : en zone 1, une compensation est exigée depuis le 1er décembre 2024 ; en zone 2, un meublé par personne morale." },
       { q: "Quelle gare choisir pour un logement au Val d'Europe ?", a: "Cela dépend du voyageur. Marne-la-Vallée–Chessy, terminus du RER A, est à environ deux minutes à pied des parcs Disney et reçoit aussi les TGV, les Ouigo et les Eurostar. La gare du Val d'Europe, juste avant, dessert le centre commercial et La Vallée Village. L'annonce indique la gare la plus proche et le temps de marche réel." },
       { q: "Comment la taxe de séjour est-elle perçue au Val d'Europe ?", a: "Par Val d'Europe Agglomération, qui tient une plateforme de déclaration et de paiement ; des taxes additionnelles s'y ajoutent, au bénéfice de la Société du Grand Paris et d'Île-de-France Mobilité. Quand Airbnb ou Booking encaisse la réservation, la plateforme collecte la taxe ; sinon, le loueur la déclare lui-même." },
@@ -245,11 +273,11 @@ ${sec('communes', 'Nos principales communes', `<div class="tbl-wrap"><table clas
 
 ${T.acces ? sec('acces', 'Gares et accès', `<ul class="checks">${T.acces.map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>`, { script: D.de, intro: esc(T.acces_intro || '') }) : ''}
 
-${T.secteurs ? sec('secteurs', 'Les secteurs', `<div class="g2">${T.secteurs.map((q) => `<div class="card feat"><h3>${esc(q.nom)}</h3><p>${esc(q.note)}</p></div>`).join('')}</div>`, { gray: true, script: 'que nous connaissons', intro: esc(T.secteurs_intro || '') }) : ''}
+${T.secteurs ? sec('secteurs', 'Les secteurs', `<div class="g2">${T.secteurs.map((q) => `<div class="card feat"><h3>${esc(q.nom)}</h3><p>${esc(q.note)}</p>${q.lien ? `<p class="more"><a class="lnk" href="${q.lien[0]}">${esc(q.lien[1])} ${icon('arrow')}</a></p>` : ''}</div>`).join('')}</div>`, { gray: true, script: 'que nous connaissons', intro: esc(T.secteurs_intro || '') }) : ''}
 
-${sec('demande', 'Qui loue', `<p class="answer" style="margin-top:0">${esc(T.voyageurs)}</p>${T.saisons ? `<h3 class="zone-h">Selon la saison</h3><ul class="checks">${T.saisons.map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>` : ''}`, { script: D.dans + ' ?' })}
+${sec('demande', 'Qui loue', `<p class="answer" style="margin-top:0">${esc(T.voyageurs)}</p>${T.lien_ville ? `<p class="more"><a class="lnk" href="${T.lien_ville[0]}">${esc(T.lien_ville[1])} ${icon('arrow')}</a></p>` : ''}${T.saisons ? `<h3 class="zone-h">Selon la saison</h3><ul class="checks">${T.saisons.map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>` : ''}`, { script: D.dans + ' ?' })}
 
-${sec('regles', 'Les règles', `<p class="answer" style="margin-top:0">${esc(T.regles)}</p>${T.regles_rows ? `<div class="tbl-wrap"><table class="tbl"><caption>Règles applicables ${esc(D.dans)}</caption><thead><tr><th scope="col">Règle</th><th scope="col">${esc(D.nom)}</th></tr></thead><tbody>${T.regles_rows.map(([k, t]) => `<tr><td><b>${esc(k)}</b></td><td>${esc(t)}</td></tr>`).join('')}</tbody></table></div>` : ''}<p class="verif">Vérifié le ${T.verifie_le || VERIF}${T.regles_source ? `, d'après ${esc(T.regles_source)}` : ''}. À reconfirmer auprès de la mairie de votre commune. <a class="lnk" href="/blog/changement-usage-yvelines-hauts-de-seine">Notre guide du changement d'usage</a></p>`, { gray: true, script: D.dans })}
+${sec('regles', 'Les règles', `<p class="answer" style="margin-top:0">${esc(T.regles)}</p>${T.regles_rows ? `<div class="tbl-wrap"><table class="tbl"><caption>Règles applicables ${esc(D.dans)}</caption><thead><tr><th scope="col">Règle</th><th scope="col">${esc(D.nom)}</th></tr></thead><tbody>${T.regles_rows.map(([k, t]) => `<tr><td><b>${esc(k)}</b></td><td>${esc(t)}</td></tr>`).join('')}</tbody></table></div>` : ''}<p class="verif">Vérifié le ${T.verifie_le || VERIF}${T.regles_source ? `, d'après ${esc(T.regles_source)}` : ''}. À reconfirmer auprès de la mairie de votre commune.</p>${guidesRegles(dep)}`, { gray: true, script: D.dans })}
 
 ${sec('tarif', 'Le même tarif', pricesHtml(), { script: 'partout', intro: "Notre commission ne dépend pas de la commune : de 20 à 25 % des recettes locatives nettes, selon le logement et le nombre de biens, avec un tarif dégressif. Sans abonnement." })}
 
@@ -360,7 +388,7 @@ ${faq.html}
 
 ${sec('autour', 'Nos pages', `<ul class="chips">${['Guyancourt', 'Montigny-le-Bretonneux', 'Versailles', 'Le Chesnay-Rocquencourt', 'Vélizy-Villacoublay'].map(pageDe).filter(Boolean).map((x) => `<li><a href="/${x.path}">Conciergerie Airbnb à ${esc(x.ville)}</a></li>`).join('')}<li><a href="/conciergerie-airbnb-yvelines">Toutes nos communes : Yvelines</a></li></ul>`, {
     script: 'autour de Saint-Quentin',
-    intro: "Guyancourt et Montigny-le-Bretonneux ont chacune leur page, avec leurs secteurs et leurs règles. Autour de l'agglomération, nous gérons aussi des logements à Versailles, au Chesnay-Rocquencourt, à Vélizy-Villacoublay et dans le reste des Yvelines.",
+    intro: "Guyancourt et Montigny-le-Bretonneux ont chacune leur page, avec leurs secteurs et leurs règles. Nous intervenons dans toute l'Île-de-France.",
   })}
 
 ${finalCta({ titre: 'Estimez votre logement', script: 'à Saint-Quentin-en-Yvelines' })}`;

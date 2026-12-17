@@ -2,9 +2,9 @@
 # TODO (à confirmer avant mise en ligne) :
 # - Suresnes « déjà testée avec de bons résultats » : phrase reprise de l'ancienne page. Confirmer la formulation exacte, et le nombre de logements gérés à Suresnes si vous voulez le publier (aucun chiffre n'est publié ici).
 # - Avis ou témoignage d'un propriétaire de Suresnes (avec accord écrit) : aucun n'est cité.
-# - Version du règlement : le PDF lu sur suresnes.fr est le règlement de l'EPT Paris Ouest La Défense dans sa version publiée par la Ville ; la Ville de Courbevoie cite une délibération du conseil de territoire du 30 juin 2026. Demander à la mairie de Suresnes si les conditions (dérogation de 3 ans sans compensation, un logement par personne) sont toujours celles-ci.
+# - Version du règlement : le texte lu (17/12/2026) est le règlement de l'EPT Paris Ouest La Défense publié par les villes de Suresnes et de Rueil-Malmaison (page de Rueil mise à jour le 22/05/2026) ; la Ville de Courbevoie cite une délibération du conseil de territoire du 30 juin 2026. Demander à la mairie de Suresnes si les conditions (dérogation de 3 ans sans compensation, un logement par personne) sont toujours celles-ci. Même question posée sur la page Rueil-Malmaison.
 # - Procédure d'enregistrement propre à Suresnes (téléservice ou formulaire) : non trouvée sur le site de la Ville, le texte par défaut du site s'applique.
-# - Plafond de nuitées en résidence principale à Suresnes : non trouvé, le texte par défaut (120 jours, abaissable à 90) s'applique.
+# - Plafond de nuitées en résidence principale : l'article 7 du règlement du territoire dispense d'autorisation jusqu'à 120 jours par an ; aucune délibération de Suresnes abaissant ce plafond n'a été trouvée.
 ville: Suresnes
 departement: '92'
 trajet: 20 min
@@ -32,11 +32,12 @@ voisins:
 - rueil-malmaison
 regles_intro: "À Suresnes, la règle vient du règlement de changement d'usage du territoire Paris Ouest La Défense. Pour un meublé de tourisme qui n'est pas votre résidence principale, l'autorisation est en principe soumise à compensation ; Suresnes bénéficie toutefois d'une dérogation pour les personnes physiques."
 regle_usage: "Obligatoire hors résidence principale, et en principe soumise à compensation. À Suresnes, le règlement prévoit une dérogation sans compensation pour une personne physique : autorisation de trois ans non reconductible, pour un seul logement par personne, décent (attestation sur l'honneur). Le logement ne doit pas être conventionné, ni avoir reçu depuis moins de quatre ans une subvention d'amélioration de l'habitat du territoire, sauf remboursement au prorata."
-regle_source: "le règlement de changement d'usage du territoire Paris Ouest La Défense, publié par la Ville de Suresnes"
-verifie_le: '30/11/2026'
+regle_rp: "Pas d'autorisation de changement d'usage pour louer votre résidence principale jusqu'à 120 jours par an, d'après l'article 7 du règlement du territoire. L'enregistrement reste obligatoire."
+regle_source: "le règlement de changement d'usage du territoire Paris Ouest La Défense, publié par les villes de Suresnes et de Rueil-Malmaison"
+verifie_le: '17/12/2026'
 faq:
 - q: "Faut-il une autorisation de changement d'usage à Suresnes ?"
-  a: "Oui, si le logement n'est pas votre résidence principale. Suresnes fait partie des onze communes du territoire Paris Ouest La Défense, dont le règlement soumet l'autorisation à compensation. Pour Suresnes, comme pour Garches, Rueil-Malmaison, Saint-Cloud et Vaucresson, il prévoit une dérogation sans compensation pour une personne physique : trois ans, non reconductible, un seul logement par personne. Le territoire a délibéré sur ce sujet le 30 juin 2026, d'après la Ville de Courbevoie : nous vérifions donc la version en vigueur auprès de la mairie de Suresnes avant de signer. Notre guide détaille [le changement d'usage](/blog/changement-usage-yvelines-hauts-de-seine)."
+  a: "Oui, si le logement n'est pas votre résidence principale. Suresnes fait partie des onze communes du territoire Paris Ouest La Défense, dont le règlement soumet l'autorisation à compensation. Pour Suresnes, comme pour Garches, [Rueil-Malmaison](/conciergerie-airbnb-rueil-malmaison), Saint-Cloud et Vaucresson, il prévoit une dérogation sans compensation pour une personne physique : trois ans, non reconductible, un seul logement par personne, décent. Le territoire a délibéré sur ce sujet le 30 juin 2026, d'après la Ville de Courbevoie : nous vérifions donc la version en vigueur auprès de la mairie de Suresnes avant de signer. Notre guide détaille [le changement d'usage](/blog/changement-usage-yvelines-hauts-de-seine)."
 - q: "Peut-on louer plusieurs logements à Suresnes ?"
   a: "La dérogation sans compensation vaut pour un seul logement par personne physique, pendant trois ans non reconductibles. Au-delà, ou pour une société, l'autorisation de changement d'usage est soumise à compensation : transformer en logement un local qui n'en était pas un, de surface et de qualité équivalentes, dans la même commune."
 - q: "Y a-t-il une station de métro à Suresnes ?"

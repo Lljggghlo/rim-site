@@ -26,6 +26,14 @@ regle_source: le guide des meublés de tourisme 2026 de la Ville de Versailles
 voisins:
 - le-chesnay-rocquencourt
 - guyancourt
+# TODO : coller ci-dessous, mot pour mot, l'extrait de l'avis Google public qui mentionne le 1 logement à Versailles, avec le prénom et l'initiale du nom tels qu'affichés sur Google. Tant que « texte » et « auteur » sont vides, la page affiche seulement le chiffre et un lien vers la fiche Google.
+logements_geres:
+  nombre: 1
+  libelle: "logement géré à Versailles"
+  intro: "Ce chiffre figure dans un avis public laissé sur notre fiche Google."
+  avis:
+    texte: ""
+    auteur: ""
 faq:
 - q: Faut-il une autorisation de changement d'usage à Versailles ?
   a: Oui, si le logement n'est pas votre résidence principale. Versailles applique le changement d'usage depuis 2018. Pour un premier meublé, une personne physique peut obtenir une autorisation temporaire de 9 ans, attachée à sa personne. Nous préparons ce point avec vous avant toute mise en ligne.

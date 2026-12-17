@@ -203,6 +203,7 @@ fs.writeFileSync(
 - Expérience : ${s.logements_geres} logements gérés en location courte durée.
 - Profil Airbnb : ${s.airbnb_profil_lien}
 - Contact : ${s.telephone_affiche} · ${s.email} · ${s.url}/estimation
+- Horaires : ${s.horaires_affiche}. Rappel des propriétaires sous 24 h ouvrées.
 
 ## Pages de référence
 

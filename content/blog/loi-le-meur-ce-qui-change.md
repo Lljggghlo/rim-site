@@ -238,6 +238,6 @@ La loi Le Meur ne demande pas d'action immédiate à un propriétaire déjà en 
 
 > [!TERRAIN] Avec Rim Conciergerie, les annonces sont publiées sur vos propres comptes Airbnb et Booking, et les loyers vous sont versés directement par les plateformes. Les déclarations restent donc à votre nom : c'est vous le loueur, et c'est votre numéro qui figure sur l'annonce.
 
-Pour la liste complète des démarches, dans l'ordre, voyez notre guide des [démarches avant de mettre son logement sur Airbnb](/blog/demarches-mettre-logement-airbnb). Et si vous voulez savoir ce que votre logement peut donner en courte durée dans ce cadre, [demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
+Pour la liste complète des démarches, dans l'ordre, voyez notre guide des [démarches avant de mettre son logement sur Airbnb](/blog/demarches-mettre-logement-airbnb). Et si vous voulez savoir ce que votre logement peut donner en courte durée dans ce cadre, [demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h ouvrées. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
 
 *Vérifié le 21/11/2026 sur Légifrance, Service-Public.fr, impots.gouv.fr, le site du ministère chargé du Logement, le site du Conseil constitutionnel et celui de la Ville de Paris. Les règles locales changent : reconfirmez-les auprès de la mairie de votre commune.*

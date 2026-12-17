@@ -12,7 +12,7 @@ image_alt: >-
   Toits en zinc d'immeubles parisiens, avec leurs lucarnes et leurs fenêtres de
   toit
 verifie: 2026-11-16T00:00:00.000Z
-modif: 2026-11-29
+modif: 2026-12-17
 essentiel:
   - >-
     Dans les communes à numéro d'enregistrement, une résidence principale ne se
@@ -138,7 +138,7 @@ Vous avez un logement en Île-de-France et vous hésitez : Airbnb ou location lo
 
 La comparaison vaut surtout pour un logement que vous n'habitez pas. Dans les communes qui imposent un numéro d'enregistrement, une résidence principale ne se loue en meublé de tourisme qu'un nombre limité de jours par an. Pour un autre logement, la contrainte est ailleurs : la mairie peut exiger une autorisation. Trois vérifications passent donc avant tout calcul.
 
-**Votre résidence principale.** C'est le logement occupé au moins huit mois par an, sauf obligation professionnelle, raison de santé ou cas de force majeure. Selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F33175), dans une commune qui impose la déclaration avec numéro d'enregistrement, vous ne pouvez pas la louer en meublé de tourisme plus de 90 à 120 jours par année civile, selon la commune. Dépasser ce plafond expose à une amende civile de 10 000 €.
+**Votre résidence principale.** C'est le logement occupé au moins huit mois par an, sauf obligation professionnelle, raison de santé ou cas de force majeure. Selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F33175), dans une commune qui impose la déclaration avec numéro d'enregistrement, vous ne pouvez pas la louer en meublé de tourisme plus de 90 à 120 jours par année civile, selon la commune. Dépasser ce plafond expose à une amende civile pouvant aller jusqu'à 15 000 €, selon l'[article L324-1-1 du Code du tourisme](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378) en vigueur depuis le 20 mai 2026.
 
 **Un autre logement.** Service-Public.fr énonce ce plafond de jours pour la seule résidence principale. Pour une résidence secondaire ou un investissement locatif, selon la commune, une déclaration en mairie peut être obligatoire, voire une autorisation de changement d'usage. Ne pas demander cette autorisation, là où elle est exigée, est puni d'une amende pouvant aller jusqu'à 100 000 € d'après [la fiche sur la résidence secondaire](https://www.service-public.gouv.fr/particuliers/vosdroits/F2043). Voyez notre point sur le [changement d'usage dans les Yvelines et les Hauts-de-Seine](/blog/changement-usage-yvelines-hauts-de-seine).
 
@@ -274,6 +274,8 @@ Aucune formule ne gagne partout. La longue durée convient quand le seuil de nui
 
 **Le bail mobilité mérite un regard si** vous visez des étudiants, des stagiaires ou des salariés en mission, et que la courte durée est fermée dans votre commune ou votre immeuble.
 
-Vous voulez faire ce calcul pour votre logement ? [Demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
+Vous voulez faire ce calcul pour votre logement ? [Demandez une estimation gratuite](/estimation) : nous vous rappelons sous 24 h ouvrées. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
+
+*Mis à jour le 17/12/2026 : montant de l'amende pour une résidence principale louée au-delà du plafond corrigé d'après la version de l'article L324-1-1 du Code du tourisme en vigueur sur Légifrance (15 000 € au plus).*
 
 *Vérifié le 16/11/2026 sur Service-Public.fr, impots.gouv.fr, le site du Sénat et le centre d'aide d'Airbnb. Les règles locales changent : reconfirmez-les auprès de la mairie de votre commune.*

@@ -216,6 +216,6 @@ Les nouvelles règles d'Airbnb s'appliquent déjà aux réservations faites depu
 3. **Relisez vos frais de ménage** sur Airbnb (séjours courts, offres spéciales) et sur Booking.com (compris ou non dans le tarif).
 4. **Gardez une preuve de l'état du logement** à chaque passage.
 
-Pour savoir ce que donnerait votre logement en gestion complète, demandez [une estimation gratuite de votre logement](/estimation) : nous vous rappelons sous 24 heures.
+Pour savoir ce que donnerait votre logement en gestion complète, demandez [une estimation gratuite de votre logement](/estimation) : nous vous rappelons sous 24 h ouvrées.
 
 *Vérifié le 23/11/2026 sur les pages d'aide et du centre de ressources d'Airbnb, l'aide aux partenaires de Booking.com et le BOFiP. Les règles des plateformes évoluent : relisez-les dans votre espace hôte.*

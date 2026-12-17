@@ -208,6 +208,6 @@ Reprenez ces sept points dans cet ordre : chacun conditionne le suivant. Tant qu
 
 Vous hésitez encore entre la courte durée et un bail classique ? Avant de lancer ces démarches, faites le calcul avec notre méthode pour comparer [Airbnb et location longue durée](/blog/airbnb-ou-location-longue-duree).
 
-Votre logement est en Île-de-France et vous voulez savoir ce que demande votre commune ? [Demandez une estimation gratuite](/estimation) : nous regardons ces points avec vous et nous vous rappelons sous 24 h. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
+Votre logement est en Île-de-France et vous voulez savoir ce que demande votre commune ? [Demandez une estimation gratuite](/estimation) : nous regardons ces points avec vous et nous vous rappelons sous 24 h ouvrées. Vous pouvez aussi voir [ce que comprend notre gestion Airbnb et Booking](/gestion-airbnb-booking).
 
 *Vérifié le 15/11/2026 sur Service-Public.fr, Légifrance, le site de la Direction générale des entreprises et le guide pratique du ministère chargé du Logement. Les règles locales changent : reconfirmez-les auprès de la mairie de votre commune.*
