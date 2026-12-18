@@ -1,47 +1,106 @@
 ---
-title: "Calendrier Airbnb vide : 8 réglages pour éviter la vacance locative"
-seo_title: "Éviter la vacance locative Airbnb | Rim Conciergerie"
-description: "Calendrier Airbnb vide en basse saison : les 8 réglages à vérifier avant de baisser le prix, avec les options exactes d'Airbnb et de Booking.com."
-date: 2026-12-18
-categorie: "Gestion"
-requete: "éviter vacance locative Airbnb"
-image_source: "File:Living Room.jpg"
-image_alt: "Salon moderne d'un logement contemporain à Victoria, en Australie"
-verifie: 2026-12-18
+title: 'Calendrier Airbnb vide : 8 réglages pour éviter la vacance locative'
+seo_title: Éviter la vacance locative Airbnb | Rim Conciergerie
+description: >-
+  Calendrier Airbnb vide en basse saison : les 8 réglages à vérifier avant de
+  baisser le prix, avec les options exactes d'Airbnb et de Booking.com.
+date: 2026-12-18T00:00:00.000Z
+categorie: Gestion
+requete: éviter vacance locative Airbnb
+image_source: 'File:Living Room.jpg'
+image_alt: 'Salon moderne d''un logement contemporain à Victoria, en Australie'
+verifie: 2026-12-18T00:00:00.000Z
 essentiel:
-  - "Un calendrier vide vient souvent des réglages avant de venir du prix : durée minimale, délai avant l'arrivée, nuits de préparation, période de disponibilité, jours d'arrivée bloqués."
-  - "Airbnb propose des réductions ciblées (semaine dès 7 nuits, mois dès 28 nuits, dernière minute de 1 à 28 jours, réservation anticipée) : elles remplissent des dates précises sans baisser tout le calendrier."
-  - "Pour un séjour de 28 nuits ou plus, Airbnb n'applique que deux conditions d'annulation : fermes ou strictes."
-  - "Si vous louez votre résidence principale, chaque nuit vendue en hiver compte dans le plafond de 120 jours par année civile, ou 90 si votre commune l'a abaissé."
-  - "Relisez vos huit réglages, comparez votre prix aux annonces voisines, puis seulement ajustez le prix, sans descendre sous votre prix plancher."
+  - >-
+    Un calendrier vide vient souvent des réglages avant de venir du prix : durée
+    minimale, délai avant l'arrivée, nuits de préparation, période de
+    disponibilité, jours d'arrivée bloqués.
+  - >-
+    Airbnb propose des réductions ciblées (semaine dès 7 nuits, mois dès 28
+    nuits, dernière minute de 1 à 28 jours, réservation anticipée) : elles
+    remplissent des dates précises sans baisser tout le calendrier.
+  - >-
+    Pour un séjour de 28 nuits ou plus, Airbnb n'applique que deux conditions
+    d'annulation : fermes ou strictes.
+  - >-
+    Si vous louez votre résidence principale, chaque nuit vendue en hiver compte
+    dans le plafond de 120 jours par année civile, ou 90 si votre commune l'a
+    abaissé.
+  - >-
+    Relisez vos huit réglages, comparez votre prix aux annonces voisines, puis
+    seulement ajustez le prix, sans descendre sous votre prix plancher.
 sources:
-  - nom: "Airbnb, centre de ressources — Six façons de se préparer à la basse saison (11/11/2024)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/six-ways-to-prepare-for-low-season-700"
-  - nom: "Airbnb, centre de ressources — Modifiez vos disponibilités (mis à jour le 14/07/2025)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/updating-your-availability-708"
-  - nom: "Airbnb, centre de ressources — Maîtrisez vos prix (mis à jour le 08/08/2024)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/controlling-your-pricing-648"
-  - nom: "Airbnb, centre d'aide — Réductions à la semaine et au mois sur les séjours"
-    url: "https://www.airbnb.fr/help/article/1233"
-  - nom: "Airbnb, centre de ressources — Choisir des conditions d'annulation (27/01/2026)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/choosing-cancellation-policies-19"
-  - nom: "Airbnb, centre d'aide — Personnalisez les paramètres de réservation (réservation instantanée)"
-    url: "https://fr.airbnb.be/help/article/484/personnalisation-des-param%C3%A8tres-de-r%C3%A9servation-instantan%C3%A9e"
-  - nom: "Airbnb, centre d'aide — Synchronisation de votre calendrier d'hôte avec d'autres sites web"
-    url: "https://www.airbnb.fr/help/article/99"
-  - nom: "Booking.com for Partners — Synchroniser vos calendriers sur tous vos canaux"
-    url: "https://partner.booking.com/fr/aide/tarifs-disponibilites/calendrier-extranet/suivez-ces-%C3%A9tapes-pour-synchroniser-vos-calendriers"
-  - nom: "Légifrance — Code du tourisme, articles L324-1 à L324-2-1 (meublés de tourisme)"
-    url: "https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006158462/"
-  - nom: "Service-Public.fr — Faire de sa résidence principale une location de vacances (meublé de tourisme), vérifié le 21/05/2026"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33175"
+  - nom: >-
+      Airbnb, centre de ressources — Six façons de se préparer à la basse saison
+      (11/11/2024)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/six-ways-to-prepare-for-low-season-700
+  - nom: >-
+      Airbnb, centre de ressources — Modifiez vos disponibilités (mis à jour le
+      14/07/2025)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/updating-your-availability-708
+  - nom: >-
+      Airbnb, centre de ressources — Maîtrisez vos prix (mis à jour le
+      08/08/2024)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/controlling-your-pricing-648
+  - nom: 'Airbnb, centre d''aide — Réductions à la semaine et au mois sur les séjours'
+    url: 'https://www.airbnb.fr/help/article/1233'
+  - nom: >-
+      Airbnb, centre de ressources — Choisir des conditions d'annulation
+      (27/01/2026)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/choosing-cancellation-policies-19
+  - nom: >-
+      Airbnb, centre d'aide — Personnalisez les paramètres de réservation
+      (réservation instantanée)
+    url: >-
+      https://fr.airbnb.be/help/article/484/personnalisation-des-param%C3%A8tres-de-r%C3%A9servation-instantan%C3%A9e
+  - nom: >-
+      Airbnb, centre d'aide — Synchronisation de votre calendrier d'hôte avec
+      d'autres sites web
+    url: 'https://www.airbnb.fr/help/article/99'
+  - nom: >-
+      Booking.com for Partners — Synchroniser vos calendriers sur tous vos
+      canaux
+    url: >-
+      https://partner.booking.com/fr/aide/tarifs-disponibilites/calendrier-extranet/suivez-ces-%C3%A9tapes-pour-synchroniser-vos-calendriers
+  - nom: >-
+      Légifrance — Code du tourisme, articles L324-1 à L324-2-1 (meublés de
+      tourisme)
+    url: 'https://www.legifrance.gouv.fr/codes/id/LEGISCTA000006158462/'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence principale une location de
+      vacances (meublé de tourisme), vérifié le 21/05/2026
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F33175'
 faq:
-  - q: "Pourquoi mon annonce Airbnb n'a aucune réservation en hiver ?"
-    a: "Regardez d'abord si l'annonce est vue. Peu de vues : la durée minimale, le délai avant l'arrivée, les nuits de préparation ou une période de disponibilité trop courte la cachent de nombreuses recherches. Beaucoup de vues sans réservation : comparez le prix, les photos et les conditions d'annulation aux annonces voisines, avec l'outil « Afficher les annonces similaires » de la tarification."
-  - q: "Peut-on accepter une réservation plus courte que la durée minimale ?"
-    a: "Oui. Airbnb permet de fixer, pour certaines dates, une durée personnalisée inférieure à votre minimum, par exemple pour combler deux nuits isolées entre deux réservations. Une demande plus longue que votre maximum peut aussi être acceptée, mais vous devez l'approuver à la main. Le minimum peut enfin varier selon le jour d'arrivée."
-  - q: "Que se passe-t-il si la même nuit est réservée sur Airbnb et sur Booking.com ?"
-    a: "La synchronisation par calendrier iCal n'est pas instantanée : Airbnb met à jour un calendrier importé toutes les 3 heures, Booking.com toutes les deux heures. Si deux voyageurs réservent la même nuit entre deux mises à jour, l'un des deux séjours doit être annulé, et une annulation par l'hôte peut entraîner des frais ou d'autres conséquences selon Airbnb."
+  - q: Pourquoi mon annonce Airbnb n'a aucune réservation en hiver ?
+    a: >-
+      Regardez d'abord si l'annonce est vue. Peu de vues : la durée minimale, le
+      délai avant l'arrivée, les nuits de préparation ou une période de
+      disponibilité trop courte la cachent de nombreuses recherches. Beaucoup de
+      vues sans réservation : comparez le prix, les photos et les conditions
+      d'annulation aux annonces voisines, avec l'outil « Afficher les annonces
+      similaires » de la tarification.
+  - q: Peut-on accepter une réservation plus courte que la durée minimale ?
+    a: >-
+      Oui. Airbnb permet de fixer, pour certaines dates, une durée personnalisée
+      inférieure à votre minimum, par exemple pour combler deux nuits isolées
+      entre deux réservations. Une demande plus longue que votre maximum peut
+      aussi être acceptée, mais vous devez l'approuver à la main. Le minimum
+      peut enfin varier selon le jour d'arrivée.
+  - q: >-
+      Que se passe-t-il si la même nuit est réservée sur Airbnb et sur
+      Booking.com ?
+    a: >-
+      La synchronisation par calendrier iCal n'est pas instantanée : Airbnb met
+      à jour un calendrier importé toutes les 3 heures, Booking.com toutes les
+      deux heures. Si deux voyageurs réservent la même nuit entre deux mises à
+      jour, l'un des deux séjours doit être annulé, et une annulation par l'hôte
+      peut entraîner des frais ou d'autres conséquences selon Airbnb.
+image: /images/blog/eviter-vacance-locative-airbnb-1200.webp
+image_credit: 'Tim Collins, CC BY-SA 3.0, via Wikimedia Commons'
 ---
 Votre calendrier Airbnb reste vide de novembre à mars et vous pensez baisser le prix. Avant, vérifiez huit réglages : ils décident en partie si votre logement apparaît quand un voyageur cherche des dates. Pour éviter la vacance locative sur Airbnb, la baisse de prix vient en dernier. Voici chaque réglage, les options exactes proposées par Airbnb et Booking.com, et la limite à connaître si vous louez votre résidence principale.
 
