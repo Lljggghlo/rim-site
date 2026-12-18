@@ -1,13 +1,13 @@
 {
- "date": "2026-12-17T17:33:24.844Z",
+ "date": "2026-12-18T05:45:23.030Z",
  "ok": true,
- "pages_controlees": 65,
- "articles_en_ligne": 19,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 66,
+ "articles_en_ligne": 20,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/eviter-vacance-locative-airbnb",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 23,
+  "envoyees": 25,
   "reponse": 200
  },
  "erreurs": [],
