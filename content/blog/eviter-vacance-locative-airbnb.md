@@ -7,8 +7,8 @@ description: >-
 date: 2026-12-18T00:00:00.000Z
 categorie: Gestion
 requete: éviter vacance locative Airbnb
-image_source: 'File:Living Room.jpg'
-image_alt: 'Salon moderne d''un logement contemporain à Victoria, en Australie'
+image_source: 'File:Modern bedroom design in a stylish hotel room featuring geometric patterns and soft linens.jpg'
+image_alt: 'Chambre lumineuse au décor contemporain, lit fait, motifs géométriques au mur et grande fenêtre'
 verifie: 2026-12-18T00:00:00.000Z
 essentiel:
   - >-
