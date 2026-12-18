@@ -1,4 +1,4 @@
-✔ Couverture eviter-vacance-locative-airbnb : File:Living Room.jpg (CC BY-SA 3.0, 105 ko)
+✔ Couverture eviter-vacance-locative-airbnb : File:Modern bedroom design in a stylish hotel room featuring geometric patterns and soft linens.jpg (CC BY 2.0, 54 ko)
 1 image(s) préparée(s).
 
 > build
@@ -9,9 +9,7 @@
   Villes : 25 · Témoignages vidéo publiés : 3
 ⚠ 1 point(s) à vérifier :
   - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/theme/gestion
-✔ calculer-rentabilite-location-courte-duree — 2344 mots, 8 parties, 12 liens internes, 8 sources (6 officielles)
 ✔ eviter-vacance-locative-airbnb — 1909 mots, 8 parties, 7 liens internes, 10 sources (2 officielles)
-✔ menage-airbnb-organisation-frais — 2149 mots, 8 parties, 7 liens internes, 9 sources (1 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -20,13 +18,13 @@
   Articles publiés : 20 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 3
 {
- "date": "2026-12-18T05:45:23.030Z",
+ "date": "2026-12-18T05:51:26.030Z",
  "ok": true,
  "pages_controlees": 66,
  "articles_en_ligne": 20,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/eviter-vacance-locative-airbnb",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 25,
   "reponse": 200
