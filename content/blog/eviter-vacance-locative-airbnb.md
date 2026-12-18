@@ -7,8 +7,12 @@ description: >-
 date: 2026-12-18T00:00:00.000Z
 categorie: Gestion
 requete: éviter vacance locative Airbnb
-image_source: 'File:Modern bedroom design in a stylish hotel room featuring geometric patterns and soft linens.jpg'
-image_alt: 'Chambre lumineuse au décor contemporain, lit fait, motifs géométriques au mur et grande fenêtre'
+image_source: >-
+  File:Modern bedroom design in a stylish hotel room featuring geometric
+  patterns and soft linens.jpg
+image_alt: >-
+  Chambre lumineuse au décor contemporain, lit fait, motifs géométriques au mur
+  et grande fenêtre
 verifie: 2026-12-18T00:00:00.000Z
 essentiel:
   - >-
@@ -100,7 +104,7 @@ faq:
       jour, l'un des deux séjours doit être annulé, et une annulation par l'hôte
       peut entraîner des frais ou d'autres conséquences selon Airbnb.
 image: /images/blog/eviter-vacance-locative-airbnb-1200.webp
-image_credit: 'Tim Collins, CC BY-SA 3.0, via Wikimedia Commons'
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Votre calendrier Airbnb reste vide de novembre à mars et vous pensez baisser le prix. Avant, vérifiez huit réglages : ils décident en partie si votre logement apparaît quand un voyageur cherche des dates. Pour éviter la vacance locative sur Airbnb, la baisse de prix vient en dernier. Voici chaque réglage, les options exactes proposées par Airbnb et Booking.com, et la limite à connaître si vous louez votre résidence principale.
 
