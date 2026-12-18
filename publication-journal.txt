@@ -1,5 +1,4 @@
-✔ Couverture eviter-vacance-locative-airbnb : File:Modern bedroom design in a stylish hotel room featuring geometric patterns and soft linens.jpg (CC BY 2.0, 54 ko)
-1 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -7,9 +6,7 @@
 ✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-18).
   Articles publiés : 20 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 3
-⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/theme/gestion
-✔ eviter-vacance-locative-airbnb — 1909 mots, 8 parties, 7 liens internes, 10 sources (2 officielles)
+Aucun article à contrôler.
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -18,7 +15,7 @@
   Articles publiés : 20 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 3
 {
- "date": "2026-12-18T05:51:26.030Z",
+ "date": "2026-12-18T05:56:16.711Z",
  "ok": true,
  "pages_controlees": 66,
  "articles_en_ligne": 20,
