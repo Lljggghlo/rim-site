@@ -114,7 +114,7 @@ Le premier chiffre est le nombre de nuits que vous pouvez vendre, puis celui que
 
 **Les autorisations.** Service-Public.fr n'énonce ce plafond de jours que pour la résidence principale. Pour un autre logement, la commune peut exiger une autorisation de changement d'usage. Sans elle, le nombre de nuits vendables est de zéro.
 
-**La demande réelle.** Ensuite viennent la saisonnalité, les jours de semaine, les semaines bloquées pour vous ou pour des travaux. Les calendriers des logements comparables de votre quartier donnent un indice, pas une mesure : une date bloquée peut être une nuit vendue ou une nuit que le propriétaire se réserve.
+**La demande réelle.** Ensuite viennent la saisonnalité, les jours de semaine, les semaines bloquées pour vous ou pour des travaux. Les calendriers des logements comparables de votre quartier donnent un indice, pas une mesure : une date bloquée peut être une nuit vendue ou une nuit que le propriétaire se réserve. Si votre propre calendrier reste vide en basse saison, commencez par [les réglages qui évitent la vacance locative sur Airbnb](/blog/eviter-vacance-locative-airbnb) avant de revoir votre prix.
 
 > [!CONSEIL] Faites le calcul avec trois hypothèses de nuits vendues : prudente, moyenne, haute. Si le projet ne tient qu'avec l'hypothèse haute, il ne tient pas.
 

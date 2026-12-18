@@ -96,7 +96,7 @@ Le ménage Airbnb est la tâche qui revient le plus souvent dans une location co
 
 Le ménage d'un Airbnb se fait entre deux séjours, après le départ d'un voyageur et avant l'arrivée du suivant. Il est à la charge de l'hôte, qui le fait lui-même ou le confie à une intervenante, une entreprise de nettoyage ou une conciergerie. Le voyageur, lui, ne peut plus se voir demander que des gestes simples.
 
-Ce créneau entre le départ et l'arrivée s'appelle la rotation. Il est fixé par vos heures d'arrivée et de départ : plus il est court, plus le ménage doit être organisé à l'avance, avec le linge propre déjà sur place et les consommables en stock.
+Ce créneau entre le départ et l'arrivée s'appelle la rotation. Il est fixé par vos heures d'arrivée et de départ : plus il est court, plus le ménage doit être organisé à l'avance, avec le linge propre déjà sur place et les consommables en stock. Si le ménage tient dans ce créneau, inutile de bloquer des nuits de préparation autour de chaque séjour : c'est l'un des [réglages du calendrier Airbnb à revoir en basse saison](/blog/eviter-vacance-locative-airbnb).
 
 Le ménage ne se limite pas à nettoyer. C'est aussi le seul moment où quelqu'un voit le logement entre deux voyageurs : c'est là qu'on repère une ampoule grillée, un équipement en panne ou un dégât.
 

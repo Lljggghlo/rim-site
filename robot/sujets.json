@@ -304,9 +304,9 @@
    "intention": "information",
    "priorite": 2,
    "angle": "Durée minimale, délai de préavis, séjours moyens (missions, mobilité), Booking en complément, prix de dernière minute.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "eviter-vacance-locative-airbnb",
+   "publie_le": "2026-12-18",
    "volume": 390
   },
   {
