@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
 const STATIC_DIR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..', 'static');
-import { ctx, esc, icon, answer, faqBlock, breadcrumbs, bienCard, finalCta, microForm, proofs, sec } from '../lib.mjs';
+import { ctx, esc, icon, answer, faqBlock, breadcrumbs, bienCard, finalCta, microForm, proofs, heroTel, sec } from '../lib.mjs';
 import { VERIF, pricesHtml } from './core.mjs';
 import { postCard } from './blog.mjs';
 
@@ -88,7 +88,7 @@ ${guidesRegles(v.departement, guides.filter((p) => p.categorie === 'Réglementat
     <p class="lead">${esc(v.intro)}</p>
   </div>
   <div class="hero-form">${microForm({ id: 'hero', ville: v.ville })}</div>
-  <div class="hero-more">${proofs()}</div>
+  <div class="hero-more">${proofs()}${heroTel()}</div>
 </div></section>
 
 ${sec('demande', 'Louer en courte durée', `<ul class="checks">${(v.atouts || []).map((a) => `<li>${icon('check')}<span>${esc(a)}</span></li>`).join('')}</ul>
@@ -264,7 +264,7 @@ export function deptPage(dep) {
     <p class="lead">${esc(T.lead)}</p>
   </div>
   <div class="hero-form">${microForm({ id: 'hero' })}</div>
-  <div class="hero-more">${proofs()}</div>
+  <div class="hero-more">${proofs()}${heroTel()}</div>
 </div></section>
 
 ${pages.length ? sec('villes', 'Nos pages', `<ul class="chips">${dep === '78' ? `<li><a href="/${SQY_PATH}">Conciergerie Airbnb à Saint-Quentin-en-Yvelines</a></li>` : ''}${pages.map((v) => `<li><a href="/${v.path}">Conciergerie Airbnb à ${esc(v.ville)}</a></li>`).join('')}</ul>`, { script: 'par ville', intro: `Pour les villes ${D.de} où la demande est la plus forte, une page détaille les règles locales, les secteurs et le profil des voyageurs.` }) : ''}
@@ -341,7 +341,7 @@ export function sqyPage(data) {
     <p class="lead">Notre base est à Guyancourt, au cœur de l'agglomération. Nous gérons des logements en location courte durée dans les douze communes de Saint-Quentin-en-Yvelines, toutes à quinze minutes au plus de chez nous : annonces Airbnb et Booking, prix, voyageurs, ménage filmé.</p>
   </div>
   <div class="hero-form">${microForm({ id: 'hero' })}</div>
-  <div class="hero-more">${proofs()}</div>
+  <div class="hero-more">${proofs()}${heroTel()}</div>
 </div></section>
 
 ${sec('communes', 'Les douze communes', `<div class="tbl-wrap"><table class="tbl"><caption>Les 12 communes de Saint-Quentin-en-Yvelines, trajet estimé depuis notre base hors heures de pointe</caption><thead><tr><th scope="col">Commune</th><th scope="col">Trajet</th><th scope="col">Ce qui attire les voyageurs</th></tr></thead><tbody>${rows}</tbody></table></div>`, {

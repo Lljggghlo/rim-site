@@ -309,7 +309,7 @@ export function accueil(data) {
     <ul class="stats" aria-label="En chiffres">
       <li><b>50+</b><span>logements gérés depuis 2024</span></li>
       <li><b>${esc(s.avis_google_note)}</b><span>sur Google · ${s.avis_google_nombre} avis</span></li>
-      <li><b>${esc(s.airbnb_note)}</b><span>sur Airbnb · ${s.airbnb_evaluations} évaluations (profil hôte)</span></li>
+      <li><b>${esc(s.airbnb_note)}</b><span>sur Airbnb · ${s.airbnb_evaluations} évaluations</span></li>
     </ul>
     ${socialPills()}
     <p><a class="lnk" href="/qui-sommes-nous">Qui sommes-nous ${icon('arrow')}</a></p>
