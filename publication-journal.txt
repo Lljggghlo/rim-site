@@ -3,27 +3,29 @@
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-18).
+✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-20).
   Articles publiés : 20 · programmés : 0
-  Villes : 25 · Témoignages vidéo publiés : 3
-Aucun article à contrôler.
+  Villes : 25 · Témoignages vidéo publiés : 4
+⚠ 1 point(s) à vérifier :
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/fiscalite-airbnb-micro-bic-reel
+✔ fiscalite-airbnb-micro-bic-reel — 2565 mots, 8 parties, 7 liens internes, 13 sources (13 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-18).
+✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-20).
   Articles publiés : 20 · programmés : 0
-  Villes : 25 · Témoignages vidéo publiés : 3
+  Villes : 25 · Témoignages vidéo publiés : 4
 {
- "date": "2026-12-18T05:56:16.711Z",
+ "date": "2026-12-20T07:52:20.750Z",
  "ok": true,
  "pages_controlees": 66,
  "articles_en_ligne": 20,
- "jours_depuis_dernier_article": -1,
+ "jours_depuis_dernier_article": 2,
  "article_attendu": null,
  "article_en_ligne": null,
  "indexnow": {
-  "envoyees": 25,
+  "envoyees": 43,
   "reponse": 200
  },
  "erreurs": [],
