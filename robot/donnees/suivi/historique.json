@@ -55,5 +55,17 @@
   "visiteurs_7j_google": 23,
   "demandes_estimation_7j": 0,
   "source": "Search Console non relevée (Windsor.ai : lectures suspendues, 3 propriétés pour 1 autorisée) ; visites Vercel Web Analytics du 06/12 au 12/12 (Google = google.com + www.google.com + google.fr)"
+ },
+ {
+  "date": "2026-12-20",
+  "periode": "28 jours",
+  "clics": null,
+  "impressions": null,
+  "position_moyenne": null,
+  "pages_avec_impressions": null,
+  "visites_7j": 320,
+  "visiteurs_7j_google": 22,
+  "demandes_estimation_7j": 0,
+  "source": "Search Console non relevée (Windsor.ai : aucune propriété Search Console sélectionnée) ; visites Vercel Web Analytics du 13/12 au 19/12 (Google = google.com + www.google.com + google.fr)"
  }
 ]
