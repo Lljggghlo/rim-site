@@ -1,49 +1,107 @@
 ---
-title: "Déclarer ses revenus Airbnb aux impôts : la marche à suivre, étape par étape"
-seo_title: "Déclarer revenus Airbnb : cases et dates | Rim Conciergerie"
-description: "Déclarer ses revenus Airbnb : SIRET, CFE avant le 31 décembre, récapitulatif des plateformes, cases 5NH et 5NG, régime réel. Le calendrier vérifié."
-date: 2026-12-21
-categorie: "Fiscalité"
-requete: "déclarer revenus Airbnb"
-image_source: "File:Laptop and a mug (Unsplash).jpg"
-image_alt: "Clavier, tasse et ordinateur portable posés sur un plan de travail en bois"
-verifie: 2026-12-21
+title: 'Déclarer ses revenus Airbnb aux impôts : la marche à suivre, étape par étape'
+seo_title: 'Déclarer revenus Airbnb : cases et dates | Rim Conciergerie'
+description: >-
+  Déclarer ses revenus Airbnb : SIRET, CFE avant le 31 décembre, récapitulatif
+  des plateformes, cases 5NH et 5NG, régime réel. Le calendrier vérifié.
+date: 2026-12-21T00:00:00.000Z
+categorie: Fiscalité
+requete: déclarer revenus Airbnb
+image_source: 'File:Laptop and a mug (Unsplash).jpg'
+image_alt: 'Clavier, tasse et ordinateur portable posés sur un plan de travail en bois'
+verifie: 2026-12-21T00:00:00.000Z
 essentiel:
-  - "Les recettes d'un logement loué sur Airbnb se déclarent au printemps de l'année suivante, sur la déclaration complémentaire n° 2042-C-PRO. Celles de 2026 se déclareront à partir d'avril 2027."
-  - "Avant tout, l'activité se déclare sur le guichet des formalités des entreprises dans les 15 jours qui suivent la première location. Cette démarche gratuite donne le numéro SIRET demandé sur la déclaration."
-  - "Au micro-BIC, vous déclarez le total des sommes encaissées, sans rien déduire : case 5NH pour un meublé de tourisme non classé, 5NG s'il est classé (déclarant 1)."
-  - "Si vous avez commencé à louer en 2026, la déclaration initiale de CFE n° 1447-C-SD est à déposer avant le 31 décembre pour demander l'exonération de l'année de création."
-  - "Pour un cas particulier (régime réel, dépassement de seuil, plusieurs logements), interrogez votre service des impôts ou un expert-comptable."
+  - >-
+    Les recettes d'un logement loué sur Airbnb se déclarent au printemps de
+    l'année suivante, sur la déclaration complémentaire n° 2042-C-PRO. Celles de
+    2026 se déclareront à partir d'avril 2027.
+  - >-
+    Avant tout, l'activité se déclare sur le guichet des formalités des
+    entreprises dans les 15 jours qui suivent la première location. Cette
+    démarche gratuite donne le numéro SIRET demandé sur la déclaration.
+  - >-
+    Au micro-BIC, vous déclarez le total des sommes encaissées, sans rien
+    déduire : case 5NH pour un meublé de tourisme non classé, 5NG s'il est
+    classé (déclarant 1).
+  - >-
+    Si vous avez commencé à louer en 2026, la déclaration initiale de CFE n°
+    1447-C-SD est à déposer avant le 31 décembre pour demander l'exonération de
+    l'année de création.
+  - >-
+    Pour un cas particulier (régime réel, dépassement de seuil, plusieurs
+    logements), interrogez votre service des impôts ou un expert-comptable.
 sources:
-  - nom: "Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée (vérifié le 15 avril 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744"
-  - nom: "impots.gouv.fr — Location meublée de tourisme : quel est le nouveau régime fiscal ? (modifié le 6 juillet 2026)"
-    url: "https://www.impots.gouv.fr/particulier/questions/je-suis-proprietaire-dune-location-meublee-de-tourisme-quel-est-le-nouveau"
-  - nom: "impots.gouv.fr — Brochure pratique 2026, revenus des professions non salariées (locations meublées non professionnelles)"
-    url: "https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/11-revenus_non_salaries_161a182.pdf"
-  - nom: "impots.gouv.fr — Dépliant « Loueurs en meublé non professionnels »"
-    url: "https://www.impots.gouv.fr/sites/default/files/media/3_Documentation/depliants/nid_4011_gp_178.pdf"
-  - nom: "impots.gouv.fr — Dois-je déclarer les loyers de ma location meublée en incluant les charges ? (modifié le 8 juillet 2026)"
-    url: "https://www.impots.gouv.fr/particulier/questions/dois-je-declarer-les-loyers-de-ma-location-meublee-en-incluant-les-charges"
-  - nom: "impots.gouv.fr — Revenus de plateformes collaboratives"
-    url: "https://www.impots.gouv.fr/revenus-de-plateformes-collaboratives-0"
-  - nom: "impots.gouv.fr — Je débute en 2026 l'activité de locations meublées : impôt à la source (modifié le 8 juillet 2026)"
-    url: "https://www.impots.gouv.fr/particulier/questions/je-debute-en-2019-lactivite-de-locations-meublees-que-dois-je-faire"
-  - nom: "impots.gouv.fr — Location meublée et CFE (modifié le 8 juillet 2026)"
-    url: "https://www.impots.gouv.fr/particulier/questions/je-fais-de-la-location-meublee-dois-je-payer-de-la-cfe-cotisation-fonciere-des"
-  - nom: "Entreprendre.Service-Public.fr — Cotisation foncière des entreprises (vérifié le 2 avril 2026)"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F23547"
-  - nom: "Service-Public.fr — Date limite de la déclaration de revenus (vérifié le 20 novembre 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F359"
-  - nom: "Service-Public.fr — Impôt sur le revenu : comment corriger votre déclaration ?"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33885"
+  - nom: >-
+      Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée
+      (vérifié le 15 avril 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F32744'
+  - nom: >-
+      impots.gouv.fr — Location meublée de tourisme : quel est le nouveau régime
+      fiscal ? (modifié le 6 juillet 2026)
+    url: >-
+      https://www.impots.gouv.fr/particulier/questions/je-suis-proprietaire-dune-location-meublee-de-tourisme-quel-est-le-nouveau
+  - nom: >-
+      impots.gouv.fr — Brochure pratique 2026, revenus des professions non
+      salariées (locations meublées non professionnelles)
+    url: >-
+      https://www.impots.gouv.fr/www2/fichiers/documentation/brochure/ir_2026/pdf_som/11-revenus_non_salaries_161a182.pdf
+  - nom: impots.gouv.fr — Dépliant « Loueurs en meublé non professionnels »
+    url: >-
+      https://www.impots.gouv.fr/sites/default/files/media/3_Documentation/depliants/nid_4011_gp_178.pdf
+  - nom: >-
+      impots.gouv.fr — Dois-je déclarer les loyers de ma location meublée en
+      incluant les charges ? (modifié le 8 juillet 2026)
+    url: >-
+      https://www.impots.gouv.fr/particulier/questions/dois-je-declarer-les-loyers-de-ma-location-meublee-en-incluant-les-charges
+  - nom: impots.gouv.fr — Revenus de plateformes collaboratives
+    url: 'https://www.impots.gouv.fr/revenus-de-plateformes-collaboratives-0'
+  - nom: >-
+      impots.gouv.fr — Je débute en 2026 l'activité de locations meublées :
+      impôt à la source (modifié le 8 juillet 2026)
+    url: >-
+      https://www.impots.gouv.fr/particulier/questions/je-debute-en-2019-lactivite-de-locations-meublees-que-dois-je-faire
+  - nom: impots.gouv.fr — Location meublée et CFE (modifié le 8 juillet 2026)
+    url: >-
+      https://www.impots.gouv.fr/particulier/questions/je-fais-de-la-location-meublee-dois-je-payer-de-la-cfe-cotisation-fonciere-des
+  - nom: >-
+      Entreprendre.Service-Public.fr — Cotisation foncière des entreprises
+      (vérifié le 2 avril 2026)
+    url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F23547'
+  - nom: >-
+      Service-Public.fr — Date limite de la déclaration de revenus (vérifié le
+      20 novembre 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F359'
+  - nom: >-
+      Service-Public.fr — Impôt sur le revenu : comment corriger votre
+      déclaration ?
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F33885'
 faq:
-  - q: "Où déclarer les revenus Airbnb quand c'est mon conjoint qui loue le logement ?"
-    a: "La déclaration n° 2042-C-PRO comporte une colonne par membre du foyer. Pour le déclarant 2, les recettes d'un meublé de tourisme non classé vont en case 5OH, celles d'un meublé classé en 5OG, celles d'une location meublée de longue durée en 5OI. Pour une personne à charge, ce sont les cases 5PH, 5PG et 5PI. Retenez la colonne de la personne qui exerce l'activité de location."
-  - q: "J'ai oublié de déclarer mes revenus Airbnb de 2025 : que faire ?"
-    a: "Le service de correction en ligne de la déclaration 2026 était ouvert du 29 juillet au 30 novembre 2026. Il est fermé : Service-Public.fr indique qu'il faut désormais déposer une réclamation depuis votre espace Finances publiques. Préparez le récapitulatif de la plateforme et vos relevés, et indiquez la case concernée (5NH ou 5NG, par exemple)."
-  - q: "J'arrête de louer sur Airbnb : que faut-il signaler aux impôts ?"
-    a: "Sur la déclaration de l'année de l'arrêt, la 2042-C-PRO prévoit une case « cession ou cessation d'activité » : 5CF pour le déclarant 1, 5CI pour le déclarant 2. Le guichet des formalités des entreprises, qui a enregistré le début de l'activité, sert aussi à sa radiation, selon le dépliant d'impots.gouv.fr sur les loueurs en meublé non professionnels."
+  - q: >-
+      Où déclarer les revenus Airbnb quand c'est mon conjoint qui loue le
+      logement ?
+    a: >-
+      La déclaration n° 2042-C-PRO comporte une colonne par membre du foyer.
+      Pour le déclarant 2, les recettes d'un meublé de tourisme non classé vont
+      en case 5OH, celles d'un meublé classé en 5OG, celles d'une location
+      meublée de longue durée en 5OI. Pour une personne à charge, ce sont les
+      cases 5PH, 5PG et 5PI. Retenez la colonne de la personne qui exerce
+      l'activité de location.
+  - q: 'J''ai oublié de déclarer mes revenus Airbnb de 2025 : que faire ?'
+    a: >-
+      Le service de correction en ligne de la déclaration 2026 était ouvert du
+      29 juillet au 30 novembre 2026. Il est fermé : Service-Public.fr indique
+      qu'il faut désormais déposer une réclamation depuis votre espace Finances
+      publiques. Préparez le récapitulatif de la plateforme et vos relevés, et
+      indiquez la case concernée (5NH ou 5NG, par exemple).
+  - q: 'J''arrête de louer sur Airbnb : que faut-il signaler aux impôts ?'
+    a: >-
+      Sur la déclaration de l'année de l'arrêt, la 2042-C-PRO prévoit une case «
+      cession ou cessation d'activité » : 5CF pour le déclarant 1, 5CI pour le
+      déclarant 2. Le guichet des formalités des entreprises, qui a enregistré
+      le début de l'activité, sert aussi à sa radiation, selon le dépliant
+      d'impots.gouv.fr sur les loueurs en meublé non professionnels.
+image: /images/blog/declarer-revenus-airbnb-impots-1200.webp
+image_credit: 'Ryan Riggins ryan_riggins, CC0, via Wikimedia Commons'
 ---
 Déclarer ses revenus Airbnb se fait en plusieurs temps, pas seulement au printemps. Il y a le numéro SIRET dans les 15 jours qui suivent la première location, la CFE avant le 31 décembre de l'année de démarrage, le récapitulatif des plateformes en janvier, puis la déclaration de revenus. Voici chaque étape, avec la case à remplir et la source officielle lue le 21 décembre 2026.
 
