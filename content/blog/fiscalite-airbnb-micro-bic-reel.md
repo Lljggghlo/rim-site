@@ -12,7 +12,7 @@ image_alt: >-
   Façade sud du palais du Luxembourg, siège du Sénat, vue depuis le jardin, à
   Paris
 verifie: 2026-11-25T00:00:00.000Z
-modif: 2026-12-20
+modif: 2026-12-21
 essentiel:
   - >-
     Les loyers d'un meublé de tourisme sont des bénéfices industriels et
@@ -220,7 +220,7 @@ Cette seconde exonération vise votre propre habitation : un logement acheté po
 
 Pour les opérations réalisées depuis 2025, les plateformes établies dans l'Union européenne adressent à chaque loueur, avant le 31 janvier, un récapitulatif de l'année précédente : nombre d'opérations, montant net perçu, frais et taxes prélevés. Elles transmettent les mêmes informations à l'administration fiscale de leur pays d'établissement, qui les échange avec la France ; les montants peuvent ensuite apparaître dans le parcours de déclaration en ligne. Ce dispositif européen remplace celui mis en place en France entre 2020 et 2025.
 
-[Impots.gouv.fr](https://www.impots.gouv.fr/revenus-de-plateformes-collaboratives-0) rappelle deux limites. Un montant affiché dans la déclaration préremplie n'est pas forcément imposable, et c'est à vous de le classer dans la bonne case. À l'inverse, une plateforme absente du parcours ne vous dispense pas de déclarer.
+[Impots.gouv.fr](https://www.impots.gouv.fr/revenus-de-plateformes-collaboratives-0) rappelle deux limites. Un montant affiché dans la déclaration préremplie n'est pas forcément imposable, et c'est à vous de le classer dans la bonne case. À l'inverse, une plateforme absente du parcours ne vous dispense pas de déclarer. Le pas-à-pas, avec le numéro SIRET, la CFE et chaque case, est détaillé dans notre guide pour [déclarer ses revenus Airbnb](/blog/declarer-revenus-airbnb-impots).
 
 En pratique, gardez chaque année :
 

@@ -10,7 +10,7 @@ requete: démarches avant de mettre son logement sur Airbnb
 image_source: 'File:Immeuble_haussmannien_à_Paris_(52169315349).jpg'
 image_alt: 'Façade en pierre d''un immeuble haussmannien à Paris, avec ses balcons'
 verifie: 2026-11-15T00:00:00.000Z
-modif: 2026-12-04
+modif: 2026-12-21
 essentiel:
   - >-
     Tout part d'une question : le logement est-il votre résidence principale
@@ -172,7 +172,7 @@ Vos recettes relèvent ensuite, par défaut, du régime micro-BIC, tant qu'elles
 | Meublé de tourisme non classé | 15 000 € | 30 % |
 | Meublé de tourisme classé | 83 600 € pour les revenus de 2026 (77 700 € pour ceux de 2025) | 50 % |
 
-Au-delà du plafond, vous passez au régime réel, où vous déduisez vos charges réelles. Les plateformes vous envoient chaque année, en janvier, un relevé du montant brut de vos transactions : gardez-le pour votre déclaration.
+Au-delà du plafond, vous passez au régime réel, où vous déduisez vos charges réelles. Les plateformes établies dans l'Union européenne vous envoient chaque année, avant le 31 janvier, un récapitulatif (nombre d'opérations, montant net perçu, frais et taxes prélevés) : gardez-le pour votre déclaration. Le calendrier complet, du SIRET aux cases de la 2042-C-PRO, est dans notre guide pour [déclarer ses revenus Airbnb aux impôts](/blog/declarer-revenus-airbnb-impots).
 
 > [!CONSEIL] Le choix entre micro-BIC et régime réel dépend de vos charges et de vos autres revenus. Pour un cas particulier, voyez le service des impôts ou un expert-comptable : nous ne donnons pas de conseil fiscal. Notre guide de la [fiscalité Airbnb](/blog/fiscalite-airbnb-micro-bic-reel) détaille les deux régimes, les contributions sociales et la CFE.
 
