@@ -1,11 +1,11 @@
 {
- "date": "2026-12-21T05:48:56.548Z",
+ "date": "2026-12-21T05:54:54.680Z",
  "ok": true,
  "pages_controlees": 67,
  "articles_en_ligne": 21,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/declarer-revenus-airbnb-impots",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 44,
   "reponse": 200
