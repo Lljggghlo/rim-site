@@ -1,31 +1,34 @@
-0 image(s) préparée(s).
+✔ Couverture declarer-revenus-airbnb-impots : File:Laptop and a mug (Unsplash).jpg (CC0, 35 ko)
+1 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-20).
-  Articles publiés : 20 · programmés : 0
+✔ Site généré dans dist/ : 71 pages HTML, 67 dans le sitemap (2026-12-21).
+  Articles publiés : 21 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 4
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/fiscalite-airbnb-micro-bic-reel
-✔ fiscalite-airbnb-micro-bic-reel — 2565 mots, 8 parties, 7 liens internes, 13 sources (13 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 6 page(s) modifiée(s), dont /, /blog, /blog/theme/fiscalite
+✔ declarer-revenus-airbnb-impots — 2042 mots, 8 parties, 7 liens internes, 11 sources (11 officielles)
+✔ demarches-mettre-logement-airbnb — 2021 mots, 8 parties, 16 liens internes, 9 sources (9 officielles)
+✔ fiscalite-airbnb-micro-bic-reel — 2586 mots, 8 parties, 8 liens internes, 13 sources (13 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 70 pages HTML, 66 dans le sitemap (2026-12-20).
-  Articles publiés : 20 · programmés : 0
+✔ Site généré dans dist/ : 71 pages HTML, 67 dans le sitemap (2026-12-21).
+  Articles publiés : 21 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 4
 {
- "date": "2026-12-20T07:52:20.750Z",
+ "date": "2026-12-21T05:48:56.548Z",
  "ok": true,
- "pages_controlees": 66,
- "articles_en_ligne": 20,
- "jours_depuis_dernier_article": 2,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 67,
+ "articles_en_ligne": 21,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/declarer-revenus-airbnb-impots",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 43,
+  "envoyees": 44,
   "reponse": 200
  },
  "erreurs": [],
