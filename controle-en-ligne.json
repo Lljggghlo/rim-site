@@ -1,13 +1,13 @@
 {
- "date": "2026-12-22T14:38:08.770Z",
+ "date": "2026-12-23T05:45:21.683Z",
  "ok": true,
- "pages_controlees": 67,
- "articles_en_ligne": 21,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 68,
+ "articles_en_ligne": 22,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/sous-location-airbnb-locataire",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 6,
+  "envoyees": 9,
   "reponse": 200
  },
  "erreurs": [],
