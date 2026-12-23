@@ -1,47 +1,109 @@
 ---
-title: "Sous-location Airbnb par un locataire : ce qui est permis, ce que risque chacun"
-seo_title: "Sous-location Airbnb locataire : règles | Rim Conciergerie"
-description: "Accord écrit, prix plafonné, logement social interdit, 120 jours par an : les règles de la sous-location Airbnb, côté locataire et côté propriétaire."
-date: 2026-12-23
-categorie: "Réglementation"
-requete: "sous-location Airbnb locataire"
-image_source: "File:Modern double bed in a decorated hotel room.jpg"
-image_alt: "Lit double moderne dans une chambre meublée et décorée"
-verifie: 2026-12-23
+title: >-
+  Sous-location Airbnb par un locataire : ce qui est permis, ce que risque
+  chacun
+seo_title: 'Sous-location Airbnb locataire : règles | Rim Conciergerie'
+description: >-
+  Accord écrit, prix plafonné, logement social interdit, 120 jours par an : les
+  règles de la sous-location Airbnb, côté locataire et côté propriétaire.
+date: 2026-12-23T00:00:00.000Z
+categorie: Réglementation
+requete: sous-location Airbnb locataire
+image_source: 'File:Modern double bed in a decorated hotel room.jpg'
+image_alt: Lit double moderne dans une chambre meublée et décorée
+verifie: 2026-12-23T00:00:00.000Z
 essentiel:
-  - "Un locataire du parc privé ne peut sous-louer son logement sur Airbnb qu'avec l'accord écrit du propriétaire, qui porte aussi sur le prix (article 8 de la loi du 6 juillet 1989)."
-  - "Le loyer au mètre carré de la sous-location ne peut pas dépasser celui du bail principal. Dans un logement social, sous-louer le logement entier est interdit."
-  - "Avec cet accord, le locataire devient loueur de meublé de tourisme : 120 jours par an au plus pour sa résidence principale, que la commune peut abaisser jusqu'à 90, déclaration du meublé à vérifier auprès de la mairie, attestation sur l'honneur à la plateforme."
-  - "Sans accord, le locataire s'expose à la résiliation de son bail (Service-Public.fr), et les sous-loyers perçus appartiennent au propriétaire, selon la Cour de cassation (arrêt du 12 septembre 2019)."
-  - "Propriétaire : gardez une trace de l'annonce, écrivez au locataire et faites-vous conseiller (ADIL, avocat) avant de saisir le juge des contentieux de la protection."
+  - >-
+    Un locataire du parc privé ne peut sous-louer son logement sur Airbnb
+    qu'avec l'accord écrit du propriétaire, qui porte aussi sur le prix (article
+    8 de la loi du 6 juillet 1989).
+  - >-
+    Le loyer au mètre carré de la sous-location ne peut pas dépasser celui du
+    bail principal. Dans un logement social, sous-louer le logement entier est
+    interdit.
+  - >-
+    Avec cet accord, le locataire devient loueur de meublé de tourisme : 120
+    jours par an au plus pour sa résidence principale, que la commune peut
+    abaisser jusqu'à 90, déclaration du meublé à vérifier auprès de la mairie,
+    attestation sur l'honneur à la plateforme.
+  - >-
+    Sans accord, le locataire s'expose à la résiliation de son bail
+    (Service-Public.fr), et les sous-loyers perçus appartiennent au
+    propriétaire, selon la Cour de cassation (arrêt du 12 septembre 2019).
+  - >-
+    Propriétaire : gardez une trace de l'annonce, écrivez au locataire et
+    faites-vous conseiller (ADIL, avocat) avant de saisir le juge des
+    contentieux de la protection.
 sources:
-  - nom: "Service-Public.fr — Un locataire peut-il sous-louer son logement ?"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2449"
-  - nom: "Service-Public.fr — Faire de sa résidence principale une location de vacances (meublé de tourisme)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33175"
-  - nom: "Service-Public.fr — Modèle de lettre : demander l'autorisation du propriétaire pour sous-louer son logement"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R17891"
-  - nom: "Service-Public.fr — Saisir le juge des contentieux de la protection (bail d'habitation)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F1783"
-  - nom: "Légifrance — Loi n° 89-462 du 6 juillet 1989, article 8"
-    url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000028806569/"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L442-3-5"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033939742/"
-  - nom: "Légifrance — Code du tourisme, articles L324-1 à L324-2-1 (meublés de tourisme)"
-    url: "https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074073/LEGISCTA000006158462/"
-  - nom: "Légifrance — Cour de cassation, 3e chambre civile, 12 septembre 2019, n° 18-20.727"
-    url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000039122828/"
-  - nom: "Légifrance — Cour de cassation, chambre commerciale, 7 janvier 2026, n° 23-22.723"
-    url: "https://www.legifrance.gouv.fr/juri/id/JURITEXT000053345453"
+  - nom: Service-Public.fr — Un locataire peut-il sous-louer son logement ?
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2449'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence principale une location de
+      vacances (meublé de tourisme)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F33175'
+  - nom: >-
+      Service-Public.fr — Modèle de lettre : demander l'autorisation du
+      propriétaire pour sous-louer son logement
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/R17891'
+  - nom: >-
+      Service-Public.fr — Saisir le juge des contentieux de la protection (bail
+      d'habitation)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F1783'
+  - nom: 'Légifrance — Loi n° 89-462 du 6 juillet 1989, article 8'
+    url: 'https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000028806569/'
+  - nom: 'Légifrance — Code de la construction et de l''habitation, article L442-3-5'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000033939742/'
+  - nom: >-
+      Légifrance — Code du tourisme, articles L324-1 à L324-2-1 (meublés de
+      tourisme)
+    url: >-
+      https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074073/LEGISCTA000006158462/
+  - nom: >-
+      Légifrance — Cour de cassation, 3e chambre civile, 12 septembre 2019, n°
+      18-20.727
+    url: 'https://www.legifrance.gouv.fr/juri/id/JURITEXT000039122828/'
+  - nom: >-
+      Légifrance — Cour de cassation, chambre commerciale, 7 janvier 2026, n°
+      23-22.723
+    url: 'https://www.legifrance.gouv.fr/juri/id/JURITEXT000053345453'
 faq:
-  - q: "Le propriétaire peut-il refuser que son locataire sous-loue sur Airbnb ?"
-    a: "Oui. La loi du 6 juillet 1989 interdit la sous-location sauf accord écrit du bailleur : rien ne l'oblige à le donner. Le propriétaire ne peut pas s'opposer à une cohabitation intergénérationnelle solidaire, où un locataire de 60 ans ou plus sous-loue une partie de son logement à un jeune de moins de 30 ans, et certains baux « loi de 1948 » ont des règles propres. Aucun de ces cadres ne concerne la location aux voyageurs."
-  - q: "Peut-on sous-louer une seule chambre sur Airbnb quand on est locataire ?"
-    a: "Oui, à condition d'avoir l'accord écrit du propriétaire : la règle vaut pour tout ou partie du logement, et le loyer au mètre carré de la chambre ne peut pas dépasser celui du bail. Si vous restez sur place pendant le séjour, il ne s'agit pas d'un meublé de tourisme au sens de Service-Public.fr, qui suppose l'usage exclusif du logement par le client. Dans un logement social, ce n'est pas possible pour des voyageurs."
-  - q: "Le voyageur qui sous-loue a-t-il des droits face au propriétaire ?"
-    a: "En règle générale, non. L'article 8 de la loi du 6 juillet 1989 prévoit qu'en cas de cessation du contrat principal, le sous-locataire ne peut se prévaloir d'aucun droit à l'encontre du bailleur ni d'aucun titre d'occupation. Il ajoute que les autres dispositions de cette loi ne sont pas applicables au contrat de sous-location. Les baux « loi de 1948 » font exception : le sous-locataire du logement entier y garde un droit au maintien dans les lieux."
-  - q: "Un locataire qui sous-loue sur Airbnb doit-il s'inscrire et déclarer ses recettes ?"
-    a: "Oui. Service-Public.fr précise que, propriétaire ou locataire de sa résidence principale, celui qui la loue en meublé de tourisme demande son inscription au répertoire Sirène de l'Insee, gratuitement, sur le guichet des formalités des entreprises. Les recettes se déclarent ensuite aux impôts. Pour les cases et le calendrier, reportez-vous à notre guide sur la déclaration des revenus Airbnb."
+  - q: Le propriétaire peut-il refuser que son locataire sous-loue sur Airbnb ?
+    a: >-
+      Oui. La loi du 6 juillet 1989 interdit la sous-location sauf accord écrit
+      du bailleur : rien ne l'oblige à le donner. Le propriétaire ne peut pas
+      s'opposer à une cohabitation intergénérationnelle solidaire, où un
+      locataire de 60 ans ou plus sous-loue une partie de son logement à un
+      jeune de moins de 30 ans, et certains baux « loi de 1948 » ont des règles
+      propres. Aucun de ces cadres ne concerne la location aux voyageurs.
+  - q: Peut-on sous-louer une seule chambre sur Airbnb quand on est locataire ?
+    a: >-
+      Oui, à condition d'avoir l'accord écrit du propriétaire : la règle vaut
+      pour tout ou partie du logement, et le loyer au mètre carré de la chambre
+      ne peut pas dépasser celui du bail. Si vous restez sur place pendant le
+      séjour, il ne s'agit pas d'un meublé de tourisme au sens de
+      Service-Public.fr, qui suppose l'usage exclusif du logement par le client.
+      Dans un logement social, ce n'est pas possible pour des voyageurs.
+  - q: Le voyageur qui sous-loue a-t-il des droits face au propriétaire ?
+    a: >-
+      En règle générale, non. L'article 8 de la loi du 6 juillet 1989 prévoit
+      qu'en cas de cessation du contrat principal, le sous-locataire ne peut se
+      prévaloir d'aucun droit à l'encontre du bailleur ni d'aucun titre
+      d'occupation. Il ajoute que les autres dispositions de cette loi ne sont
+      pas applicables au contrat de sous-location. Les baux « loi de 1948 » font
+      exception : le sous-locataire du logement entier y garde un droit au
+      maintien dans les lieux.
+  - q: >-
+      Un locataire qui sous-loue sur Airbnb doit-il s'inscrire et déclarer ses
+      recettes ?
+    a: >-
+      Oui. Service-Public.fr précise que, propriétaire ou locataire de sa
+      résidence principale, celui qui la loue en meublé de tourisme demande son
+      inscription au répertoire Sirène de l'Insee, gratuitement, sur le guichet
+      des formalités des entreprises. Les recettes se déclarent ensuite aux
+      impôts. Pour les cases et le calendrier, reportez-vous à notre guide sur
+      la déclaration des revenus Airbnb.
+image: /images/blog/sous-location-airbnb-locataire-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 La sous-location Airbnb par un locataire n'est ni libre ni interdite par principe : elle dépend de l'accord écrit du propriétaire, du type de bail et des règles du meublé de tourisme. Nous avons relu, le 23 décembre 2026, la loi de 1989, le Code du tourisme et deux arrêts de la Cour de cassation. Voici ce que chacun peut faire, et ce qu'il risque.
 
