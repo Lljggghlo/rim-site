@@ -340,9 +340,9 @@
    "intention": "information",
    "priorite": 2,
    "angle": "Autorisation écrite du bailleur, loyer plafonné, logement social interdit, sanctions. Sources : service-public, Légifrance.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "sous-location-airbnb-locataire",
+   "publie_le": "2026-12-23",
    "volume": 210
   },
   {

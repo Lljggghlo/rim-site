@@ -10,7 +10,7 @@ requete: démarches avant de mettre son logement sur Airbnb
 image_source: 'File:Immeuble_haussmannien_à_Paris_(52169315349).jpg'
 image_alt: 'Façade en pierre d''un immeuble haussmannien à Paris, avec ses balcons'
 verifie: 2026-11-15T00:00:00.000Z
-modif: 2026-12-21
+modif: 2026-12-23
 essentiel:
   - >-
     Tout part d'une question : le logement est-il votre résidence principale
@@ -108,7 +108,7 @@ La définition vient de la [Direction générale des entreprises](https://www.en
 | Changement d'usage | Non | Oui, dans les communes qui l'ont instauré par délibération |
 | Plafond de nuits par an | 120 ; la commune peut l'abaisser jusqu'à 90 | Aucun |
 
-> [!RETENIR] Un logement social ne peut jamais être loué en meublé de tourisme. Et si vous êtes locataire du logement, il vous faut l'autorisation de votre propriétaire avant de le proposer sur une plateforme.
+> [!RETENIR] Un logement social ne peut jamais être loué en meublé de tourisme. Et si vous êtes locataire du logement, il vous faut l'autorisation de votre propriétaire avant de le proposer sur une plateforme : voir notre guide de la [sous-location Airbnb par un locataire](/blog/sous-location-airbnb-locataire).
 
 ## Étape 1 : lire le règlement de copropriété
 

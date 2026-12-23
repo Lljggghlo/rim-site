@@ -118,6 +118,7 @@ faq:
       en revanche, est un logement distinct, soumis au changement d'usage.
 image: /images/blog/reglementation-airbnb-paris-1200.webp
 image_credit: 'Chabe01, CC BY-SA 4.0, via Wikimedia Commons (affiche floutée)'
+modif: 2026-12-23
 ---
 La réglementation Airbnb à Paris dépend d'abord de ce que vous louez. Votre résidence principale : 90 jours par an et un numéro d'enregistrement. Tout autre logement : une autorisation de changement d'usage avec compensation, rarement à la portée d'un particulier. Un commerce ou un bureau : d'autres autorisations encore. Voici les quatre situations prévues par la Ville de Paris, les règles de compensation adoptées en 2025 et les vérifications à faire avant de publier une annonce.
 
@@ -236,7 +237,7 @@ Les contrôles sont faits par les agents assermentés du service municipal du lo
 Même en règle avec la Ville, trois limites peuvent bloquer une location : le règlement de copropriété, l'accord du bailleur si vous êtes locataire, et l'interdiction pure et simple dans le parc social. Paris ajoute une règle pratique : depuis janvier 2025, les boîtes à clés sont interdites sur le mobilier urbain.
 
 - **Copropriété.** La location doit respecter le règlement de copropriété. Depuis le 21 novembre 2024, les nouveaux règlements doivent dire si elle est autorisée, et un règlement qui interdit toute activité commerciale dans les logements peut être modifié pour l'interdire hors résidences principales. Une fois enregistré, vous informez le syndic.
-- **Locataire.** Le bailleur doit autoriser la sous-location en meublé touristique. Dans un logement social, elle est strictement interdite et expose à la résiliation du bail.
+- **Locataire.** Le bailleur doit autoriser la sous-location en meublé touristique. Dans un logement social, elle est strictement interdite et expose à la résiliation du bail. Le détail, côté locataire et côté propriétaire, est dans notre article sur la [sous-location Airbnb](/blog/sous-location-airbnb-locataire).
 - **Boîtes à clés.** L'[arrêté du 24 janvier 2025](https://www.paris.fr/pages/boites-a-cles-interdites-sur-l-espace-public-ce-qu-il-faut-savoir-et-faire-29992) interdit de fixer une boîte à clés sur le mobilier urbain (potelets, barrières, arceaux vélo, panneaux…). Une boîte signalée reçoit un autocollant de retrait sous 15 jours ; passé ce délai, si le propriétaire ne s'est pas manifesté, elle est enlevée et détruite. Sur une partie privée, c'est au syndic qu'il faut s'adresser.
 
 Le détail des règles de copropriété issues de la loi du 19 novembre 2024 est dans notre point sur [ce que change la loi Le Meur](/blog/loi-le-meur-ce-qui-change).
