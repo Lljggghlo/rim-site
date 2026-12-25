@@ -1,51 +1,103 @@
 ---
-title: "Photos d'annonce Airbnb : les 15 vues à prévoir et les règles à respecter"
-seo_title: "Photos annonce Airbnb : 15 vues à prévoir | Rim Conciergerie"
-description: "Photos d'annonce Airbnb : les 15 vues à prévoir, les exigences d'Airbnb et de Booking.com, et les droits à obtenir d'un photographe avant de publier."
-date: 2026-12-25
-categorie: "Gestion"
-requete: "photos annonce Airbnb"
-image_source: "File:A stylish living area features a modern kitchen, comfortable seating, and large windows allowing ample natural ligh.jpg"
-image_alt: "Pièce de vie lumineuse avec cuisine ouverte, canapé, poutres en bois et grandes fenêtres"
-verifie: 2026-12-25
+title: 'Photos d''annonce Airbnb : les 15 vues à prévoir et les règles à respecter'
+seo_title: 'Photos annonce Airbnb : 15 vues à prévoir | Rim Conciergerie'
+description: >-
+  Photos d'annonce Airbnb : les 15 vues à prévoir, les exigences d'Airbnb et de
+  Booking.com, et les droits à obtenir d'un photographe avant de publier.
+date: 2026-12-25T00:00:00.000Z
+categorie: Gestion
+requete: photos annonce Airbnb
+image_source: >-
+  File:A stylish living area features a modern kitchen, comfortable seating, and
+  large windows allowing ample natural ligh.jpg
+image_alt: >-
+  Pièce de vie lumineuse avec cuisine ouverte, canapé, poutres en bois et
+  grandes fenêtres
+verifie: 2026-12-25T00:00:00.000Z
 essentiel:
-  - "Airbnb demande des photos d'au moins 1 024 × 683 pixels et en conseille 1 200 × 800 ; Booking.com exige au moins 10 photos de 2 048 × 1 080 pixels, en format paysage."
-  - "Sur Airbnb, les cinq premières photos s'affichent en tête de l'annonce et la première est la plus grande dans les résultats de recherche, où elle est recadrée en carré."
-  - "Une liste de 15 vues couvre un appartement courant : chaque pièce en plan large, les équipements recherchés, la salle de bains, les toilettes, l'entrée et l'extérieur."
-  - "Les photos du programme professionnel d'Airbnb sont réservées à un usage personnel et ne peuvent pas servir sur un autre site de location, Booking.com compris."
-  - "Si vous payez un photographe indépendant, faites-vous céder par écrit les droits pour chaque site où les photos paraîtront : le paiement seul ne suffit pas."
+  - >-
+    Airbnb demande des photos d'au moins 1 024 × 683 pixels et en conseille 1
+    200 × 800 ; Booking.com exige au moins 10 photos de 2 048 × 1 080 pixels, en
+    format paysage.
+  - >-
+    Sur Airbnb, les cinq premières photos s'affichent en tête de l'annonce et la
+    première est la plus grande dans les résultats de recherche, où elle est
+    recadrée en carré.
+  - >-
+    Une liste de 15 vues couvre un appartement courant : chaque pièce en plan
+    large, les équipements recherchés, la salle de bains, les toilettes,
+    l'entrée et l'extérieur.
+  - >-
+    Les photos du programme professionnel d'Airbnb sont réservées à un usage
+    personnel et ne peuvent pas servir sur un autre site de location,
+    Booking.com compris.
+  - >-
+    Si vous payez un photographe indépendant, faites-vous céder par écrit les
+    droits pour chaque site où les photos paraîtront : le paiement seul ne
+    suffit pas.
 sources:
-  - nom: "Airbnb, centre de ressources — Comment prendre de bonnes photos pour votre logement (mis à jour le 08/11/2024)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/how-to-take-great-photos-for-your-listing-687"
-  - nom: "Airbnb, centre d'aide — Créer une visite photo de votre logement"
-    url: "https://www.airbnb.fr/help/article/477"
-  - nom: "Airbnb, centre de ressources — Plus de contrôle dans la page Annonces (20/10/2026)"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/more-control-in-the-listings-tab-677"
-  - nom: "Airbnb — Programme de photographie professionnelle"
-    url: "https://www.airbnb.fr/professional_photography"
-  - nom: "Airbnb, centre d'aide — Enregistrer mes photos professionnelles"
-    url: "https://www.airbnb.fr/help/article/2568"
-  - nom: "Airbnb, centre de ressources — Comment réagir à un commentaire négatif"
-    url: "https://www.airbnb.fr/resources/hosting-homes/a/how-to-handle-a-bad-review-376"
-  - nom: "Airbnb, centre d'aide — Politique d'Airbnb en matière de contenu"
-    url: "https://www.airbnb.fr/help/article/546"
-  - nom: "Booking.com for Partners — Comprendre nos exigences vis-à-vis des photos de votre établissement"
-    url: "https://partner.booking.com/fr/aide/page-etablissement/infos-generales/comprendre-nos-exigences-vis-%C3%A0-vis-des-photos-de-votre"
-  - nom: "Légifrance — Code de la propriété intellectuelle, article L111-1"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042814694"
-  - nom: "Légifrance — Code de la propriété intellectuelle, article L112-2"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278875"
-  - nom: "Légifrance — Code de la propriété intellectuelle, article L122-1"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278903"
-  - nom: "Légifrance — Code de la propriété intellectuelle, article L131-3"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278958"
+  - nom: >-
+      Airbnb, centre de ressources — Comment prendre de bonnes photos pour votre
+      logement (mis à jour le 08/11/2024)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/how-to-take-great-photos-for-your-listing-687
+  - nom: 'Airbnb, centre d''aide — Créer une visite photo de votre logement'
+    url: 'https://www.airbnb.fr/help/article/477'
+  - nom: >-
+      Airbnb, centre de ressources — Plus de contrôle dans la page Annonces
+      (20/10/2026)
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/more-control-in-the-listings-tab-677
+  - nom: Airbnb — Programme de photographie professionnelle
+    url: 'https://www.airbnb.fr/professional_photography'
+  - nom: 'Airbnb, centre d''aide — Enregistrer mes photos professionnelles'
+    url: 'https://www.airbnb.fr/help/article/2568'
+  - nom: 'Airbnb, centre de ressources — Comment réagir à un commentaire négatif'
+    url: >-
+      https://www.airbnb.fr/resources/hosting-homes/a/how-to-handle-a-bad-review-376
+  - nom: 'Airbnb, centre d''aide — Politique d''Airbnb en matière de contenu'
+    url: 'https://www.airbnb.fr/help/article/546'
+  - nom: >-
+      Booking.com for Partners — Comprendre nos exigences vis-à-vis des photos
+      de votre établissement
+    url: >-
+      https://partner.booking.com/fr/aide/page-etablissement/infos-generales/comprendre-nos-exigences-vis-%C3%A0-vis-des-photos-de-votre
+  - nom: 'Légifrance — Code de la propriété intellectuelle, article L111-1'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042814694'
+  - nom: 'Légifrance — Code de la propriété intellectuelle, article L112-2'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278875'
+  - nom: 'Légifrance — Code de la propriété intellectuelle, article L122-1'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278903'
+  - nom: 'Légifrance — Code de la propriété intellectuelle, article L131-3'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006278958'
 faq:
-  - q: "Combien de photos mettre sur une annonce Airbnb ?"
-    a: "Les pages d'Airbnb consultées ne fixent pas de nombre. Elles demandent de photographier chaque pièce et chaque espace accessible sous plusieurs angles, avec au moins une photo par pièce pour qu'elle apparaisse dans la visite photo. À titre de repère, le programme professionnel d'Airbnb livre de 15 à 25 photos selon la taille du logement, et Booking.com en exige au moins 10."
-  - q: "Peut-on prendre les photos de son annonce avec un téléphone ?"
-    a: "Oui. Airbnb indique que la plupart des appareils, y compris celui d'un smartphone, prennent de très bonnes photos d'un logement, à condition de couper le flash, de tenir l'appareil à l'horizontale et de vérifier la résolution. Booking.com accepte aussi un smartphone doté d'une bonne caméra, avec des photos d'au moins 2 048 × 1 080 pixels."
-  - q: "Combien de temps faut-il pour qu'une nouvelle photo de couverture apparaisse ?"
-    a: "Selon le centre d'aide d'Airbnb, un changement de photo de couverture peut prendre jusqu'à 30 minutes pour s'afficher. La photo se choisit dans l'outil de modification d'annonce, rubrique Visite photo, puis Toutes les photos, avec le bouton « Choisir comme photo de couverture ». Vérifiez ensuite le rendu dans les résultats de recherche, où l'image est recadrée en carré."
+  - q: Combien de photos mettre sur une annonce Airbnb ?
+    a: >-
+      Les pages d'Airbnb consultées ne fixent pas de nombre. Elles demandent de
+      photographier chaque pièce et chaque espace accessible sous plusieurs
+      angles, avec au moins une photo par pièce pour qu'elle apparaisse dans la
+      visite photo. À titre de repère, le programme professionnel d'Airbnb livre
+      de 15 à 25 photos selon la taille du logement, et Booking.com en exige au
+      moins 10.
+  - q: Peut-on prendre les photos de son annonce avec un téléphone ?
+    a: >-
+      Oui. Airbnb indique que la plupart des appareils, y compris celui d'un
+      smartphone, prennent de très bonnes photos d'un logement, à condition de
+      couper le flash, de tenir l'appareil à l'horizontale et de vérifier la
+      résolution. Booking.com accepte aussi un smartphone doté d'une bonne
+      caméra, avec des photos d'au moins 2 048 × 1 080 pixels.
+  - q: >-
+      Combien de temps faut-il pour qu'une nouvelle photo de couverture
+      apparaisse ?
+    a: >-
+      Selon le centre d'aide d'Airbnb, un changement de photo de couverture peut
+      prendre jusqu'à 30 minutes pour s'afficher. La photo se choisit dans
+      l'outil de modification d'annonce, rubrique Visite photo, puis Toutes les
+      photos, avec le bouton « Choisir comme photo de couverture ». Vérifiez
+      ensuite le rendu dans les résultats de recherche, où l'image est recadrée
+      en carré.
+image: /images/blog/photos-annonce-airbnb-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Les photos d'une annonce Airbnb décident souvent si un voyageur ouvre votre annonce ou passe à la suivante. Ce guide donne la liste des 15 vues à prévoir pour un appartement, les exigences techniques d'Airbnb et de Booking.com relevées sur leurs pages officielles, l'ordre des cinq premières photos, ce qu'il ne faut pas montrer, et les droits à obtenir d'un photographe avant de publier.
 
