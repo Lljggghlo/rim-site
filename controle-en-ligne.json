@@ -1,11 +1,11 @@
 {
- "date": "2026-12-25T05:39:45.538Z",
+ "date": "2026-12-25T05:44:44.699Z",
  "ok": true,
  "pages_controlees": 69,
  "articles_en_ligne": 23,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/photos-annonce-airbnb",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 9,
   "reponse": 200
