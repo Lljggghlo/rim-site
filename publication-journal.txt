@@ -1,27 +1,32 @@
-0 image(s) préparée(s).
+✔ Couverture photos-annonce-airbnb : File:A stylish living area features a modern kitchen, comfortable seating, and large windows allowing ample natural ligh.jpg (CC BY 2.0, 75 ko)
+1 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 72 pages HTML, 68 dans le sitemap (2026-12-23).
-  Articles publiés : 22 · programmés : 0
+✔ Site généré dans dist/ : 73 pages HTML, 69 dans le sitemap (2026-12-25).
+  Articles publiés : 23 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 4
-Aucun article à contrôler.
+⚠ 1 point(s) à vérifier :
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 6 page(s) modifiée(s), dont /, /blog, /blog/theme/gestion
+✔ demarches-mettre-logement-airbnb — 2035 mots, 8 parties, 18 liens internes, 9 sources (9 officielles)
+✔ eviter-vacance-locative-airbnb — 1911 mots, 8 parties, 8 liens internes, 10 sources (2 officielles)
+✔ photos-annonce-airbnb — 2092 mots, 7 parties, 7 liens internes, 12 sources (4 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 72 pages HTML, 68 dans le sitemap (2026-12-23).
-  Articles publiés : 22 · programmés : 0
+✔ Site généré dans dist/ : 73 pages HTML, 69 dans le sitemap (2026-12-25).
+  Articles publiés : 23 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 4
 {
- "date": "2026-12-23T05:50:38.631Z",
+ "date": "2026-12-25T05:39:45.538Z",
  "ok": true,
- "pages_controlees": 68,
- "articles_en_ligne": 22,
+ "pages_controlees": 69,
+ "articles_en_ligne": 23,
  "jours_depuis_dernier_article": -1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "article_attendu": "/blog/photos-annonce-airbnb",
+ "article_en_ligne": true,
  "indexnow": {
   "envoyees": 9,
   "reponse": 200
