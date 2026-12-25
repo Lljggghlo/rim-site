@@ -105,12 +105,13 @@ faq:
       peut entraîner des frais ou d'autres conséquences selon Airbnb.
 image: /images/blog/eviter-vacance-locative-airbnb-1200.webp
 image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
+modif: 2026-12-25
 ---
 Votre calendrier Airbnb reste vide de novembre à mars et vous pensez baisser le prix. Avant, vérifiez huit réglages : ils décident en partie si votre logement apparaît quand un voyageur cherche des dates. Pour éviter la vacance locative sur Airbnb, la baisse de prix vient en dernier. Voici chaque réglage, les options exactes proposées par Airbnb et Booking.com, et la limite à connaître si vous louez votre résidence principale.
 
 ## Dates vues ou dates ignorées : le diagnostic à faire d'abord
 
-Un calendrier vide a deux causes possibles. Soit l'annonce n'apparaît pas dans les recherches pour vos dates, et ce sont les réglages qui la cachent. Soit elle apparaît, est consultée, mais personne ne réserve, et c'est le prix, les photos ou les conditions qui ne convainquent pas. Le remède n'est pas le même.
+Un calendrier vide a deux causes possibles. Soit l'annonce n'apparaît pas dans les recherches pour vos dates, et ce sont les réglages qui la cachent. Soit elle apparaît, est consultée, mais personne ne réserve, et c'est le prix, les [photos de l'annonce](/blog/photos-annonce-airbnb) ou les conditions qui ne convainquent pas. Le remède n'est pas le même.
 
 Pour le second cas, Airbnb propose une comparaison dans l'onglet Tarification : sélectionnez une période de 31 jours au plus, puis « Afficher les annonces similaires ». Une carte montre le prix moyen des logements comparables proches, en distinguant ceux qui sont réservés et ceux qui ne le sont pas, d'après le [centre de ressources d'Airbnb consacré à la basse saison](https://www.airbnb.fr/resources/hosting-homes/a/six-ways-to-prepare-for-low-season-700).
 

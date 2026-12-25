@@ -266,7 +266,7 @@
    "categorie": "Fiscalité",
    "intention": "information",
    "angle": "Ce que recouvre le statut de loueur en meublé non professionnel pour un meublé de tourisme, seuils LMNP/LMP, micro-BIC ou réel : uniquement depuis impots.gouv.fr, BOFiP et Service-Public. Renvoi vers un expert-comptable pour le choix.",
-   "note": "170 + 1 300 (statut LMNP) recherches par mois. Passé le 16/12/2026 : budget 2027 (réforme de l'amortissement des meublés non professionnels) non définitif au dernier point de veille du 13/12, et fort recoupement avec /blog/fiscalite-airbnb-micro-bic-reel ; à reprendre après promulgation de la loi de finances, avec un angle LMNP/LMP distinct. Veille du 20/12/2026 : loi de finances pour 2027 adoptée définitivement le 18/12 (article 7 : amortissement plafonné à 2,5 % et 10 000 €, 1,5 % et 5 000 € pour un meublé de tourisme), pas encore publiée au JO : attendre la publication. Rédaction du 21/12/2026 : aucune publication au Journal officiel trouvée ; sujet laissé de côté.",
+   "note": "170 + 1 300 (statut LMNP) recherches par mois. Passé le 16/12/2026 : budget 2027 (réforme de l'amortissement des meublés non professionnels) non définitif au dernier point de veille du 13/12, et fort recoupement avec /blog/fiscalite-airbnb-micro-bic-reel ; à reprendre après promulgation de la loi de finances, avec un angle LMNP/LMP distinct. Veille du 20/12/2026 : loi de finances pour 2027 adoptée définitivement le 18/12 (article 7 : amortissement plafonné à 2,5 % et 10 000 €, 1,5 % et 5 000 € pour un meublé de tourisme), pas encore publiée au JO : attendre la publication. Rédaction du 21/12/2026 : aucune publication au Journal officiel trouvée ; sujet laissé de côté. Rédaction du 25/12/2026 : aucune publication de la loi de finances pour 2027 au Journal officiel trouvée ; sujet laissé de côté.",
    "priorite": 2,
    "statut": "a_faire",
    "slug": null,
@@ -357,9 +357,9 @@
    "intention": "information",
    "priorite": 2,
    "angle": "Ordre des photos, lumière, pièces, détails utiles (bureau, parking). Shooting professionnel ou non.",
-   "statut": "a_faire",
-   "slug": null,
-   "publie_le": null,
+   "statut": "publie",
+   "slug": "photos-annonce-airbnb",
+   "publie_le": "2026-12-25",
    "volume": 170
   },
   {

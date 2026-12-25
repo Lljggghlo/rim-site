@@ -10,7 +10,7 @@ requete: démarches avant de mettre son logement sur Airbnb
 image_source: 'File:Immeuble_haussmannien_à_Paris_(52169315349).jpg'
 image_alt: 'Façade en pierre d''un immeuble haussmannien à Paris, avec ses balcons'
 verifie: 2026-11-15T00:00:00.000Z
-modif: 2026-12-23
+modif: 2026-12-25
 essentiel:
   - >-
     Tout part d'une question : le logement est-il votre résidence principale
@@ -196,7 +196,7 @@ Le règlement intérieur de l'annonce compte aussi : pour les réservations fait
 
 ## La liste, dans l'ordre
 
-Reprenez ces sept points dans cet ordre : chacun conditionne le suivant. Tant que la copropriété ou la mairie n'a pas répondu, inutile d'acheter des meubles ou de commander des photos.
+Reprenez ces sept points dans cet ordre : chacun conditionne le suivant. Tant que la copropriété ou la mairie n'a pas répondu, inutile d'acheter des meubles ou de commander les [photos de l'annonce Airbnb](/blog/photos-annonce-airbnb).
 
 1. Qualifier le logement : résidence principale ou non.
 2. Lire le règlement de copropriété ; obtenir l'accord du propriétaire si vous êtes locataire.
