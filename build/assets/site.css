@@ -1653,3 +1653,4 @@ svg.ab,.score-s,.proof svg,.btn-ab svg{flex:none;overflow:visible}
 .est-guides{margin-top:14px;line-height:1.7}
 /* 4 témoignages : une seule rangée de 4 sur grand écran */
 @media (min-width:1000px){.vtgrid:has(> .vt:nth-child(4):last-child){grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.vtgrid:has(> .vt:nth-child(4):last-child) .vt-meta strong{font-size:19px}}
+@media (min-width:1000px){.vtgrid:has(> .vt:nth-child(5):last-child){grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}.vtgrid:has(> .vt:nth-child(5):last-child) .vt-meta strong{font-size:17px}}
