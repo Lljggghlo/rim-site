@@ -73,3 +73,15 @@ Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. À corriger :
 | /blog/eviter-vacance-locative-airbnb | 99 | 100 | 2.19 | 0 | 0 | 219 |
 
 Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page hors seuil.
+
+## Vitesse du site sur téléphone (Lighthouse, 2026-12-27)
+
+| Page | Performance | SEO | LCP (s) | CLS | Blocage (ms) | Poids (ko) |
+|---|---|---|---|---|---|---|
+| / | 90 | 100 | 1.84 | 0 | 377 | 326 |
+| /gestion-airbnb-booking | 100 | 100 | 1.64 | 0 | 4 | 163 |
+| /conciergerie-airbnb-versailles | 99 | 100 | 2.18 | 0 | 0 | 256 |
+| /estimation | 100 | 100 | 1.51 | 0.002 | 0 | 153 |
+| /blog/photos-annonce-airbnb | 98 | 100 | 2.19 | 0 | 0 | 240 |
+
+Seuils de Google : LCP inférieur à 2,5 s, CLS inférieur à 0,1. Aucune page hors seuil.
