@@ -1,5 +1,5 @@
 {
- "date": "2026-12-27T13:58:27.547Z",
+ "date": "2026-12-27T15:44:59.022Z",
  "ok": true,
  "pages_controlees": 69,
  "articles_en_ligne": 23,
@@ -7,7 +7,7 @@
  "article_attendu": null,
  "article_en_ligne": null,
  "indexnow": {
-  "envoyees": 7,
+  "envoyees": 8,
   "reponse": 200
  },
  "erreurs": [],
