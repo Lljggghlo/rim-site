@@ -1,0 +1,344 @@
+{
+ "date": "2026-12-27",
+ "source": "Search Console : NON RELEVÉE (Windsor.ai : « No searchconsole accounts are configured » ; get_connectors ne montre que la fiche Google, aucune propriété Search Console sélectionnée, troisième semaine). Visites par Vercel Web Analytics du 20/12 au 26/12 inclus (production).",
+ "totaux": null,
+ "comparaison": "Pas de chiffres Search Console pour la troisième semaine de suite : dernier relevé le 06/12 (100 clics, 6 195 impressions, position 13,0, 54 pages). Visites Vercel : 179 vues pour 92 visiteurs (320 vues la semaine précédente, gonflées par l'accueil et /blog/reglementation-airbnb-paris), dont 38 vues et 29 visiteurs depuis Google (28 et 22) ; 0 demande d'estimation (/merci), troisième semaine de suite ; /estimation : 15 vues, 13 visiteurs (15).",
+ "pages": [],
+ "pages_a_pousser": [],
+ "titres_a_retravailler": [
+  {
+   "page": "/blog/numero-enregistrement-meuble-de-tourisme-2026",
+   "raison": "Repris du relevé du 06/12 (929 impressions, 2 clics, position 8,7). Réécriture possible depuis le 20/12/2026, mais seulement sur des chiffres Search Console frais : reportée faute de données."
+  },
+  {
+   "page": "/blog/loi-le-meur-ce-qui-change",
+   "raison": "Repris du relevé du 06/12 (108 impressions, 0 clic, position 8,9). Retouche possible à partir du 28/12/2026, sur des chiffres frais seulement."
+  }
+ ],
+ "actions_de_la_semaine": [
+  "Veille : Conseil constitutionnel saisi le 21/12/2026 de la loi de finances pour 2027 (2026-919 DC, dossier du Sénat mis à jour le 27/12) ; partie « Budget 2027 » de /blog/fiscalite-airbnb-micro-bic-reel mise à jour (décision non rendue, loi non publiée au JO au 27/12).",
+  "Aucune décision de titre ni de maillage prise sur les chiffres : Search Console indisponible (Windsor.ai).",
+  "Liens externes des dix articles les plus anciens vérifiés (voir journal)."
+ ],
+ "constats": [
+  "Windsor.ai : la propriété Search Console n'est toujours pas sélectionnée (seule la fiche Google « Rim Conciergerie » reste reliée). Seul Nassim peut la resélectionner (https://www.rimconciergerie.fr/ uniquement, plan gratuit).",
+  "Semaine de Noël : 179 vues, moins que la semaine précédente (320), mais les entrées depuis Google montent à 38 vues et 29 visiteurs (28 et 22), le plus haut niveau depuis la semaine du 22/11 au 28/11 (32 visiteurs).",
+  "Pages d'entrée depuis Google : accueil (15 vues, 11 visiteurs), /blog/caution-airbnb-empreinte-bancaire (6 vues, 4 visiteurs, troisième semaine dans le trio de tête), /conciergerie-airbnb-massy (4 vues, 3 visiteurs, nouvelle), /conciergerie-airbnb-guyancourt (3).",
+  "/tarifs : 11 vues, 9 visiteurs (4 et 4) ; /services : 11 vues (7).",
+  "Autres provenances : l.instagram.com (4 vues, 3 visiteurs), bing.com (1), ecosia.org (1), chatgpt.com (1, troisième semaine avec au moins une visite).",
+  "Aucune demande d'estimation (/merci) du 20/12 au 26/12, troisième semaine sans demande, alors que /estimation reçoit 15 vues et 13 visiteurs : le formulaire doit être testé à la main (envoi puis arrivée sur /merci).",
+  "Lighthouse du 20/12 (dernière mesure) : toutes les pages mesurées sous les seuils (LCP de 1,21 s à 2,19 s, CLS au plus 0,002) ; accueil à 1,95 s (2,56 s le 13/12), temps de blocage 493 ms."
+ ],
+ "idees_de_sujets": [],
+ "visites": {
+  "periode": "2026-12-20 → 2026-12-26 inclus (7 jours, Vercel Web Analytics, production)",
+  "total_vues": 179,
+  "total_visiteurs": 92,
+  "vues_par_page": [
+   {
+    "page": "/",
+    "vues": 66,
+    "visiteurs": 40
+   },
+   {
+    "page": "/estimation",
+    "vues": 15,
+    "visiteurs": 13
+   },
+   {
+    "page": "/tarifs",
+    "vues": 11,
+    "visiteurs": 9
+   },
+   {
+    "page": "/services",
+    "vues": 11,
+    "visiteurs": 7
+   },
+   {
+    "page": "/conciergerie-airbnb-guyancourt",
+    "vues": 7,
+    "visiteurs": 7
+   },
+   {
+    "page": "/qui-sommes-nous",
+    "vues": 7,
+    "visiteurs": 6
+   },
+   {
+    "page": "/blog/caution-airbnb-empreinte-bancaire",
+    "vues": 7,
+    "visiteurs": 5
+   },
+   {
+    "page": "/blog",
+    "vues": 7,
+    "visiteurs": 3
+   },
+   {
+    "page": "/avis",
+    "vues": 5,
+    "visiteurs": 4
+   },
+   {
+    "page": "/conciergerie-airbnb-massy",
+    "vues": 5,
+    "visiteurs": 3
+   },
+   {
+    "page": "/blog/taxe-de-sejour-airbnb",
+    "vues": 4,
+    "visiteurs": 4
+   },
+   {
+    "page": "/blog/serrure-connectee-airbnb-boite-a-cles",
+    "vues": 3,
+    "visiteurs": 3
+   },
+   {
+    "page": "/blog/conciergerie-airbnb-ou-gerer-seul",
+    "vues": 3,
+    "visiteurs": 2
+   },
+   {
+    "page": "/blog/changement-usage-yvelines-hauts-de-seine",
+    "vues": 2,
+    "visiteurs": 2
+   },
+   {
+    "page": "/blog/theme/gestion",
+    "vues": 2,
+    "visiteurs": 2
+   },
+   {
+    "page": "/conciergerie-airbnb-paris",
+    "vues": 2,
+    "visiteurs": 2
+   },
+   {
+    "page": "/blog/airbnb-ou-location-longue-duree",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/calculer-rentabilite-location-courte-duree",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/choisir-conciergerie-airbnb",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/eviter-vacance-locative-airbnb",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/menage-airbnb-organisation-frais",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/numero-enregistrement-meuble-de-tourisme-2026",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/photos-annonce-airbnb",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/blog/sous-location-airbnb-locataire",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-boulogne-billancourt",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-clamart",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-essonne",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-hauts-de-seine",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-issy-les-moulineaux",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-montrouge",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-orly",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-palaiseau",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-seine-saint-denis",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-versailles",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/conciergerie-airbnb-yvelines",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/confidentialite",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/cookies",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "page": "/gestion-airbnb-booking",
+    "vues": 1,
+    "visiteurs": 1
+   }
+  ],
+  "provenances": [
+   {
+    "source": "accès direct ou non renseigné",
+    "vues": 134,
+    "visiteurs": 68
+   },
+   {
+    "source": "google.com",
+    "vues": 38,
+    "visiteurs": 29
+   },
+   {
+    "source": "l.instagram.com",
+    "vues": 4,
+    "visiteurs": 3
+   },
+   {
+    "source": "bing.com",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "source": "chatgpt.com",
+    "vues": 1,
+    "visiteurs": 1
+   },
+   {
+    "source": "ecosia.org",
+    "vues": 1,
+    "visiteurs": 1
+   }
+  ],
+  "entrees_google": {
+   "filtre": "referrerHostname eq 'google.com' (seul nom d'hôte Google présent cette semaine ; www.google.com : 0)",
+   "vues": 38,
+   "visiteurs": 29,
+   "pages": [
+    {
+     "page": "/",
+     "vues": 15,
+     "visiteurs": 11
+    },
+    {
+     "page": "/blog/caution-airbnb-empreinte-bancaire",
+     "vues": 6,
+     "visiteurs": 4
+    },
+    {
+     "page": "/conciergerie-airbnb-massy",
+     "vues": 4,
+     "visiteurs": 3
+    },
+    {
+     "page": "/conciergerie-airbnb-guyancourt",
+     "vues": 3,
+     "visiteurs": 3
+    },
+    {
+     "page": "/blog/changement-usage-yvelines-hauts-de-seine",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/blog/serrure-connectee-airbnb-boite-a-cles",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/blog/taxe-de-sejour-airbnb",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-essonne",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-hauts-de-seine",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-orly",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-palaiseau",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-seine-saint-denis",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/conciergerie-airbnb-yvelines",
+     "vues": 1,
+     "visiteurs": 1
+    },
+    {
+     "page": "/qui-sommes-nous",
+     "vues": 1,
+     "visiteurs": 1
+    }
+   ]
+  },
+  "demandes_estimation": {
+   "page": "/merci",
+   "vues": 0,
+   "visiteurs": 0
+  }
+ }
+}
