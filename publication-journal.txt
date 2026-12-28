@@ -1,4 +1,4 @@
-✔ Couverture location-courte-duree-val-d-europe : File:Coupvray (77), église 1.jpg (CC BY-SA 4.0, 140 ko)
+✔ Couverture location-courte-duree-val-d-europe : File:Château de Chessy77.jpg (CC BY-SA 4.0, 130 ko)
 1 image(s) préparée(s).
 
 > build
@@ -8,10 +8,8 @@
   Articles publiés : 24 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
 ⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 6 page(s) modifiée(s), dont /, /conciergerie-airbnb-chessy, /blog
-✔ changement-usage-ile-de-france-communes — 1931 mots, 7 parties, 11 liens internes, 14 sources (7 officielles)
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /conciergerie-airbnb-chessy, /blog
 ✔ location-courte-duree-val-d-europe — 2504 mots, 7 parties, 8 liens internes, 11 sources (6 officielles)
-✔ taxe-de-sejour-airbnb — 2492 mots, 8 parties, 9 liens internes, 14 sources (13 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -20,13 +18,13 @@
   Articles publiés : 24 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
 {
- "date": "2026-12-28T05:45:40.109Z",
+ "date": "2026-12-28T05:53:00.248Z",
  "ok": true,
  "pages_controlees": 70,
  "articles_en_ligne": 24,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/location-courte-duree-val-d-europe",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 8,
   "reponse": 200
