@@ -126,6 +126,7 @@ faq:
       sur son site ou sur celui de la DGFiP.
 image: /images/blog/taxe-de-sejour-airbnb-1200.webp
 image_credit: 'www.Pixel.la Free Stock Photos, CC0, via Wikimedia Commons'
+modif: 2026-12-28
 ---
 La taxe de séjour Airbnb inquiète souvent les propriétaires qui se lancent : faut-il la payer, la déclarer, la reverser ? La réponse courte : elle est payée par le voyageur, et Airbnb la collecte à votre place. Mais en Île-de-France, son montant dépend de trois taxes additionnelles, du classement du logement et de votre commune. Voici comment elle se calcule, qui fait quoi selon le canal de réservation, et ce que votre collectivité peut encore vous demander.
 
@@ -221,6 +222,8 @@ Trois exemples franciliens, relevés le 04/12/2026 :
 | Saint-Quentin-en-Yvelines, dont Guyancourt | 2 %, plafonné à 2,50 € selon la page de l'agglomération, sans part départementale dans son calcul | Télédéclaration et télépaiement sur la plateforme de l'agglomération |
 
 La [page de Saint-Quentin-en-Yvelines](https://saint-quentin-en-yvelines.fr/vivre-ici/logement-et-urbanisme/trouver-un-logement/taxe-de-sejour/) annonce bien la taxe de 200 % depuis le 1er janvier 2024, mais son mode de calcul et son plafond de 2,88 € par personne et par nuit ne comptent que la taxe additionnelle de 15 %. Si votre logement est à [Guyancourt](/conciergerie-airbnb-guyancourt) ou ailleurs dans l'agglomération, demandez au service de la taxe de séjour le montant total à jour.
+
+Pour un logement en Seine-et-Marne, notre guide de la [location courte durée au Val d'Europe](/blog/location-courte-duree-val-d-europe) reprend le barème 2026 de Val d'Europe Agglomération, avec un exemple de calcul pour une famille.
 
 Pour toute autre commune, le site de la DGFiP [taxesejour.impots.gouv.fr](https://taxesejour.impots.gouv.fr/FR/) donne le tarif voté par commune ; il rappelle que la taxe de 200 % s'y ajoute en Île-de-France.
 

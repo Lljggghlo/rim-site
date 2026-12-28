@@ -122,6 +122,7 @@ faq:
       de copropriété.
 image: /images/blog/changement-usage-ile-de-france-communes-1200.webp
 image_credit: 'Jebulon, CC0, via Wikimedia Commons'
+modif: 2026-12-28
 ---
 Vous voulez louer en courte durée un logement qui n'est pas votre résidence principale, ailleurs qu'à Paris ? La première question est celle du changement d'usage. En Île-de-France, la réponse dépend désormais de votre commune et de son intercommunalité, pas du département. Nous avons lu ce que publient les collectivités de petite et de grande couronne : voici ce qu'elles exigent, qui décide et comment vérifier votre cas.
 
@@ -173,6 +174,8 @@ La [fiche de la Ville de Vincennes](https://www.vincennes.fr/sites/default/files
 ### Seine-et-Marne : le Val d'Europe
 
 Val d'Europe Agglomération a voté le 14 décembre 2023 un règlement par commune. Le [tribunal administratif de Melun](https://melun.tribunal-administratif.fr/Media/mediatheque-ta-melun/documents/2024/juin/communique-de-presse-locations-courte-duree-val-d-europe) a refusé de le suspendre le 19 juin 2024. À Chessy et à Serris, un zonage impose aussi une compensation aux sociétés dans certains quartiers depuis le 1er décembre 2024.
+
+Le détail commune par commune, l'ordre des démarches sur DéclaLoc' et le barème de la taxe de séjour sont dans notre guide de la [location courte durée au Val d'Europe](/blog/location-courte-duree-val-d-europe).
 
 ## Ce qui change d'un règlement à l'autre
 
