@@ -10,8 +10,8 @@ date: 2026-12-28T00:00:00.000Z
 categorie: Villes
 requete: location courte durée Val d'Europe
 ville: chessy
-image_source: 'File:Coupvray (77), église 1.jpg'
-image_alt: 'Approche de l''église Saint-Pierre de Coupvray par le sud, avec son clocher'
+image_source: 'File:Château de Chessy77.jpg'
+image_alt: 'Le château de Chessy, siège de Val d''Europe Agglomération, en Seine-et-Marne'
 verifie: 2026-12-28T00:00:00.000Z
 essentiel:
   - >-
@@ -104,8 +104,6 @@ faq:
       lui-même dès que la location dépasse 120 jours dans la résidence
       principale du locataire. Le type de bail peut ajouter des limites. Dans un
       logement social, c'est interdit en toutes circonstances.
-image: /images/blog/location-courte-duree-val-d-europe-1200.webp
-image_credit: 'Pierre Poschadel, CC BY-SA 4.0, via Wikimedia Commons'
 ---
 La location courte durée au Val d'Europe est possible, mais elle suit un règlement précis, voté par Val d'Europe Agglomération et appliqué dans ses dix communes depuis juin 2024. Tout dépend de deux questions : le logement est-il votre résidence principale, et le louez-vous en nom propre ou par une société ? Nous avons relu aujourd'hui les règlements, la foire aux questions republiée le 17 décembre 2026, le barème de la taxe de séjour et le Code. Voici ce qui s'applique, commune par commune, et dans quel ordre agir.
 
