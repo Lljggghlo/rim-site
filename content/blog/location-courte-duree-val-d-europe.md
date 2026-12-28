@@ -1,52 +1,111 @@
 ---
-title: "Location courte durée au Val d'Europe : règles par commune, démarches et taxe de séjour"
-seo_title: "Location courte durée Val d'Europe | Rim Conciergerie"
-description: "Location courte durée au Val d'Europe : règles des dix communes, Chessy et Serris, DéclaLoc', taxe de séjour 2026 et vacances. Vérifié à la source."
-date: 2026-12-28
-categorie: "Villes"
-requete: "location courte durée Val d'Europe"
+title: >-
+  Location courte durée au Val d'Europe : règles par commune, démarches et taxe
+  de séjour
+seo_title: Location courte durée Val d'Europe | Rim Conciergerie
+description: >-
+  Location courte durée au Val d'Europe : règles des dix communes, Chessy et
+  Serris, DéclaLoc', taxe de séjour 2026 et vacances. Vérifié à la source.
+date: 2026-12-28T00:00:00.000Z
+categorie: Villes
+requete: location courte durée Val d'Europe
 ville: chessy
-image_source: "File:Coupvray (77), église 1.jpg"
-image_alt: "Approche de l'église Saint-Pierre de Coupvray par le sud, avec son clocher"
-verifie: 2026-12-28
+image_source: 'File:Coupvray (77), église 1.jpg'
+image_alt: 'Approche de l''église Saint-Pierre de Coupvray par le sud, avec son clocher'
+verifie: 2026-12-28T00:00:00.000Z
 essentiel:
-  - "Les dix communes de Val d'Europe Agglomération appliquent un règlement de changement d'usage : un logement qui n'est pas votre résidence principale ne se loue pas en courte durée sans autorisation."
-  - "Pour un particulier, l'autorisation vaut un an, se redemande chaque année et se limite à un meublé par personne et par commune."
-  - "À Chessy et à Serris, une société paie une compensation dans le centre urbain, les Studios et Congrès et le Pré de Claye ; ailleurs dans ces deux communes, un meublé par société."
-  - "Tout passe par DéclaLoc' : numéro d'enregistrement immédiat, réponse à la demande d'autorisation en deux mois au plus, et le silence vaut accord selon l'agglomération."
-  - "La taxe de séjour est au réel : 5 % du prix par personne et par nuit pour un meublé non classé, majoré de 225 % de taxes additionnelles ; les mineurs ne la paient pas."
+  - >-
+    Les dix communes de Val d'Europe Agglomération appliquent un règlement de
+    changement d'usage : un logement qui n'est pas votre résidence principale ne
+    se loue pas en courte durée sans autorisation.
+  - >-
+    Pour un particulier, l'autorisation vaut un an, se redemande chaque année et
+    se limite à un meublé par personne et par commune.
+  - >-
+    À Chessy et à Serris, une société paie une compensation dans le centre
+    urbain, les Studios et Congrès et le Pré de Claye ; ailleurs dans ces deux
+    communes, un meublé par société.
+  - >-
+    Tout passe par DéclaLoc' : numéro d'enregistrement immédiat, réponse à la
+    demande d'autorisation en deux mois au plus, et le silence vaut accord selon
+    l'agglomération.
+  - >-
+    La taxe de séjour est au réel : 5 % du prix par personne et par nuit pour un
+    meublé non classé, majoré de 225 % de taxes additionnelles ; les mineurs ne
+    la paient pas.
 sources:
-  - nom: "Val d'Europe Agglomération — Foire aux questions sur les meublés de tourisme (publiée le 17/12/2026)"
-    url: "https://www.valdeuropeagglo.fr/foire-aux-questions-2/"
-  - nom: "Val d'Europe Agglomération — Règlementation des meublés de tourisme et règlements des dix communes"
-    url: "https://www.valdeuropeagglo.fr/reglementation-des-meubles-de-tourisme-a-val-deurope/"
-  - nom: "Commune de Chessy — Les meublés de tourisme"
-    url: "https://www.chessy77.fr/tourisme-et-loisirs/les-meubles-de-tourisme/"
-  - nom: "Val d'Europe Agglomération — Plateforme de la taxe de séjour (modalités 2027)"
-    url: "https://valdeurope.taxesejour.fr/"
-  - nom: "Val d'Europe Agglomération — Barème de la taxe de séjour applicable au 1er janvier 2026"
-    url: "https://valdeurope.taxesejour.fr/portail/document/27794331/download"
-  - nom: "Légifrance — Code du tourisme, article L324-1-1 (en vigueur depuis le 20 mai 2026)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L651-2"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623451"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-10 (DPE)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427"
-  - nom: "Service-Public.fr — Faire de sa résidence secondaire une location de vacances (vérifié le 21/05/2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2043"
-  - nom: "Service-Public.fr — Fiche individuelle de police pour un touriste étranger"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F33458"
-  - nom: "Ministère de l'Éducation nationale — Calendrier scolaire 2026-2027"
-    url: "https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148"
+  - nom: >-
+      Val d'Europe Agglomération — Foire aux questions sur les meublés de
+      tourisme (publiée le 17/12/2026)
+    url: 'https://www.valdeuropeagglo.fr/foire-aux-questions-2/'
+  - nom: >-
+      Val d'Europe Agglomération — Règlementation des meublés de tourisme et
+      règlements des dix communes
+    url: >-
+      https://www.valdeuropeagglo.fr/reglementation-des-meubles-de-tourisme-a-val-deurope/
+  - nom: Commune de Chessy — Les meublés de tourisme
+    url: 'https://www.chessy77.fr/tourisme-et-loisirs/les-meubles-de-tourisme/'
+  - nom: >-
+      Val d'Europe Agglomération — Plateforme de la taxe de séjour (modalités
+      2027)
+    url: 'https://valdeurope.taxesejour.fr/'
+  - nom: >-
+      Val d'Europe Agglomération — Barème de la taxe de séjour applicable au 1er
+      janvier 2026
+    url: 'https://valdeurope.taxesejour.fr/portail/document/27794331/download'
+  - nom: >-
+      Légifrance — Code du tourisme, article L324-1-1 (en vigueur depuis le 20
+      mai 2026)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623378'
+  - nom: 'Légifrance — Code de la construction et de l''habitation, article L651-2'
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623451'
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, article L631-10
+      (DPE)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence secondaire une location de
+      vacances (vérifié le 21/05/2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2043'
+  - nom: Service-Public.fr — Fiche individuelle de police pour un touriste étranger
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F33458'
+  - nom: Ministère de l'Éducation nationale — Calendrier scolaire 2026-2027
+    url: >-
+      https://www.education.gouv.fr/calendrier-scolaire-toutes-les-dates-des-cours-et-des-vacances-100148
 faq:
-  - q: "Peut-on louer son appartement sur Airbnb à Serris ?"
-    a: "Oui, à condition de suivre le règlement de Serris voté par Val d'Europe Agglomération. Une résidence principale se loue jusqu'à 120 jours par an avec un simple numéro d'enregistrement. Au-delà, ou pour un autre logement, il faut une autorisation de changement d'usage demandée sur DéclaLoc'. Une société propriétaire d'un logement dans la ZAC du Centre urbain ou du Pré de Claye doit en plus compenser."
-  - q: "Que se passe-t-il si l'agglomération ne répond pas à ma demande de changement d'usage ?"
-    a: "Selon la foire aux questions de Val d'Europe Agglomération, l'administration a deux mois au plus à compter du dépôt du dossier complet, et le défaut de réponse dans ce délai vaut accord tacite. Gardez la preuve du dépôt et la date à laquelle le dossier a été déclaré complet : c'est elle qui fait courir le délai."
-  - q: "Les enfants paient-ils la taxe de séjour au Val d'Europe ?"
-    a: "Non. La plateforme de la taxe de séjour de Val d'Europe Agglomération range les personnes mineures parmi les exonérations. Pour une famille de deux adultes et deux enfants, seuls les deux adultes sont taxés. Pour un meublé non classé, le prix de la nuitée se divise pourtant par le nombre total d'occupants avant d'appliquer les 5 %."
-  - q: "Un locataire peut-il louer en courte durée au Val d'Europe ?"
-    a: "C'est possible sous conditions, d'après l'agglomération : accord écrit du propriétaire, et demande de changement d'usage déposée par le propriétaire lui-même dès que la location dépasse 120 jours dans la résidence principale du locataire. Le type de bail peut ajouter des limites. Dans un logement social, c'est interdit en toutes circonstances."
+  - q: Peut-on louer son appartement sur Airbnb à Serris ?
+    a: >-
+      Oui, à condition de suivre le règlement de Serris voté par Val d'Europe
+      Agglomération. Une résidence principale se loue jusqu'à 120 jours par an
+      avec un simple numéro d'enregistrement. Au-delà, ou pour un autre
+      logement, il faut une autorisation de changement d'usage demandée sur
+      DéclaLoc'. Une société propriétaire d'un logement dans la ZAC du Centre
+      urbain ou du Pré de Claye doit en plus compenser.
+  - q: >-
+      Que se passe-t-il si l'agglomération ne répond pas à ma demande de
+      changement d'usage ?
+    a: >-
+      Selon la foire aux questions de Val d'Europe Agglomération,
+      l'administration a deux mois au plus à compter du dépôt du dossier
+      complet, et le défaut de réponse dans ce délai vaut accord tacite. Gardez
+      la preuve du dépôt et la date à laquelle le dossier a été déclaré complet
+      : c'est elle qui fait courir le délai.
+  - q: Les enfants paient-ils la taxe de séjour au Val d'Europe ?
+    a: >-
+      Non. La plateforme de la taxe de séjour de Val d'Europe Agglomération
+      range les personnes mineures parmi les exonérations. Pour une famille de
+      deux adultes et deux enfants, seuls les deux adultes sont taxés. Pour un
+      meublé non classé, le prix de la nuitée se divise pourtant par le nombre
+      total d'occupants avant d'appliquer les 5 %.
+  - q: Un locataire peut-il louer en courte durée au Val d'Europe ?
+    a: >-
+      C'est possible sous conditions, d'après l'agglomération : accord écrit du
+      propriétaire, et demande de changement d'usage déposée par le propriétaire
+      lui-même dès que la location dépasse 120 jours dans la résidence
+      principale du locataire. Le type de bail peut ajouter des limites. Dans un
+      logement social, c'est interdit en toutes circonstances.
+image: /images/blog/location-courte-duree-val-d-europe-1200.webp
+image_credit: 'Pierre Poschadel, CC BY-SA 4.0, via Wikimedia Commons'
 ---
 La location courte durée au Val d'Europe est possible, mais elle suit un règlement précis, voté par Val d'Europe Agglomération et appliqué dans ses dix communes depuis juin 2024. Tout dépend de deux questions : le logement est-il votre résidence principale, et le louez-vous en nom propre ou par une société ? Nous avons relu aujourd'hui les règlements, la foire aux questions republiée le 17 décembre 2026, le barème de la taxe de séjour et le Code. Voici ce qui s'applique, commune par commune, et dans quel ordre agir.
 
