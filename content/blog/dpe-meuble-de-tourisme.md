@@ -173,8 +173,6 @@ Le changement résulte de l'[arrêté du 19 août 2026](https://www.legifrance.g
 
 Un second texte s'applique à la même date. D'après [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F16096), l'[arrêté du 11 juin 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054673312) adapte le DPE au droit européen : il tiendra compte de la place des énergies renouvelables et créera une nouvelle classe énergie, A0, pour certains bâtiments. L'assurance du ministère qu'aucune étiquette ne baissera porte sur le seul facteur de l'électricité, pas sur l'ensemble de la nouvelle méthode.
 
-![Radiateur électrique blanc fixé au mur sous une fenêtre](/images/blog/dpe-meuble-de-tourisme-1-1200.webp "Le chauffage électrique est le premier concerné par le nouveau facteur de conversion — Photo : Santeri Viinamäki, CC BY-SA 4.0, via Wikimedia Commons")
-
 Le ministère présente la mesure comme favorable d'abord aux logements chauffés à l'électricité. Pour un logement chauffé au gaz ou au fioul, il met en avant un autre levier : remplacer la chaudière par une pompe à chaleur, dont le gain d'étiquette sera plus important avec le nouveau facteur.
 
 ## Vérifier son DPE et télécharger une nouvelle étiquette
@@ -196,6 +194,8 @@ Depuis le 1er juillet 2024, les logements dont la surface de référence est de 
 ## Logement classé F ou G : les options avant de renoncer
 
 Un logement classé F ou G n'est pas condamné. Commencez par vérifier que l'étiquette est à jour : une attestation peut suffire, pour un DPE en cours de validité : seuils des petites surfaces en 2024 (40 m² ou moins), ou baisse du facteur de l'électricité en 2026 et 2027 pour un logement chauffé à l'électricité. Sinon, les recommandations du DPE chiffrent les travaux prioritaires. Attention au financement : MaPrimeRénov' est réservée aux logements occupés ou loués comme résidence principale.
+
+![Salon lumineux avec un canapé et de grandes baies vitrées donnant sur des arbres et un lac](commons:File:Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg "La classe du DPE dépend de l'isolation du logement et de la performance de ses équipements")
 
 Le DPE d'un logement classé F ou G propose deux bouquets de travaux : l'un pour sortir de l'état de passoire énergétique, l'autre pour viser les classes A ou B. Ces recommandations restent indicatives et le DPE n'oblige pas à faire de travaux, précisent les sources officielles. Le conseiller France Rénov' de votre secteur, joignable au 0 808 800 700, aide à estimer le budget et à identifier les aides.
 
