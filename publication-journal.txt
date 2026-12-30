@@ -1,27 +1,33 @@
-0 image(s) préparée(s).
+✔ Couverture dpe-meuble-de-tourisme : File:Cozy living room with a gray sofa.jpg (CC BY 2.0, 42 ko)
+✔ Photo 1 de dpe-meuble-de-tourisme : File:White electric radiator.jpg (CC BY-SA 4.0)
+2 image(s) préparée(s).
 
 > build
 > node build/build.mjs
 
-✔ Site généré dans dist/ : 74 pages HTML, 70 dans le sitemap (2026-12-28).
-  Articles publiés : 24 · programmés : 0
+✔ Site généré dans dist/ : 75 pages HTML, 71 dans le sitemap (2026-12-30).
+  Articles publiés : 25 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
-Aucun article à contrôler.
+⚠ 1 point(s) à vérifier :
+  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 4 page(s) modifiée(s), dont /, /blog, /blog/theme/reglementation
+✔ changement-usage-ile-de-france-communes — 1945 mots, 7 parties, 12 liens internes, 14 sources (7 officielles)
+✔ dpe-meuble-de-tourisme — 2121 mots, 7 parties, 7 liens internes, 12 sources (12 officielles)
+✔ loi-le-meur-ce-qui-change — 2628 mots, 8 parties, 12 liens internes, 11 sources (11 officielles)
 
 > strict
 > STRICT=1 node build/build.mjs
 
-✔ Site généré dans dist/ : 74 pages HTML, 70 dans le sitemap (2026-12-28).
-  Articles publiés : 24 · programmés : 0
+✔ Site généré dans dist/ : 75 pages HTML, 71 dans le sitemap (2026-12-30).
+  Articles publiés : 25 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
 {
- "date": "2026-12-28T05:57:58.820Z",
+ "date": "2026-12-30T05:45:23.422Z",
  "ok": true,
- "pages_controlees": 70,
- "articles_en_ligne": 24,
+ "pages_controlees": 71,
+ "articles_en_ligne": 25,
  "jours_depuis_dernier_article": -1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "article_attendu": "/blog/dpe-meuble-de-tourisme",
+ "article_en_ligne": true,
  "indexnow": {
   "envoyees": 8,
   "reponse": 200

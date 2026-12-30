@@ -1,11 +1,11 @@
 {
- "date": "2026-12-29T15:27:25.566Z",
+ "date": "2026-12-30T05:45:23.422Z",
  "ok": true,
- "pages_controlees": 70,
- "articles_en_ligne": 24,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 71,
+ "articles_en_ligne": 25,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/dpe-meuble-de-tourisme",
+ "article_en_ligne": true,
  "indexnow": {
   "envoyees": 8,
   "reponse": 200
