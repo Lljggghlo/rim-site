@@ -1,5 +1,4 @@
-✔ Photo 1 de dpe-meuble-de-tourisme : File:Modern living room with large windows showing view of trees and lake in daylight.jpg (CC BY 2.0)
-1 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -7,9 +6,7 @@
 ✔ Site généré dans dist/ : 75 pages HTML, 71 dans le sitemap (2026-12-30).
   Articles publiés : 25 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
-⚠ 1 point(s) à vérifier :
-  - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 1 page(s) modifiée(s), dont /blog/dpe-meuble-de-tourisme
-✔ dpe-meuble-de-tourisme — 2121 mots, 7 parties, 7 liens internes, 12 sources (12 officielles)
+Aucun article à contrôler.
 
 > strict
 > STRICT=1 node build/build.mjs
@@ -18,7 +15,7 @@
   Articles publiés : 25 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
 {
- "date": "2026-12-30T05:51:05.379Z",
+ "date": "2026-12-30T05:55:56.160Z",
  "ok": true,
  "pages_controlees": 71,
  "articles_en_ligne": 25,
