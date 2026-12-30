@@ -1,51 +1,114 @@
 ---
-title: "DPE et meublé de tourisme : classes exigées, échéance 2034 et nouveau calcul en 2027"
-seo_title: "DPE meublé de tourisme : classes exigées | Rim Conciergerie"
-description: "DPE et meublé de tourisme : la classe exigée selon votre situation, l'échéance de 2034, le nouveau calcul de janvier 2027 et comment vérifier votre DPE."
-date: 2026-12-30
-categorie: "Réglementation"
-requete: "DPE meublé de tourisme"
-image_source: "File:Cozy living room with a gray sofa.jpg"
-image_alt: "Salon lumineux et épuré avec un canapé gris près d'une grande fenêtre"
-verifie: 2026-12-30
+title: >-
+  DPE et meublé de tourisme : classes exigées, échéance 2034 et nouveau calcul
+  en 2027
+seo_title: 'DPE meublé de tourisme : classes exigées | Rim Conciergerie'
+description: >-
+  DPE et meublé de tourisme : la classe exigée selon votre situation, l'échéance
+  de 2034, le nouveau calcul de janvier 2027 et comment vérifier votre DPE.
+date: 2026-12-30T00:00:00.000Z
+categorie: Réglementation
+requete: DPE meublé de tourisme
+image_source: 'File:Cozy living room with a gray sofa.jpg'
+image_alt: Salon lumineux et épuré avec un canapé gris près d'une grande fenêtre
+verifie: 2026-12-30T00:00:00.000Z
 essentiel:
-  - "Pour obtenir une autorisation de changement d'usage en vue d'un meublé de tourisme, le DPE doit être classé de A à E en métropole, puis de A à D à partir du 1er janvier 2034."
-  - "À partir du 1er janvier 2034, tout meublé de tourisme qui n'est pas la résidence principale du loueur devra atteindre le niveau de performance énergétique d'un logement décent, soit la classe D au moins selon la loi actuelle, même sans autorisation à demander."
-  - "La résidence principale louée en courte durée échappe aux deux règles : pas d'autorisation de changement d'usage, et elle est exclue de l'obligation de 2034."
-  - "Le 1er janvier 2027, le facteur de conversion de l'électricité passe de 1,9 à 1,7 : selon le ministère, ce changement ne fait perdre de classe à aucun logement et peut en faire gagner une à un logement chauffé à l'électricité, avec une attestation gratuite de l'Ademe."
-  - "Vérifiez dès maintenant la date et la classe de votre DPE : un diagnostic réalisé entre le 1er janvier 2018 et le 30 juin 2021 n'est plus valable."
+  - >-
+    Pour obtenir une autorisation de changement d'usage en vue d'un meublé de
+    tourisme, le DPE doit être classé de A à E en métropole, puis de A à D à
+    partir du 1er janvier 2034.
+  - >-
+    À partir du 1er janvier 2034, tout meublé de tourisme qui n'est pas la
+    résidence principale du loueur devra atteindre le niveau de performance
+    énergétique d'un logement décent, soit la classe D au moins selon la loi
+    actuelle, même sans autorisation à demander.
+  - >-
+    La résidence principale louée en courte durée échappe aux deux règles : pas
+    d'autorisation de changement d'usage, et elle est exclue de l'obligation de
+    2034.
+  - >-
+    Le 1er janvier 2027, le facteur de conversion de l'électricité passe de 1,9
+    à 1,7 : selon le ministère, ce changement ne fait perdre de classe à aucun
+    logement et peut en faire gagner une à un logement chauffé à l'électricité,
+    avec une attestation gratuite de l'Ademe.
+  - >-
+    Vérifiez dès maintenant la date et la classe de votre DPE : un diagnostic
+    réalisé entre le 1er janvier 2018 et le 30 juin 2021 n'est plus valable.
 sources:
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-10 (DPE et autorisation de changement d'usage)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427"
-  - nom: "Légifrance — Code du tourisme, article L324-2-2 (en vigueur le 1er janvier 2034)"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050614567"
-  - nom: "Légifrance — Loi du 6 juillet 1989, article 6 (niveaux de performance d'un logement décent)"
-    url: "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006475058"
-  - nom: "Légifrance — Code de la construction et de l'habitation, article L631-7-1 A"
-    url: "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623467"
-  - nom: "Légifrance — Arrêté du 19 août 2026 modifiant le facteur de conversion de l'électricité du DPE (JO du 26 août 2026)"
-    url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054747079"
-  - nom: "Légifrance — Arrêté du 11 juin 2026 portant diverses dispositions d'adaptation au droit de l'Union européenne sur le DPE"
-    url: "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054673312"
-  - nom: "Ministère de la Transition écologique — Facteur de conversion de l'électricité abaissé à 1,7 au 1er janvier 2027 (31/08/2026)"
-    url: "https://ecologie.gouv.fr/presse/dpe-audits-energetiques-publication-larrete-abaissant-facteur-conversion-lelectricite-17-1er"
-  - nom: "Ministère de la Transition écologique — Diagnostic de performance énergétique (mis à jour le 19/12/2025)"
-    url: "https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe"
-  - nom: "Service-Public.fr — Diagnostic de performance énergétique (vérifié le 01/01/2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F16096"
-  - nom: "Service-Public.fr — Faire de sa résidence secondaire une location de vacances (vérifié le 21/05/2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F2043"
-  - nom: "Service-Public.fr — MaPrimeRénov' (vérifié le 01/09/2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F35083"
-  - nom: "Service-Public.fr — Vérifier son DPE ou audit énergétique et télécharger une attestation (vérifié le 23/02/2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/R67366"
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, article L631-10
+      (DPE et autorisation de changement d'usage)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623427'
+  - nom: >-
+      Légifrance — Code du tourisme, article L324-2-2 (en vigueur le 1er janvier
+      2034)
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050614567'
+  - nom: >-
+      Légifrance — Loi du 6 juillet 1989, article 6 (niveaux de performance d'un
+      logement décent)
+    url: 'https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006475058'
+  - nom: >-
+      Légifrance — Code de la construction et de l'habitation, article L631-7-1
+      A
+    url: 'https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000050623467'
+  - nom: >-
+      Légifrance — Arrêté du 19 août 2026 modifiant le facteur de conversion de
+      l'électricité du DPE (JO du 26 août 2026)
+    url: 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054747079'
+  - nom: >-
+      Légifrance — Arrêté du 11 juin 2026 portant diverses dispositions
+      d'adaptation au droit de l'Union européenne sur le DPE
+    url: 'https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054673312'
+  - nom: >-
+      Ministère de la Transition écologique — Facteur de conversion de
+      l'électricité abaissé à 1,7 au 1er janvier 2027 (31/08/2026)
+    url: >-
+      https://ecologie.gouv.fr/presse/dpe-audits-energetiques-publication-larrete-abaissant-facteur-conversion-lelectricite-17-1er
+  - nom: >-
+      Ministère de la Transition écologique — Diagnostic de performance
+      énergétique (mis à jour le 19/12/2025)
+    url: >-
+      https://www.ecologie.gouv.fr/politiques-publiques/diagnostic-performance-energetique-dpe
+  - nom: >-
+      Service-Public.fr — Diagnostic de performance énergétique (vérifié le
+      01/01/2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F16096'
+  - nom: >-
+      Service-Public.fr — Faire de sa résidence secondaire une location de
+      vacances (vérifié le 21/05/2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F2043'
+  - nom: Service-Public.fr — MaPrimeRénov' (vérifié le 01/09/2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F35083'
+  - nom: >-
+      Service-Public.fr — Vérifier son DPE ou audit énergétique et télécharger
+      une attestation (vérifié le 23/02/2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/R67366'
 faq:
-  - q: "Un logement classé G peut-il être loué sur Airbnb ?"
-    a: "Oui s'il s'agit de votre résidence principale : les textes sur le DPE des meublés de tourisme l'excluent. Pour une résidence secondaire, il ne peut plus obtenir d'autorisation de changement d'usage là où elle est exigée, car toute nouvelle demande suppose un DPE de A à E ; une autorisation déjà délivrée n'est pas visée par cette règle. Ailleurs, ces textes n'imposent aucune classe avant 2034, mais le logement devra ensuite atteindre au moins la classe D."
-  - q: "Combien coûte un DPE ?"
-    a: "Son prix n'est pas réglementé, rappellent Service-Public.fr et le ministère de la Transition écologique : il varie d'un diagnostiqueur à l'autre. Demandez plusieurs devis à des diagnostiqueurs certifiés, que vous pouvez retrouver dans l'annuaire officiel, et préparez vos factures de travaux et la description du chauffage de l'immeuble pour éviter des valeurs par défaut."
-  - q: "Un DPE fait en 2020 est-il encore valable ?"
-    a: "Non. Les DPE réalisés entre le 1er janvier 2018 et le 30 juin 2021 ne sont plus valables depuis le 1er janvier 2025, selon Service-Public.fr. Il faut en faire réaliser un nouveau avant toute demande d'autorisation. Les DPE réalisés depuis le 1er juillet 2021 restent valables 10 ans."
+  - q: Un logement classé G peut-il être loué sur Airbnb ?
+    a: >-
+      Oui s'il s'agit de votre résidence principale : les textes sur le DPE des
+      meublés de tourisme l'excluent. Pour une résidence secondaire, il ne peut
+      plus obtenir d'autorisation de changement d'usage là où elle est exigée,
+      car toute nouvelle demande suppose un DPE de A à E ; une autorisation déjà
+      délivrée n'est pas visée par cette règle. Ailleurs, ces textes n'imposent
+      aucune classe avant 2034, mais le logement devra ensuite atteindre au
+      moins la classe D.
+  - q: Combien coûte un DPE ?
+    a: >-
+      Son prix n'est pas réglementé, rappellent Service-Public.fr et le
+      ministère de la Transition écologique : il varie d'un diagnostiqueur à
+      l'autre. Demandez plusieurs devis à des diagnostiqueurs certifiés, que
+      vous pouvez retrouver dans l'annuaire officiel, et préparez vos factures
+      de travaux et la description du chauffage de l'immeuble pour éviter des
+      valeurs par défaut.
+  - q: Un DPE fait en 2020 est-il encore valable ?
+    a: >-
+      Non. Les DPE réalisés entre le 1er janvier 2018 et le 30 juin 2021 ne sont
+      plus valables depuis le 1er janvier 2025, selon Service-Public.fr. Il faut
+      en faire réaliser un nouveau avant toute demande d'autorisation. Les DPE
+      réalisés depuis le 1er juillet 2021 restent valables 10 ans.
+image: /images/blog/dpe-meuble-de-tourisme-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Le DPE d'un meublé de tourisme n'obéit pas aux mêmes règles que celui d'un logement loué à l'année. Trois textes comptent : l'autorisation de changement d'usage, qui exige déjà une classe de A à E ; l'échéance du 1er janvier 2034, qui imposera la classe D au moins ; et le nouveau calcul de l'électricité, qui entre en vigueur le 1er janvier 2027. Voici ce qui s'applique à votre logement, et ce qu'il faut vérifier maintenant.
 
@@ -110,7 +173,7 @@ Le changement résulte de l'[arrêté du 19 août 2026](https://www.legifrance.g
 
 Un second texte s'applique à la même date. D'après [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/vosdroits/F16096), l'[arrêté du 11 juin 2026](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000054673312) adapte le DPE au droit européen : il tiendra compte de la place des énergies renouvelables et créera une nouvelle classe énergie, A0, pour certains bâtiments. L'assurance du ministère qu'aucune étiquette ne baissera porte sur le seul facteur de l'électricité, pas sur l'ensemble de la nouvelle méthode.
 
-![Radiateur électrique blanc fixé au mur sous une fenêtre](commons:File:White_electric_radiator.jpg "Le chauffage électrique est le premier concerné par le nouveau facteur de conversion")
+![Radiateur électrique blanc fixé au mur sous une fenêtre](/images/blog/dpe-meuble-de-tourisme-1-1200.webp "Le chauffage électrique est le premier concerné par le nouveau facteur de conversion — Photo : Santeri Viinamäki, CC BY-SA 4.0, via Wikimedia Commons")
 
 Le ministère présente la mesure comme favorable d'abord aux logements chauffés à l'électricité. Pour un logement chauffé au gaz ou au fioul, il met en avant un autre levier : remplacer la chaudière par une pompe à chaleur, dont le gain d'étiquette sera plus important avec le nouveau facteur.
 
