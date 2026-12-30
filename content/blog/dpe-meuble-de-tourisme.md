@@ -195,7 +195,7 @@ Depuis le 1er juillet 2024, les logements dont la surface de référence est de 
 
 Un logement classé F ou G n'est pas condamné. Commencez par vérifier que l'étiquette est à jour : une attestation peut suffire, pour un DPE en cours de validité : seuils des petites surfaces en 2024 (40 m² ou moins), ou baisse du facteur de l'électricité en 2026 et 2027 pour un logement chauffé à l'électricité. Sinon, les recommandations du DPE chiffrent les travaux prioritaires. Attention au financement : MaPrimeRénov' est réservée aux logements occupés ou loués comme résidence principale.
 
-![Salon lumineux avec un canapé et de grandes baies vitrées donnant sur des arbres et un lac](commons:File:Modern_living_room_with_large_windows_showing_view_of_trees_and_lake_in_daylight.jpg "La classe du DPE dépend de l'isolation du logement et de la performance de ses équipements")
+![Salon lumineux avec un canapé et de grandes baies vitrées donnant sur des arbres et un lac](/images/blog/dpe-meuble-de-tourisme-1-1200.webp "La classe du DPE dépend de l'isolation du logement et de la performance de ses équipements — Photo : Shixart1985, CC BY 2.0, via Wikimedia Commons")
 
 Le DPE d'un logement classé F ou G propose deux bouquets de travaux : l'un pour sortir de l'état de passoire énergétique, l'autre pour viser les classes A ou B. Ces recommandations restent indicatives et le DPE n'oblige pas à faire de travaux, précisent les sources officielles. Le conseiller France Rénov' de votre secteur, joignable au 0 808 800 700, aide à estimer le budget et à identifier les aides.
 
