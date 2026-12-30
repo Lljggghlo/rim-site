@@ -233,7 +233,7 @@ La loi Le Meur ne demande pas d'action immédiate à un propriétaire déjà en 
 1. **Demandez à votre mairie** quelle procédure s'applique aujourd'hui : enregistrement, déclaration simple, changement d'usage, plafond de nuits.
 2. **Relisez votre règlement de copropriété** et informez le syndic si ce n'est pas fait.
 3. **Préparez vos pièces** : avis d'imposition si c'est votre résidence principale, référence de l'autorisation de changement d'usage si votre commune en exige une.
-4. **Regardez votre DPE.** Classé F ou G, le logement ne peut déjà plus obtenir d'autorisation de changement d'usage. Et s'il n'est pas votre résidence principale, il devra atteindre le niveau d'un logement décent d'ici 2034 pour rester loué en meublé de tourisme, soit la classe D au moins selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A17883).
+4. **Regardez votre DPE.** Classé F ou G, le logement ne peut déjà plus obtenir d'autorisation de changement d'usage. Et s'il n'est pas votre résidence principale, il devra atteindre le niveau d'un logement décent d'ici 2034 pour rester loué en meublé de tourisme, soit la classe D au moins selon [Service-Public.fr](https://www.service-public.gouv.fr/particuliers/actualites/A17883). Le détail par situation est dans notre guide sur le [DPE d'un meublé de tourisme](/blog/dpe-meuble-de-tourisme).
 5. **Surveillez l'ouverture du téléservice** : vous aurez alors quelques mois pour renouveler un numéro communal.
 
 > [!TERRAIN] Avec Rim Conciergerie, les annonces sont publiées sur vos propres comptes Airbnb et Booking, et les loyers vous sont versés directement par les plateformes. Les déclarations restent donc à votre nom : c'est vous le loueur, et c'est votre numéro qui figure sur l'annonce.

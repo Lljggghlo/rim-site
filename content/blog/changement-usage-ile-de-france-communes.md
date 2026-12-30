@@ -211,7 +211,7 @@ Le [simulateur de Service-Public.fr](https://www.service-public.gouv.fr/particul
 
 Trois règles valent partout où l'autorisation est exigée : la résidence principale en est dispensée sous le plafond de jours, la demande doit être accompagnée d'un DPE classé de A à E, et la location sans autorisation expose à une amende civile. Le numéro d'enregistrement s'ajoute, selon la commune.
 
-- **Le DPE.** L'[article L631-10](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000019286496/) exige un diagnostic de performance énergétique classé de A à E pour obtenir l'autorisation, puis de A à D à partir du 1er janvier 2034.
+- **Le DPE.** L'[article L631-10](https://www.legifrance.gouv.fr/codes/section_lc/LEGITEXT000006074096/LEGISCTA000019286496/) exige un diagnostic de performance énergétique classé de A à E pour obtenir l'autorisation, puis de A à D à partir du 1er janvier 2034. Voir notre guide sur le [DPE d'un meublé de tourisme](/blog/dpe-meuble-de-tourisme) pour vérifier votre étiquette.
 - **La copropriété.** Pour l'autorisation temporaire, l'article L631-7-1 A exige que le changement d'usage soit conforme au règlement de copropriété ; le demandeur l'atteste sur l'honneur.
 - **Les sanctions.** La loi du 19 novembre 2024 a porté l'amende civile à 100 000 € au plus par logement loué sans l'autorisation exigée. Le règlement d'Enghien-les-Bains rappelle aussi l'astreinte prévue par le Code, jusqu'à 1 000 € par jour et par mètre carré, tant que le logement n'est pas rendu à l'habitation.
 
