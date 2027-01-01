@@ -1,5 +1,4 @@
-✔ Couverture lmnp-airbnb-meuble-de-tourisme : File:Modern luxury living room with kitchen interior.jpg (CC BY 2.0, 51 ko)
-1 image(s) préparée(s).
+0 image(s) préparée(s).
 
 > build
 > node build/build.mjs
@@ -9,8 +8,6 @@
   Villes : 25 · Témoignages vidéo publiés : 5
 ⚠ 1 point(s) à vérifier :
   - Registre des dates (data/lastmod.json) à mettre à jour avec « npm run lastmod » : 6 page(s) modifiée(s), dont /, /blog, /blog/theme/fiscalite
-✔ declarer-revenus-airbnb-impots — 2064 mots, 8 parties, 8 liens internes, 11 sources (11 officielles)
-✔ fiscalite-airbnb-micro-bic-reel — 2660 mots, 8 parties, 9 liens internes, 14 sources (14 officielles)
 ✔ lmnp-airbnb-meuble-de-tourisme — 2761 mots, 7 parties, 8 liens internes, 7 sources (7 officielles)
 
 > strict
@@ -20,13 +17,13 @@
   Articles publiés : 26 · programmés : 0
   Villes : 25 · Témoignages vidéo publiés : 5
 {
- "date": "2027-01-01T05:51:35.665Z",
+ "date": "2027-01-01T05:56:46.595Z",
  "ok": true,
  "pages_controlees": 72,
  "articles_en_ligne": 26,
  "jours_depuis_dernier_article": -1,
- "article_attendu": "/blog/lmnp-airbnb-meuble-de-tourisme",
- "article_en_ligne": true,
+ "article_attendu": null,
+ "article_en_ligne": null,
  "indexnow": {
   "envoyees": 8,
   "reponse": 200
