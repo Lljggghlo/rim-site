@@ -1,41 +1,97 @@
 ---
-title: "LMNP Airbnb : le statut d'un meublé de tourisme et ce que change la loi de finances 2027"
-seo_title: "LMNP Airbnb : statut et réforme 2027 | Rim Conciergerie"
-description: "LMNP Airbnb : les deux seuils du statut, le plafond d'amortissement de 1,5 % et 5 000 € pour un meublé de tourisme, et ce qu'il faut faire en 2027."
-date: 2027-01-01
-categorie: "Fiscalité"
-requete: "LMNP Airbnb"
-image_source: "File:Modern luxury living room with kitchen interior.jpg"
-image_alt: "Salon moderne ouvert sur une cuisine aménagée, dans un intérieur lumineux"
-verifie: 2027-01-01
+title: >-
+  LMNP Airbnb : le statut d'un meublé de tourisme et ce que change la loi de
+  finances 2027
+seo_title: 'LMNP Airbnb : statut et réforme 2027 | Rim Conciergerie'
+description: >-
+  LMNP Airbnb : les deux seuils du statut, le plafond d'amortissement de 1,5 %
+  et 5 000 € pour un meublé de tourisme, et ce qu'il faut faire en 2027.
+date: 2027-01-01T00:00:00.000Z
+categorie: Fiscalité
+requete: LMNP Airbnb
+image_source: 'File:Modern luxury living room with kitchen interior.jpg'
+image_alt: 'Salon moderne ouvert sur une cuisine aménagée, dans un intérieur lumineux'
+verifie: 2027-01-01T00:00:00.000Z
 essentiel:
-  - "LMNP n'est pas un régime fiscal mais un statut : vous êtes loueur en meublé non professionnel si les recettes de votre foyer restent sous 23 000 € par an, ou sous les autres revenus d'activité du foyer."
-  - "La loi de finances pour 2027, publiée au Journal officiel le 31 décembre 2026, plafonne l'amortissement des locaux au régime réel : 1,5 % par an et 5 000 € par an et par foyer fiscal pour un meublé de tourisme, 2,5 % et 10 000 € pour les autres meublés."
-  - "Un amortissement qui n'a pas pu être déduit ne se reporte plus ; le stock accumulé avant 2027 reste déductible jusqu'au 31 décembre 2036, dans la limite de la moitié du résultat pour un meublé de tourisme."
-  - "Le Conseil constitutionnel a jugé ces règles conformes à la Constitution et indique qu'elles entrent en vigueur le 31 décembre 2026. Le plafond n'a pas de date d'application propre : son effet sur l'exercice 2026 est à faire confirmer par votre expert-comptable."
-  - "Le micro-BIC n'est pas concerné par ce plafond. Refaites le calcul micro-BIC contre réel avant le printemps 2027 : c'est la date limite d'option pour les revenus de 2027."
+  - >-
+    LMNP n'est pas un régime fiscal mais un statut : vous êtes loueur en meublé
+    non professionnel si les recettes de votre foyer restent sous 23 000 € par
+    an, ou sous les autres revenus d'activité du foyer.
+  - >-
+    La loi de finances pour 2027, publiée au Journal officiel le 31 décembre
+    2026, plafonne l'amortissement des locaux au régime réel : 1,5 % par an et 5
+    000 € par an et par foyer fiscal pour un meublé de tourisme, 2,5 % et 10 000
+    € pour les autres meublés.
+  - >-
+    Un amortissement qui n'a pas pu être déduit ne se reporte plus ; le stock
+    accumulé avant 2027 reste déductible jusqu'au 31 décembre 2036, dans la
+    limite de la moitié du résultat pour un meublé de tourisme.
+  - >-
+    Le Conseil constitutionnel a jugé ces règles conformes à la Constitution et
+    indique qu'elles entrent en vigueur le 31 décembre 2026. Le plafond n'a pas
+    de date d'application propre : son effet sur l'exercice 2026 est à faire
+    confirmer par votre expert-comptable.
+  - >-
+    Le micro-BIC n'est pas concerné par ce plafond. Refaites le calcul micro-BIC
+    contre réel avant le printemps 2027 : c'est la date limite d'option pour les
+    revenus de 2027.
 sources:
-  - nom: "Légifrance — Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027, article 17 (article 39 C du Code général des impôts)"
-    url: "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055398705"
-  - nom: "Légifrance — Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027, article 105 (entrée en vigueur)"
-    url: "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055399290"
-  - nom: "Conseil constitutionnel — Décision n° 2026-919 DC du 30 décembre 2026, paragraphes 85 à 114"
-    url: "https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/2026919dc/2026919dc.pdf"
-  - nom: "Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée (vérifié le 1er janvier 2027)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F32744"
-  - nom: "Entreprendre.Service-Public.fr — Régime fiscal du loueur en meublé professionnel (LMP) (vérifié le 21 février 2026)"
-    url: "https://entreprendre.service-public.gouv.fr/vosdroits/F32805"
-  - nom: "Service-Public.fr — Plus-value immobilière (vérifié le 15 avril 2026)"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F10864"
-  - nom: "Légifrance — Loi n° 2025-127 du 14 février 2025 de finances pour 2025, article 84 (amortissements et plus-value)"
-    url: "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000051168884"
+  - nom: >-
+      Légifrance — Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027,
+      article 17 (article 39 C du Code général des impôts)
+    url: 'https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055398705'
+  - nom: >-
+      Légifrance — Loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027,
+      article 105 (entrée en vigueur)
+    url: 'https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055399290'
+  - nom: >-
+      Conseil constitutionnel — Décision n° 2026-919 DC du 30 décembre 2026,
+      paragraphes 85 à 114
+    url: >-
+      https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/2026919dc/2026919dc.pdf
+  - nom: >-
+      Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée
+      (vérifié le 1er janvier 2027)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F32744'
+  - nom: >-
+      Entreprendre.Service-Public.fr — Régime fiscal du loueur en meublé
+      professionnel (LMP) (vérifié le 21 février 2026)
+    url: 'https://entreprendre.service-public.gouv.fr/vosdroits/F32805'
+  - nom: Service-Public.fr — Plus-value immobilière (vérifié le 15 avril 2026)
+    url: 'https://www.service-public.gouv.fr/particuliers/vosdroits/F10864'
+  - nom: >-
+      Légifrance — Loi n° 2025-127 du 14 février 2025 de finances pour 2025,
+      article 84 (amortissements et plus-value)
+    url: 'https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000051168884'
 faq:
-  - q: "Un couple marié ou pacsé a-t-il droit à deux plafonds de 5 000 € ?"
-    a: "Non. La loi fixe le plafond par an et par foyer fiscal. Un couple soumis à une imposition commune forme un seul foyer, donc un seul plafond de 5 000 € pour ses meublés de tourisme. S'il loue aussi des meublés de longue durée, la loi applique le taux propre à chaque logement et limite le cumul à 10 000 € par an ; elle ne dit pas si le plafond de 5 000 € reste alors distinct, point à faire confirmer. Des parlementaires ont contesté ce point devant le Conseil constitutionnel, qui a écarté le grief le 30 décembre 2026."
-  - q: "Les meubles sont-ils concernés par le plafond d'amortissement ?"
-    a: "Le plafond de 1,5 % et 5 000 € vise l'amortissement des « locaux ». Service-Public.fr distingue l'amortissement du prix d'achat des biens, logement et meubles, et précise que seul l'amortissement des locaux est plafonné. En revanche, la fin du report et le régime du stock visent les amortissements de l'activité, sans se limiter aux locaux. Faites confirmer le traitement de vos meubles et de vos travaux par votre expert-comptable."
-  - q: "Faut-il un numéro SIRET pour être LMNP sur Airbnb ?"
-    a: "Oui, vous devez en obtenir un. Service-Public.fr indique que tout loueur en meublé, non professionnel ou professionnel, déclare le démarrage de son activité sur le guichet des formalités des entreprises dans les 15 jours qui suivent le premier jour de location. La démarche est gratuite, inscrit l'activité au répertoire Sirène et donne le numéro SIRET à reporter sur la déclaration de revenus."
+  - q: Un couple marié ou pacsé a-t-il droit à deux plafonds de 5 000 € ?
+    a: >-
+      Non. La loi fixe le plafond par an et par foyer fiscal. Un couple soumis à
+      une imposition commune forme un seul foyer, donc un seul plafond de 5 000
+      € pour ses meublés de tourisme. S'il loue aussi des meublés de longue
+      durée, la loi applique le taux propre à chaque logement et limite le cumul
+      à 10 000 € par an ; elle ne dit pas si le plafond de 5 000 € reste alors
+      distinct, point à faire confirmer. Des parlementaires ont contesté ce
+      point devant le Conseil constitutionnel, qui a écarté le grief le 30
+      décembre 2026.
+  - q: Les meubles sont-ils concernés par le plafond d'amortissement ?
+    a: >-
+      Le plafond de 1,5 % et 5 000 € vise l'amortissement des « locaux ».
+      Service-Public.fr distingue l'amortissement du prix d'achat des biens,
+      logement et meubles, et précise que seul l'amortissement des locaux est
+      plafonné. En revanche, la fin du report et le régime du stock visent les
+      amortissements de l'activité, sans se limiter aux locaux. Faites confirmer
+      le traitement de vos meubles et de vos travaux par votre expert-comptable.
+  - q: Faut-il un numéro SIRET pour être LMNP sur Airbnb ?
+    a: >-
+      Oui, vous devez en obtenir un. Service-Public.fr indique que tout loueur
+      en meublé, non professionnel ou professionnel, déclare le démarrage de son
+      activité sur le guichet des formalités des entreprises dans les 15 jours
+      qui suivent le premier jour de location. La démarche est gratuite, inscrit
+      l'activité au répertoire Sirène et donne le numéro SIRET à reporter sur la
+      déclaration de revenus.
+image: /images/blog/lmnp-airbnb-meuble-de-tourisme-1200.webp
+image_credit: 'Shixart1985, CC BY 2.0, via Wikimedia Commons'
 ---
 Louer un meublé de tourisme sur Airbnb fait de vous, dans la plupart des cas, un LMNP : un loueur en meublé non professionnel. Le statut ne se choisit pas, il découle de deux seuils. Et depuis la publication de la loi de finances pour 2027 au Journal officiel du 31 décembre 2026, le régime réel est moins avantageux pour un meublé de tourisme : l'amortissement y est plafonné. Voici les seuils, les nouveaux plafonds d'amortissement, un exemple chiffré et les décisions à prendre en 2027.
 
