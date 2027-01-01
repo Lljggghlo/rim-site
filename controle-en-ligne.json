@@ -1,13 +1,13 @@
 {
- "date": "2026-12-31T14:54:19.533Z",
+ "date": "2027-01-01T05:51:35.665Z",
  "ok": true,
- "pages_controlees": 71,
- "articles_en_ligne": 25,
- "jours_depuis_dernier_article": 1,
- "article_attendu": null,
- "article_en_ligne": null,
+ "pages_controlees": 72,
+ "articles_en_ligne": 26,
+ "jours_depuis_dernier_article": -1,
+ "article_attendu": "/blog/lmnp-airbnb-meuble-de-tourisme",
+ "article_en_ligne": true,
  "indexnow": {
-  "envoyees": 4,
+  "envoyees": 8,
   "reponse": 200
  },
  "erreurs": [],
