@@ -12,7 +12,7 @@ image_alt: >-
   Façade sud du palais du Luxembourg, siège du Sénat, vue depuis le jardin, à
   Paris
 verifie: 2026-11-25T00:00:00.000Z
-modif: 2026-12-27
+modif: 2027-01-01
 essentiel:
   - >-
     Les loyers d'un meublé de tourisme sont des bénéfices industriels et
@@ -30,10 +30,10 @@ essentiel:
     Au-delà de 23 000 € de recettes, des cotisations sociales s'ajoutent. La CFE
     peut être due, sauf exonération.
   - >-
-    La loi de finances pour 2027, adoptée le 18 décembre 2026, plafonne
-    l'amortissement au réel (1,5 % et 5 000 € par an pour un meublé de
-    tourisme) ; rien ne change tant qu'elle n'est pas publiée. Pour votre cas,
-    voyez votre service des impôts ou un expert-comptable.
+    La loi de finances pour 2027, publiée au Journal officiel le 31 décembre
+    2026, plafonne l'amortissement au réel (1,5 % et 5 000 € par an pour un
+    meublé de tourisme). Pour votre cas, voyez votre service des impôts ou un
+    expert-comptable.
 sources:
   - nom: >-
       Service-Public.fr — Impôt sur le revenu : revenus d'une location meublée
@@ -233,9 +233,9 @@ En pratique, gardez chaque année :
 
 > [!CONSEIL] Rapprochez le récapitulatif d'Airbnb de vos propres relevés avant de déclarer. Un séjour annulé et remboursé, ou un séjour à cheval sur deux années, explique souvent un écart.
 
-## Budget 2027 : la loi est votée, pas encore publiée
+## Budget 2027 : la loi est publiée
 
-Mis à jour le 27/12/2026 : le Parlement a adopté définitivement la loi de finances pour 2027 le 18 décembre 2026. Elle plafonne l'amortissement des logements loués meublés à titre non professionnel, plus bas pour les meublés de tourisme. Le [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/decisions/affaires-en-instances) a été saisi le 21 décembre 2026 par le Premier ministre, au moins soixante députés et au moins soixante sénateurs (affaire 2026-919 DC). Au 27 décembre, sa décision n'est pas rendue et la loi n'est pas publiée au Journal officiel : ces règles ne s'appliquent pas encore.
+Mis à jour le 01/01/2027 : la loi n° 2026-1330 du 30 décembre 2026 de finances pour 2027 est parue au [Journal officiel du 31 décembre 2026](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055398705). Le [Conseil constitutionnel](https://www.conseil-constitutionnel.fr/sites/default/files/as/root/bank_mm/decisions/2026919dc/2026919dc.pdf), saisi le 21 décembre 2026 (affaire 2026-919 DC), a jugé conformes à la Constitution, le 30 décembre, les nouvelles règles d'amortissement des logements loués meublés à titre non professionnel. Elles figurent à l'article 17 de la loi publiée. Leur application à l'exercice 2026, le stock d'amortissements et un exemple chiffré sont détaillés dans notre article [LMNP Airbnb et loi de finances 2027](/blog/lmnp-airbnb-meuble-de-tourisme).
 
 Dans le [texte adopté par l'Assemblée nationale en nouvelle lecture](https://www.senat.fr/leg/pjl26-283.html), devenu définitif, l'article 7 limite la déduction de l'amortissement d'un logement loué meublé à titre non professionnel à un taux de 2,5 % et à 10 000 € par an et par foyer fiscal. Pour un meublé de tourisme, le taux tombe à 1,5 % et le plafond à 5 000 €. Un foyer qui loue les deux types de logements applique le taux de chacun, sans dépasser 10 000 € au total.
 
@@ -244,13 +244,15 @@ Le même article règle le sort des amortissements non déduits :
 - ceux des exercices clos avant le 1er janvier 2027 pourront être déduits jusqu'au 31 décembre 2036 ; pour un meublé de tourisme, dans la limite de la moitié du résultat imposable ;
 - pour les exercices clos à partir du 1er janvier 2027, un amortissement qui n'a pas pu être déduit ne se reportera plus sur les années suivantes.
 
-Ces plafonds concernent le régime réel, le seul où l'amortissement se déduit. Le texte déposé le 1er octobre 2026 prévoyait 7 000 € au lieu de 10 000 € ; le [rapport du Sénat en nouvelle lecture](https://www.senat.fr/rap/r26-284/r26-2847.html) décrit ce changement. Le [dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html) donne les étapes : rejet en première lecture à l'Assemblée nationale le 4 novembre, adoption au Sénat le 9 décembre, échec de la commission mixte paritaire, nouvelle lecture à l'Assemblée le 16 décembre, rejet du Sénat le même jour, adoption définitive le 18 décembre, saisine du Conseil constitutionnel le 21 décembre. La date à partir de laquelle ces plafonds s'appliquent se lira dans la loi publiée.
+Ces plafonds concernent le régime réel, le seul où l'amortissement se déduit. Le texte déposé le 1er octobre 2026 prévoyait 7 000 € au lieu de 10 000 € ; le [rapport du Sénat en nouvelle lecture](https://www.senat.fr/rap/r26-284/r26-2847.html) décrit ce changement.
+
+Le [dossier du Sénat](https://www.senat.fr/dossier-legislatif/pjlf2027.html) donne les étapes : rejet en première lecture à l'Assemblée nationale le 4 novembre, adoption au Sénat le 9 décembre, échec de la commission mixte paritaire, nouvelle lecture à l'Assemblée le 16 décembre, rejet du Sénat le même jour, adoption définitive le 18 décembre, saisine du Conseil constitutionnel le 21 décembre. Dans la loi publiée, ces règles figurent à l'article 17, et son article 105 fixe l'entrée en vigueur des mesures d'impôt sur le revenu au 31 décembre 2026.
 
 Ce que nous en retenons pour un propriétaire :
 
-- ne changez pas de régime avant la décision du Conseil constitutionnel et la publication de la loi au Journal officiel ;
-- si vous êtes au réel ou préparez un achat pour la location courte durée, faites refaire le calcul par un expert-comptable une fois la loi publiée ;
-- nous mettrons cet article à jour dès cette publication.
+- si vous êtes au réel ou préparez un achat pour la location courte durée, faites refaire le calcul par un expert-comptable avec les nouveaux plafonds ;
+- faites-lui confirmer le traitement de l'exercice 2026, que le texte ne tranche pas expressément pour le plafond annuel ;
+- l'option pour le réel au titre des revenus de 2027 se prend, selon Service-Public.fr, avant la date limite de déclaration des revenus de 2026, au printemps 2027.
 
 Pour situer ces mesures dans l'ensemble de la réforme des meublés de tourisme, voyez notre article sur [ce que la loi Le Meur a changé](/blog/loi-le-meur-ce-qui-change).
 

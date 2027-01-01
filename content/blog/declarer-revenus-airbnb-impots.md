@@ -5,6 +5,7 @@ description: >-
   Déclarer ses revenus Airbnb : SIRET, CFE avant le 31 décembre, récapitulatif
   des plateformes, cases 5NH et 5NG, régime réel. Le calendrier vérifié.
 date: 2026-12-21T00:00:00.000Z
+modif: 2027-01-01
 categorie: Fiscalité
 requete: déclarer revenus Airbnb
 image_source: 'File:Laptop and a mug (Unsplash).jpg'
@@ -199,7 +200,7 @@ Ce que demande le réel, selon impots.gouv.fr :
 2. la déclaration n° 2031 et ses annexes (bilan simplifié, compte de résultat, tableau des immobilisations et des amortissements) ;
 3. le report du résultat sur la déclaration de revenus, et des déficits antérieurs non imputés en cases 5GA à 5GJ.
 
-Impots.gouv.fr suggère de faire appel à un expert-comptable. Pour comparer les deux régimes et suivre les changements du budget 2027, voyez notre article sur la [fiscalité Airbnb, micro-BIC ou réel](/blog/fiscalite-airbnb-micro-bic-reel), que nous tenons à jour.
+Impots.gouv.fr suggère de faire appel à un expert-comptable. Pour comparer les deux régimes et suivre les changements du budget 2027, voyez notre article sur la [fiscalité Airbnb, micro-BIC ou réel](/blog/fiscalite-airbnb-micro-bic-reel), que nous tenons à jour. Le nouveau plafond d'amortissement d'un meublé de tourisme au réel est détaillé dans notre article [LMNP Airbnb et loi de finances 2027](/blog/lmnp-airbnb-meuble-de-tourisme).
 
 ## Première année : ajuster l'impôt à la source sans attendre
 
