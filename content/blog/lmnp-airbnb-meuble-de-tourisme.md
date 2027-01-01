@@ -10,7 +10,7 @@ date: 2027-01-01T00:00:00.000Z
 categorie: Fiscalité
 requete: LMNP Airbnb
 image_source: 'File:Modern luxury living room with kitchen interior.jpg'
-image_alt: 'Salon moderne ouvert sur une cuisine aménagée, dans un intérieur lumineux'
+image_alt: 'Cuisine moderne avec plaque à induction et plan de travail marbré, devant un mur à lattes de bois'
 verifie: 2027-01-01T00:00:00.000Z
 essentiel:
   - >-
